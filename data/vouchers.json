@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28 08:16",
-  "news_updated_at": "2026-11-28 08:16",
+  "updated_at": "2026-11-29 08:11",
+  "news_updated_at": "2026-11-29 08:11",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1299,
+    "bizinfo": 1296,
     "nipa": 30
   },
   "kpi": {
@@ -746,6 +746,24 @@
   "news": [
     {
       "source": "뉴스",
+      "title": "대전 정보 문화 산업 진흥원 AI 모델 성능·신뢰성 검증 지역 거점 - 대전시티저널",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ualB1bzM3eXQxUlc2dGIyVl9xV2FQVXIxWldncDR5X0FFZEF6NFZhclN4T1BqeWkyZ2ZnblZPazAyU3pzV1VXVmhSVl9qaFJGYXZHZFYycGJJUDA4dHBqMy1pbnNWdw?oc=5",
+      "agency": "대전시티저널",
+      "period": "",
+      "reg_date": "2026-11-25",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "신뢰성 검"
+      ],
+      "t2": [
+        "AI"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "전주 도심융합특구 후보지 선정… AI 신뢰성 검·인증 거점 추진 - 천지일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIXzRhQ2NENURkUnpfVFhHNnZobGdZUDRfVGIwQkNZdnR1LXdlZTdzQWNhd3J2U3NzU3NQSXZCRWl0VUJudV9hOWJtU2hmSTZmWWVSajZZV3RKMGxiUkZ1X1hSUEREOElHdWc?oc=5",
       "agency": "천지일보",
@@ -759,25 +777,6 @@
         "신뢰성 검"
       ],
       "t2": [
-        "인증"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "KISTI, 공공 AX 의사결정 지원 서비스'AXIS'… AI 신뢰성 인증 획득 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EVUNTeXZTdkVfRjJBMUo0a0NTQ2FnVkY5d2k0MVFEZWFxWmszT3pKY1c1TzJlYktHVmJWTHNGSzczdlljTmhjYXdCS0tjdw?oc=5",
-      "agency": "전자신문",
-      "period": "",
-      "reg_date": "2026-11-23",
-      "end_date": "",
-      "category": "",
-      "score": 5,
-      "t1": [
-        "AI 신뢰성"
-      ],
-      "t2": [
-        "AX",
         "인증"
       ],
       "is_new": false
