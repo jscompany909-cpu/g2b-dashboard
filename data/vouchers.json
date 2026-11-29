@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-29 08:11",
-  "news_updated_at": "2026-11-29 08:11",
+  "updated_at": "2026-11-30 08:12",
+  "news_updated_at": "2026-11-30 08:12",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1296,
+    "bizinfo": 1294,
     "nipa": 30
   },
   "kpi": {
     "hot": 23,
     "new": 1,
     "total": 40,
-    "news": 2
+    "news": 1
   },
   "errors": [],
   "items": [
@@ -744,24 +744,6 @@
     }
   ],
   "news": [
-    {
-      "source": "뉴스",
-      "title": "대전 정보 문화 산업 진흥원 AI 모델 성능·신뢰성 검증 지역 거점 - 대전시티저널",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ualB1bzM3eXQxUlc2dGIyVl9xV2FQVXIxWldncDR5X0FFZEF6NFZhclN4T1BqeWkyZ2ZnblZPazAyU3pzV1VXVmhSVl9qaFJGYXZHZFYycGJJUDA4dHBqMy1pbnNWdw?oc=5",
-      "agency": "대전시티저널",
-      "period": "",
-      "reg_date": "2026-11-25",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "신뢰성 검"
-      ],
-      "t2": [
-        "AI"
-      ],
-      "is_new": false
-    },
     {
       "source": "뉴스",
       "title": "전주 도심융합특구 후보지 선정… AI 신뢰성 검·인증 거점 추진 - 천지일보",

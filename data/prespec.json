@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29 08:08",
-  "period": "2026-10-30 ~ 2026-11-29",
+  "updated_at": "2026-11-30 08:08",
+  "period": "2026-10-31 ~ 2026-11-30",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 52,
-    "active": 6,
+    "total": 50,
+    "active": 3,
     "tier1": 2
   },
   "errors": [],
@@ -218,25 +218,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00304213"
     },
     {
-      "biz_no": "R26BD00292976",
-      "title": "2027년 화성시 사이버보안관제 용역",
-      "org": "경기도 화성시",
-      "task": "일반용역",
-      "budget_raw": 143778190,
-      "budget": "1.4억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-10-30",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제",
-        "사이버보안"
-      ],
-      "score": 2,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00292976"
-    },
-    {
       "biz_no": "R26BD00305774",
       "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
       "org": "대전과학기술대학교",
@@ -245,8 +226,8 @@
       "budget": "1.4억",
       "contract": "",
       "reg_date": "2026-11-24",
-      "deadline": "2026-12-01",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템",
@@ -309,24 +290,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301112"
-    },
-    {
-      "biz_no": "R26BD00292819",
-      "title": "2027~2028년도 시도교육청 보안관제 종합시스템 유지관리",
-      "org": "한국교육학술정보원",
-      "task": "일반용역",
-      "budget_raw": 2834289480,
-      "budget": "28.3억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-10-30",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00292819"
     },
     {
       "biz_no": "R26BD00299537",
@@ -409,8 +372,8 @@
       "budget": "21.7억",
       "contract": "일반경쟁",
       "reg_date": "2026-11-24",
-      "deadline": "2026-12-01",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -643,8 +606,8 @@
       "budget": "6.2억",
       "contract": "",
       "reg_date": "2026-11-26",
-      "deadline": "2026-12-03",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
