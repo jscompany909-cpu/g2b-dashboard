@@ -34,9 +34,11 @@ def _migrate_db():
         return
     conn = sqlite3.connect(DB_PATH)
     cols = [r[1] for r in conn.execute("PRAGMA table_info(announcements)").fetchall()]
-    if "budget" not in cols:
-        conn.execute("ALTER TABLE announcements ADD COLUMN budget INTEGER DEFAULT 0")
-        conn.commit()
+    for col, ddl in (("budget", "INTEGER DEFAULT 0"), ("bid_no", "TEXT"), ("biz_div", "TEXT"),
+                     ("elig", "TEXT"), ("elig_note", "TEXT")):
+        if col not in cols:
+            conn.execute(f"ALTER TABLE announcements ADD COLUMN {col} {ddl}")
+    conn.commit()
     conn.close()
 
 
@@ -63,7 +65,8 @@ def build_json() -> dict:
 
     SELECT_COLS = (
         "id, institution, title, reg_date, end_date, score, category_tag, ai_reason, "
-        "link, COALESCE(source,'G2B') AS source, COALESCE(budget,0) AS budget"
+        "link, COALESCE(source,'G2B') AS source, COALESCE(budget,0) AS budget, "
+        "COALESCE(biz_div,'') AS biz_div, COALESCE(elig,'') AS elig, COALESCE(elig_note,'') AS elig_note"
     )
     NOT_DELETED = "(is_deleted IS NULL OR is_deleted=0)"
 

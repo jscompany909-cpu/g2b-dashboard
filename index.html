@@ -245,7 +245,12 @@ td a:hover { text-decoration: underline; }
 <!-- Tab: Top -->
 <div id="tab-top" class="tab-content active">
   <p class="tab-desc">🎯 <strong>Top 후보</strong> — <strong>입찰공고 AI 점수 <span class="top-bid-min">7</span>점 이상</strong>(나라장터·KISA·NIPA·IITP) + <strong>바우처·지원사업 핵심 키워드 포함 + 관련도 <span class="top-vou-min">5</span>점 이상</strong>, 마감 미경과만. 기본 정렬은 마감 임박 순.
-    <span style="color:#6b7280">(점수 체계가 다름: 입찰 0~10점 AI 채점 / 바우처 키워드 합산)</span></p>
+    <span style="color:#6b7280">(점수 체계가 다름: 입찰 0~10점 AI 채점 / 바우처 키워드 합산)</span><br>
+    <span style="font-size:11px">나라장터 공고 자격 배지 — 경쟁입찰참가자격등록증 기준(업종 1426·1468 / 물품 5개 세부품명):
+    <span class="vou-flag" style="background:#dcfce7;color:#166534">참가 가능</span>
+    <span class="vou-flag" style="background:#e0f2fe;color:#075985">제한 없음</span>
+    <span class="vou-flag" style="background:#fee2e2;color:#b91c1c">자격 불일치</span>
+    <span class="vou-flag" style="background:#f1f5f9;color:#64748b">자격 확인중</span> · 배지에 마우스를 올리면 사유 표시</span></p>
   <div class="table-wrap"><table>
     <thead><tr>
       <th>발주기관</th><th>공고명</th><th>금액</th>
@@ -472,6 +477,20 @@ function titleCell(kind, key, title, url) {
        + `<a class="ext" href="${esc(safeUrl(url))}" target="_blank" rel="noopener" title="원문 바로가기">원문↗</a>`;
 }
 
+// 참가자격 배지 — 경쟁입찰참가자격등록증(업종 1426·1468, 물품 5개 세부품명) 기준, 나라장터 공고만
+const ELIG = {
+  ok:       ['참가 가능',   '#dcfce7', '#166534'],
+  open:     ['제한 없음',   '#e0f2fe', '#075985'],
+  mismatch: ['자격 불일치', '#fee2e2', '#b91c1c'],
+  unknown:  ['자격 확인중', '#f1f5f9', '#64748b'],
+};
+function eligBadge(r) {
+  const e = ELIG[r.elig];
+  const div = r.biz_div === '물품' ? '<span class="vou-flag" style="background:#ede9fe;color:#5b21b6">물품</span>' : '';
+  if (!e) return div;
+  return div + `<span class="vou-flag" style="background:${e[1]};color:${e[2]}" title="${esc(r.elig_note || '')}">${e[0]}</span>`;
+}
+
 function bidRow(r, extraTd) {
   const inst      = r.institution ? r.institution.slice(0,14) : '';
   const budgetTxt = r.budget > 0
@@ -479,7 +498,7 @@ function bidRow(r, extraTd) {
     : `<span style="color:#d1d5db;font-size:11px">-</span>`;
   return `
     <td style="white-space:nowrap">${srcBadge(r.source)}${esc(inst)}</td>
-    <td>${titleCell('bid', r.id, r.title, r.link)}</td>
+    <td>${eligBadge(r)}${titleCell('bid', r.id, r.title, r.link)}</td>
     <td style="text-align:right;white-space:nowrap">${budgetTxt}</td>
     <td style="white-space:nowrap">${esc(r.reg_date)}</td>
     <td class="deadline-cell">${r.end_date && r.end_date !== '-' ? esc(r.end_date) : '<span style="color:#9ca3af;font-weight:400;font-size:11px">미정</span>'}</td>
@@ -520,6 +539,7 @@ function topRows() {
     title: r.title, url: r.link, budget: r.budget, reg_date: r.reg_date,
     end_date: r.end_date && r.end_date !== '-' ? r.end_date : '',
     score: Number(r.score), scoreHtml: badge(r.score), category: r.category_tag, reason: esc(r.ai_reason),
+    flags: eligBadge(r),
   }));
   // 바우처: 핵심 키워드(TIER1) 1개 이상 + 관련도 5점 이상 — 흔한 단어+기관 가산만으로 5점이 되는 공고 제외
   const vous = (_vou.items || []).filter(n => Number(n.score) >= TOP_VOU_MIN && (n.t1 || []).length > 0).map(n => ({
@@ -555,7 +575,7 @@ function renderTop() {
   }
   tbody.innerHTML = rows.map(r => `<tr>
       <td>${srcBadge(r.source)}<span style="font-size:12px">${esc(String(r.org || '').slice(0, 24))}</span></td>
-      <td>${titleCell(r.kind, r.key, r.title, r.url)}</td>
+      <td>${r.flags || ''}${titleCell(r.kind, r.key, r.title, r.url)}</td>
       <td style="text-align:right;white-space:nowrap">${r.budget > 0
         ? `<span style="color:#1e40af;font-weight:700">${formatBudget(r.budget)}</span>`
         : '<span style="color:#d1d5db;font-size:11px">-</span>'}</td>
@@ -697,11 +717,13 @@ function openDetail(kind, key) {
   if (kind === 'bid') {
     const r = _bidById.get(String(key));
     if (!r) return false;
-    kindLabel = `입찰공고 · ${r.source || 'G2B'}`;
+    kindLabel = `입찰공고 · ${r.source || 'G2B'}${r.biz_div ? ' · ' + r.biz_div : ''}`;
     title = r.title; url = r.link;
     body = dl([
       ['발주기관', r.institution],
       ['출처', r.source || 'G2B'],
+      ['참가자격', r.elig ? `${eligBadge(r)}<div style="font-size:12px;color:#4b5563;margin-top:4px">${esc(r.elig_note)}</div>
+        <div style="font-size:11px;color:#9ca3af;margin-top:2px">등록증 기준: 업종 1426·1468 / 물품 5개 세부품명 · 공동수급·그룹 조건은 공고문 확인</div>` : '', true],
       ['금액', r.budget > 0 ? formatBudget(r.budget) + ` (${Number(r.budget).toLocaleString()}원)` : '미기재'],
       ['공고일', r.reg_date],
       ['마감일', r.end_date && r.end_date !== '-' ? r.end_date : '미정'],

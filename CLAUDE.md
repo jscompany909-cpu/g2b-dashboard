@@ -45,6 +45,17 @@ GitHub Pages 대시보드에 올리고, 대시보드 요약 메일을 보낸다.
 ## 나라장터 입찰공고 API (data.go.kr `BidPublicInfoService`)
 - `inqryBgnDt`/`inqryEndDt`는 **`YYYYMMDDHHMM` 12자리**, 조회 구간은 **7일 단위로 분할**한다. 30일을 한 번에·8자리로 보내면 `resultCode=07 입력범위값 초과`로 0건이 된다.
 - 오류 응답은 `_fetch_page`의 `_diag`가 로그에 남긴다 (인증키 마스킹). public 레포라 로그에 키·URL 전체를 찍지 않는다.
+- 사용 오퍼레이션 (`g2b_bid_collector.py` `OP_*`): 용역 목록 `ServcPPSSrch`(최근 14일), 물품 목록 `ThngPPSSrch`·물품 세부품명 `ThngPurchsObjPrdct`·면허(업종)제한 `LicenseLimit`(최근 7일). 구간당 최대 100페이지(1만 건)라 면허제한은 2일 구간으로 나눈다 (7일 ≈ 1.3만 행).
+- 확인된 사실: `LicenseLimit`은 공고번호 단건 조회(`inqryDiv=2`)가 `08 필수값 입력 에러` → 날짜 범위 일괄 조회만 쓴다. 용역 목록에는 `indstrytyLmtYn`(업종제한), `prdctClsfcLmtYn`(품명제한), `pubPrcrmntClsfcNo`(공공조달분류 8자리)가 있다.
+- 매일 1회 실행 기준 하루 약 300회 호출. 일일 한도(약 1,000회) 때문에 수집 범위를 30일로 되돌리지 않는다 — DB에 누적되므로 대시보드 30일 화면에는 영향 없음.
+
+## 입찰 참가자격 판정 (경쟁입찰참가자격등록증 기준)
+- 기준값은 `g2b_bid_collector.py` 상단 `MY_LICENSES`(업종 1426·1468), `MY_PRODUCTS`(물품 세부품명 5개). **등록증이 갱신되면 이 블록만 고친다.** 등록증 원본(PDF)은 개인정보가 있어 레포에 올리지 않는다.
+- `judge_eligibility()` → `elig`: `ok`(업종 또는 품명 일치) / `open`(업종·품명 제한 없음) / `mismatch`(제한이 있는데 불일치) / `unknown`(면허제한 자료가 수집 범위 밖). 나라장터 공고만 판정, KISA·NIPA·IITP는 판정 없음.
+- 업종: 면허제한 행 중 하나라도 1426·1468이면 일치로 본다 (그룹·공동수급 조건은 공고문 확인 안내만).
+- 품명: 물품은 구매대상물품 세부품명번호(10자리), 용역은 `pubPrcrmntClsfcNo` 앞 8자리를 등록 품명과 비교.
+- 사용자 결정(2026-11-30): **자격 불일치는 배지로만 표시**하고 Top·메일에서 빼지 않는다. 물품 공고는 제목 키워드 일치 또는 **등록 품명 일치**면 후보로 채점한다.
+- DB 컬럼 `bid_no, biz_div(용역/물품), elig, elig_note` — 이미 있는 공고는 매 실행 자격만 갱신하되 알던 값을 `unknown`으로 덮지 않는다.
 
 ## 바우처 수집 (`g2b_voucher.py`)
 - 기업마당 접수중 목록 `selectSIIA200View.do?rows=15&cpage=N` 전체(약 90페이지)를 훑어 로컬 필터. `keyword` 파라미터는 HTTP 500이라 쓰지 않는다. 기업마당 '분야' 값은 점수에 넣지 않는다.

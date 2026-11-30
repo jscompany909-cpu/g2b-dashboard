@@ -41,7 +41,8 @@ SMTP_HOST = os.environ.get("SMTP_HOST") or "smtp.daouoffice.com"
 SMTP_PORT = int(os.environ.get("SMTP_PORT") or "465")
 
 TOP_N = 5
-VOU_TOP_MIN = 5   # Top 후보 바우처: 핵심 키워드(t1) 1개 이상 + 관련도 하한 (index.html TOP_VOU_MIN 과 맞출 것)
+ELIG_LABEL = {"ok": "✅ 참가 가능", "open": "제한 없음", "mismatch": "⚠ 자격 불일치", "unknown": "자격 확인중"}
+VOU_TOP_MIN = 5  # Top 후보 바우처: 핵심 키워드(t1) 1개 이상 + 관련도 하한 (index.html TOP_VOU_MIN 과 맞출 것)
 
 
 def load(name: str) -> dict:
@@ -126,7 +127,9 @@ def build(bids: dict, pre: dict, vou: dict | None = None) -> tuple[str, str]:
     bid_min = int(bids.get("top_score") or 7)
     top_mix = (
         [{"kind": "bid", "key": r["id"], "title": r.get("title"),
-          "sub": (r.get("source") or "G2B") + " · " + (r.get("institution") or ""),
+          "sub": (r.get("source") or "G2B") + (" " + r["biz_div"] if r.get("biz_div") else "")
+                 + " · " + (r.get("institution") or "")
+                 + (" · " + ELIG_LABEL[r["elig"]] if r.get("elig") in ELIG_LABEL else ""),
           "badge": badge(int(r.get("score") or 0)), "score": int(r.get("score") or 0),
           "budget": fmt_budget(r.get("budget")),
           "end": r.get("end_date") if r.get("end_date") not in (None, "", "-") else ""}

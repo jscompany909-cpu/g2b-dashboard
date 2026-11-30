@@ -1,5 +1,6 @@
 import datetime
 import os
+import re
 import sqlite3
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -14,6 +15,30 @@ load_dotenv()
 # =====================================================================
 
 G2B_API_KEY = os.environ.get("G2B_API_KEY")
+
+# =====================================================================
+# 🪪 [경쟁입찰참가자격등록증 기준 — 2026-09-01 갱신본]
+#   등록 분야: 물품·용역 (공사 미등록)
+#   업종: 1426 소프트웨어사업자(패키지소프트웨어개발·공급사업)
+#         1468 소프트웨어사업자(컴퓨터관련서비스사업)
+#   물품(세부품명번호): 아래 MY_PRODUCTS
+#   등록증 내용이 바뀌면 이 블록만 고친다.
+# =====================================================================
+MY_LICENSES = {
+    "1426": "소프트웨어사업자(패키지소프트웨어개발·공급사업)",
+    "1468": "소프트웨어사업자(컴퓨터관련서비스사업)",
+}
+MY_PRODUCTS = {
+    "8111159901": "정보시스템개발서비스",
+    "4323320501": "보안소프트웨어",
+    "8111179901": "정보인프라구축서비스",
+    "8111189901": "정보시스템유지관리서비스",
+    "8111229901": "소프트웨어유지및지원서비스",
+}
+MY_PRODUCT_CLASSES = {no[:8] for no in MY_PRODUCTS}   # 공공조달분류(8자리) — 용역 품명제한 판정용
+
+SERVC_LOOKBACK_DAYS = 14   # 용역 목록: 키워드 후보 수집 범위 (DB에 누적되므로 30일 전체를 매일 다시 받지 않음)
+THNG_LOOKBACK_DAYS  = 7    # 물품 목록·구매대상물품·면허제한: 호출량(일일 한도) 고려
 
 def is_relevant(title):
     t = title.lower()
@@ -156,30 +181,48 @@ def _fetch_page(page_num, base_params, url, headers):
         return page_num, []
 
 
-G2B_WINDOW_DAYS = 7   # API '입력범위값 초과(07)' 방지: 조회 기간을 7일 단위로 분할
+API_BASE = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/"
+OP_SERVC   = "getBidPblancListInfoServcPPSSrch"       # 용역 입찰공고 목록
+OP_THNG    = "getBidPblancListInfoThngPPSSrch"        # 물품 입찰공고 목록
+OP_PRDCT   = "getBidPblancListInfoThngPurchsObjPrdct" # 물품 구매대상물품(세부품명번호)
+OP_LICENSE = "getBidPblancListInfoLicenseLimit"       # 면허(업종)제한 — '업종명/코드'
+
+G2B_WINDOW_DAYS = 7   # API '입력범위값 초과(07)' 방지: 조회 기간을 7일 이하 구간으로 분할
+MAX_PAGES = 100       # 구간당 100페이지 × 100건 = 최대 10,000건
+
+
+def fetch_range(op, days, window_days=G2B_WINDOW_DAYS):
+    """최근 days일을 window_days 구간으로 나눠 조회 (일시는 YYYYMMDDHHMM)"""
+    today = datetime.date.today()
+    start = today - datetime.timedelta(days=days - 1)
+    out = []
+    while start <= today:
+        end = min(start + datetime.timedelta(days=window_days - 1), today)
+        items = _fetch_g2b_window(op, start.strftime("%Y%m%d") + "0000", end.strftime("%Y%m%d") + "2359")
+        print(f"  ├─ [{op.replace('getBidPblancListInfo', '')}] {start} ~ {end}: {len(items)}건")
+        out.extend(items)
+        start = end + datetime.timedelta(days=1)
+    return out
+
+
+def _dedupe_notices(items):
+    seen, out = set(), []
+    for it in items:
+        key = (it.get("bidNtceNo", ""), it.get("bidNtceOrd", ""), it.get("bidNtceNm", ""))
+        if key not in seen:
+            seen.add(key)
+            out.append(it)
+    return out
 
 
 def fetch_g2b_raw_data():
-    """나라장터 용역 입찰공고 수집 — 최근 30일을 7일 구간으로 나눠 조회 (일시는 YYYYMMDDHHMM)"""
-    today = datetime.date.today()
-    start = today - datetime.timedelta(days=30)
-    all_items, seen = [], set()
-    while start <= today:
-        end = min(start + datetime.timedelta(days=G2B_WINDOW_DAYS - 1), today)
-        items = _fetch_g2b_window(start.strftime("%Y%m%d") + "0000", end.strftime("%Y%m%d") + "2359")
-        print(f"  ├─ {start} ~ {end}: {len(items)}건")
-        for it in items:
-            key = (it.get("bidNtceNo", ""), it.get("bidNtceOrd", ""), it.get("bidNtceNm", ""))
-            if key not in seen:
-                seen.add(key)
-                all_items.append(it)
-        start = end + datetime.timedelta(days=1)
-    return all_items
+    """(하위 호환) 나라장터 용역 입찰공고 수집"""
+    return _dedupe_notices(fetch_range(OP_SERVC, SERVC_LOOKBACK_DAYS))
 
 
-def _fetch_g2b_window(bgn, end):
+def _fetch_g2b_window(op, bgn, end):
     """단일 기간 구간 병렬 수집 (5개 페이지 동시 요청)"""
-    url = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServcPPSSrch"
+    url = API_BASE + op
     base_params = {
         "serviceKey": requests.utils.unquote(G2B_API_KEY),
         "numOfRows": "100",
@@ -188,19 +231,14 @@ def _fetch_g2b_window(bgn, end):
         "inqryEndDt": end,
     }
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-    MAX_PAGES = 100  # 100페이지 × 100건 = 최대 10000건
 
-    # 1페이지 먼저 받아서 데이터 있는지 확인
     _, first_items = _fetch_page(1, base_params, url, headers)
     if not first_items:
         return []
-
     all_items = list(first_items)
-
     if len(first_items) < 100:
-        return all_items  # 1페이지뿐
+        return all_items
 
-    # 2~MAX_PAGES 병렬 수집 (동시 5개)
     done = False
     with ThreadPoolExecutor(max_workers=5) as executor:
         futures = {
@@ -211,20 +249,100 @@ def _fetch_g2b_window(bgn, end):
             try:
                 page_num, items = future.result()
             except Exception:
-                # 취소된 future 또는 오류 — 스킵
                 continue
             if done:
                 continue
             if items:
                 all_items.extend(items)
-                print(f"  ├─ {page_num}페이지 {len(items)}건 수신")
             if len(items) < 100:
-                # 마지막 페이지 도달 — 나머지 취소 후 루프 종료
                 done = True
                 for f in futures:
                     f.cancel()
-
     return all_items
+
+
+# ── 참가자격 판정 (등록증 기준) ─────────────────────────────────────────────
+_CODE_RE = re.compile(r"(\d{4})")
+
+
+def build_license_map(rows):
+    """면허제한 행 → {공고번호: [(그룹, '업종명/코드', {코드들})]}"""
+    m = {}
+    for r in rows:
+        name = (r.get("lcnsLmtNm") or "").strip()
+        codes = set(_CODE_RE.findall(name.rsplit("/", 1)[-1] if "/" in name else name))
+        codes |= set(_CODE_RE.findall(r.get("permsnIndstrytyList") or ""))
+        m.setdefault(r.get("bidNtceNo", ""), []).append((r.get("lmtGrpNo", ""), name, codes))
+    return m
+
+
+def build_product_map(rows):
+    """구매대상물품 행 → {공고번호: {세부품명번호: 세부품명}}"""
+    m = {}
+    for r in rows:
+        no = (r.get("dtilPrdctClsfcNo") or "").strip()
+        if no:
+            m.setdefault(r.get("bidNtceNo", ""), {})[no] = r.get("dtilPrdctClsfcNoNm", "")
+    return m
+
+
+def judge_eligibility(item, biz_div, lic_map, prd_map):
+    """등록증(업종·물품) 기준 참가자격 판정 → (elig, note)
+       elig: ok(자격 일치) / open(제한 없음) / mismatch(자격 불일치) / unknown(제한 정보 미수집)"""
+    bid = item.get("bidNtceNo", "")
+    ok, bad, unknown = [], [], []
+
+    # 업종(면허) 제한
+    if (item.get("indstrytyLmtYn") or "").upper() == "Y":
+        rows = lic_map.get(bid)
+        if rows is None:
+            unknown.append("업종제한 정보 미수집")
+        else:
+            hit = sorted({c for _, _, codes in rows for c in codes} & set(MY_LICENSES))
+            if hit:
+                ok.append("업종 일치 " + "·".join(hit))
+            else:
+                names = list(dict.fromkeys(n for _, n, _ in rows))
+                bad.append("업종 제한: " + ", ".join(names[:3]) + (" 외" if len(names) > 3 else ""))
+
+    # 품명 제한
+    if (item.get("prdctClsfcLmtYn") or "").upper() == "Y":
+        if biz_div == "물품":
+            nos = prd_map.get(bid)
+            if nos is None:
+                unknown.append("품명 정보 미수집")
+            else:
+                hit = sorted(set(nos) & set(MY_PRODUCTS))
+                if hit:
+                    ok.append("품명 일치 " + "·".join(MY_PRODUCTS[h] for h in hit))
+                else:
+                    bad.append("품명 제한: " + ", ".join(list(nos.values())[:3]))
+        else:
+            cls = (item.get("pubPrcrmntClsfcNo") or "")[:8]
+            if cls in MY_PRODUCT_CLASSES:
+                ok.append("품명 일치 " + (item.get("pubPrcrmntClsfcNm") or cls))
+            else:
+                bad.append("품명 제한: " + (item.get("pubPrcrmntClsfcNm") or cls or "미상"))
+    elif biz_div == "물품":
+        hit = sorted(set(prd_map.get(bid, {})) & set(MY_PRODUCTS))
+        if hit:
+            ok.append("품명 일치 " + "·".join(MY_PRODUCTS[h] for h in hit))
+
+    if bad:
+        return "mismatch", " / ".join(bad + ok)
+    if unknown:
+        return "unknown", " / ".join(unknown + ok)
+    if ok:
+        return "ok", " / ".join(ok)
+    return "open", "업종·품명 제한 없음"
+
+
+def _parse_budget(item):
+    raw = item.get("presmptPrce") or item.get("asignBdgtAmt") or "0"
+    try:
+        return int(float(str(raw).replace(",", ""))) if str(raw).strip() else 0
+    except (ValueError, TypeError):
+        return 0
 
 
 def run_innotium_reinforced_pipeline():
@@ -256,18 +374,55 @@ def run_innotium_reinforced_pipeline():
     """)
     # 기존 DB 컬럼 마이그레이션
     existing_cols = [r[1] for r in cursor.execute("PRAGMA table_info(announcements)").fetchall()]
-    if "source" not in existing_cols:
-        cursor.execute("ALTER TABLE announcements ADD COLUMN source TEXT DEFAULT 'G2B'")
-    if "budget" not in existing_cols:
-        cursor.execute("ALTER TABLE announcements ADD COLUMN budget INTEGER DEFAULT 0")
+    for col, ddl in (("source", "TEXT DEFAULT 'G2B'"), ("budget", "INTEGER DEFAULT 0"),
+                     ("bid_no", "TEXT"), ("biz_div", "TEXT"), ("elig", "TEXT"), ("elig_note", "TEXT")):
+        if col not in existing_cols:
+            cursor.execute(f"ALTER TABLE announcements ADD COLUMN {col} {ddl}")
     conn.commit()
 
-    # ── 1. 나라장터 G2B 수집 ──────────────────────────────────────────────────
-    print("📡 나라장터 G2B 수집 중...")
-    g2b_items = fetch_g2b_raw_data()
-    print(f" └─ G2B: {len(g2b_items)}건")
-    for item in g2b_items:
-        item.setdefault("source", "G2B")
+    # ── 1. 나라장터: 용역·물품 목록 + 참가자격 판정 자료 ──────────────────────
+    print(f"📡 나라장터 용역 수집 중 (최근 {SERVC_LOOKBACK_DAYS}일)...")
+    servc = _dedupe_notices(fetch_range(OP_SERVC, SERVC_LOOKBACK_DAYS))
+    print(f" └─ 용역: {len(servc)}건")
+    print(f"📡 나라장터 물품 수집 중 (최근 {THNG_LOOKBACK_DAYS}일)...")
+    thng = _dedupe_notices(fetch_range(OP_THNG, THNG_LOOKBACK_DAYS))
+    print(f" └─ 물품: {len(thng)}건")
+    prd_map = build_product_map(fetch_range(OP_PRDCT, THNG_LOOKBACK_DAYS))
+    print(f" └─ 물품 세부품명: 공고 {len(prd_map)}건")
+    lic_map = build_license_map(fetch_range(OP_LICENSE, THNG_LOOKBACK_DAYS, window_days=2))
+    print(f" └─ 면허(업종)제한: 공고 {len(lic_map)}건")
+
+    g2b_items = []
+    for div, rows in (("용역", servc), ("물품", thng)):
+        for it in rows:
+            it["source"] = "G2B"
+            it["_biz_div"] = div
+            it["_elig"], it["_elig_note"] = judge_eligibility(it, div, lic_map, prd_map)
+            it["_prdct_hit"] = div == "물품" and bool(set(prd_map.get(it.get("bidNtceNo", ""), {})) & set(MY_PRODUCTS))
+            g2b_items.append(it)
+    elig_cnt = {}
+    for it in g2b_items:
+        elig_cnt[it["_elig"]] = elig_cnt.get(it["_elig"], 0) + 1
+    print(f" └─ 참가자격 판정: {elig_cnt}")
+
+    # 이미 DB에 있는 나라장터 공고는 자격 정보만 갱신 (알던 값을 '미수집'으로 덮지 않음)
+    upd = 0
+    for it in g2b_items:
+        title = it.get("bidNtceNm", "").strip()
+        if not title:
+            continue
+        if it["_elig"] == "unknown":
+            cursor.execute(
+                "UPDATE announcements SET bid_no=?, biz_div=?, "
+                "elig=COALESCE(elig, 'unknown'), elig_note=COALESCE(elig_note, ?) WHERE title=? AND source='G2B'",
+                (it.get("bidNtceNo", ""), it["_biz_div"], it["_elig_note"], title))
+        else:
+            cursor.execute(
+                "UPDATE announcements SET bid_no=?, biz_div=?, elig=?, elig_note=? WHERE title=? AND source='G2B'",
+                (it.get("bidNtceNo", ""), it["_biz_div"], it["_elig"], it["_elig_note"], title))
+        upd += cursor.rowcount
+    conn.commit()
+    print(f" └─ 기존 DB 공고 자격 갱신: {upd}건")
 
     # ── 2. 외부 사이트 수집 (KISA, NIPA, IITP) ────────────────────────────────
     print("📡 외부 사이트 수집 중 (KISA / NIPA / IITP)...")
@@ -275,21 +430,21 @@ def run_innotium_reinforced_pipeline():
     print(f" └─ 외부: {len(ext_items)}건")
 
     all_items = g2b_items + ext_items
-    print(f"📦 전체 수집: {len(all_items)}건 (G2B {len(g2b_items)} + 외부 {len(ext_items)})")
+    print(f"📦 전체 수집: {len(all_items)}건 (나라장터 {len(g2b_items)} + 외부 {len(ext_items)})")
 
     if not all_items:
         print("⚠️ 수집된 항목이 없습니다.")
         conn.close()
         return
 
-    # ── 3. 키워드 필터 + 중복 제거 ───────────────────────────────────────────
-    already_in_db = 0
-    keyword_match = 0
-    candidates = []
+    # ── 3. 후보 선정: 키워드 매칭 또는 (물품) 등록 품명 일치 + 중복 제거 ───────
+    already_in_db = keyword_match = prdct_match = 0
+    candidates, seen_titles = [], set()
     for item in all_items:
         title = item.get("bidNtceNm", "").strip()
-        if not title:
+        if not title or title in seen_titles:
             continue
+        seen_titles.add(title)
         cursor.execute("SELECT 1 FROM announcements WHERE title = ?", (title,))
         if cursor.fetchone():
             already_in_db += 1
@@ -297,15 +452,19 @@ def run_innotium_reinforced_pipeline():
         if is_relevant(title):
             keyword_match += 1
             candidates.append(item)
+        elif item.get("_prdct_hit"):
+            prdct_match += 1
+            candidates.append(item)
 
-    print(f"🔎 전체: {len(all_items)}건 → 키워드 매칭: {keyword_match}건 → 중복 스킵: {already_in_db}건 → 신규 채점: {len(candidates)}건")
+    print(f"🔎 전체: {len(all_items)}건 → 중복 스킵: {already_in_db}건 → 키워드 매칭: {keyword_match}건"
+          f" + 등록 품명 일치(물품): {prdct_match}건 → 신규 채점: {len(candidates)}건")
 
     if not candidates:
         print("✅ 신규 항목 없음")
         conn.close()
         return
 
-    # ── 4. Qwen 병렬 채점 ────────────────────────────────────────────────────
+    # ── 4. AI 병렬 채점 ──────────────────────────────────────────────────────
     def score_item(item):
         title = item.get("bidNtceNm", "").strip()
         score, tag, reason = ask_local_qwen_scoring(title)
@@ -323,22 +482,25 @@ def run_innotium_reinforced_pipeline():
             end_date_raw = item.get("bidClsDt") or item.get("bidClseDateTime") or item.get("bidClseDt") or ""
             end_date    = end_date_raw[:10] if end_date_raw.strip() else "-"
             link        = item.get("bidNtceDtlUrl", "")
-            # 추정가격(presmptPrce) → 없으면 배정예산액(asignBdgtAmt)
-            budget_raw  = item.get("presmptPrce") or item.get("asignBdgtAmt") or "0"
-            try:
-                budget = int(float(str(budget_raw).replace(",", ""))) if str(budget_raw).strip() else 0
-            except (ValueError, TypeError):
-                budget = 0
+            budget      = _parse_budget(item)
+            is_g2b      = "_biz_div" in item
 
             cursor.execute("""
                 INSERT OR IGNORE INTO announcements
-                (institution, title, reg_date, end_date, link, score, category_tag, ai_reason, source, budget)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            """, (institution, title, reg_date, end_date, link, score, tag, reason, source, budget))
+                (institution, title, reg_date, end_date, link, score, category_tag, ai_reason, source, budget,
+                 bid_no, biz_div, elig, elig_note)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """, (institution, title, reg_date, end_date, link, score, tag, reason, source, budget,
+                  item.get("bidNtceNo") if is_g2b else None,
+                  item.get("_biz_div") if is_g2b else None,
+                  item.get("_elig") if is_g2b else None,
+                  item.get("_elig_note") if is_g2b else None))
 
             if cursor.rowcount > 0:
                 new_inserted_count += 1
-                print(f"📊 [{new_inserted_count}건] [{source}] [{tag}] {score}점 → {title}")
+                div = f"/{item['_biz_div']}" if is_g2b else ""
+                elig = f" [{item['_elig']}]" if is_g2b else ""
+                print(f"📊 [{new_inserted_count}건] [{source}{div}] [{tag}] {score}점{elig} → {title}")
 
     conn.commit()
     conn.close()
