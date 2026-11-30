@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 89,
-    "top7": 2,
-    "total": 327,
-    "deadline": 3
+    "new_week": 103,
+    "top7": 5,
+    "total": 341,
+    "deadline": 8
   },
   "top": [
     {
@@ -17,7 +17,26 @@
       "ai_reason": "클라우드 기반 통합백업시스템 구축은 랜섬웨어 방어 및 보안백업 솔루션과 직접 관련.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845319&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 669711673
+      "budget": 669711673,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 440,
+      "institution": "분당서울대학교병원",
+      "title": "AX-Ready 서버 및 서버보안솔루션 구매(재공고)",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "AI 기반 업무혁신(AX), 서버보안솔루션",
+      "ai_reason": "AX 플랫폼 및 서버보안솔루션 구축은 이노티움의 직접 납품 가능 제품군에 해당.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855953&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 400,
@@ -30,7 +49,42 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 433,
+      "institution": "대전과학기술대학교",
+      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-11-30",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 123636364,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 435,
+      "institution": "광주과학기술원",
+      "title": "정보보호시스템 및 전산망 유지보수 장비",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 36300000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 데스크톱컴퓨터"
     }
   ],
   "new": [
@@ -45,7 +99,10 @@
       "ai_reason": "개인정보 유출 방지 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련이 있어 납품 가능.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803448&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 39863636
+      "budget": 39863636,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 336,
@@ -58,7 +115,10 @@
       "ai_reason": "문서중앙화 구축과 백업 솔루션은 이노티움의 핵심 제품군에 해당.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805162&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 85818182
+      "budget": 85818182,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 353,
@@ -71,7 +131,10 @@
       "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련이 있어 이노티움 제품 납품 가능.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813706&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 14198645
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 376,
@@ -84,7 +147,10 @@
       "ai_reason": "문서 보안 관련 솔루션으로 이노티움의 문서중앙화 및 DLP 제품군과 직접 연관성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825226&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 115596041
+      "budget": 115596041,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 386,
@@ -97,7 +163,10 @@
       "ai_reason": "문서중앙화 시스템 고도화는 이노티움의 핵심 제품군에 직접 해당.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803932&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 136970000
+      "budget": 136970000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 411,
@@ -110,7 +179,42 @@
       "ai_reason": "클라우드 기반 통합백업시스템 구축은 랜섬웨어 방어 및 보안백업 솔루션과 직접 관련.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845319&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 669711673
+      "budget": 669711673,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 440,
+      "institution": "분당서울대학교병원",
+      "title": "AX-Ready 서버 및 서버보안솔루션 구매(재공고)",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "AI 기반 업무혁신(AX), 서버보안솔루션",
+      "ai_reason": "AX 플랫폼 및 서버보안솔루션 구축은 이노티움의 직접 납품 가능 제품군에 해당.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855953&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 443,
+      "institution": "조달청",
+      "title": "통합백업시스템 증설 물품 구매",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-11-27",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "보안백업 솔루션은 이노티움의 직접 납품 가능한 핵심 제품군에 포함됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859349&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 358900000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 351,
@@ -123,7 +227,10 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 이노티움의 제품군과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813437&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 362,
@@ -136,7 +243,10 @@
       "ai_reason": "고유식별정보 암호화는 개인정보보호 솔루션의 일부로 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816570&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 66500000
+      "budget": 66500000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 400,
@@ -149,7 +259,42 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 433,
+      "institution": "대전과학기술대학교",
+      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-11-30",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 123636364,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 435,
+      "institution": "광주과학기술원",
+      "title": "정보보호시스템 및 전산망 유지보수 장비",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 36300000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 데스크톱컴퓨터"
     },
     {
       "id": 283,
@@ -162,7 +307,10 @@
       "ai_reason": "가상화 소프트웨어 구매는 일부 관련성이 있으나, 이노티움의 핵심 제품군과 직접적인 납품 가능성은 낮음.",
       "link": "https://www.kisa.or.kr/403/form?postSeq=10958&page=1",
       "source": "KISA",
-      "budget": 0
+      "budget": 0,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 342,
@@ -175,7 +323,10 @@
       "ai_reason": "백업시스템은 랜섬웨어 방어 및 보안백업 솔루션과 일부 관련 있으나, 데이터 이관은 직접적인 납품과는 거리가 있음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01729070&bidPbancOrd=001",
       "source": "G2B",
-      "budget": 76380000
+      "budget": 76380000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 338,
@@ -188,7 +339,10 @@
       "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 가까워 관련성이 낮음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805743&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 156327273
+      "budget": 156327273,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 359,
@@ -201,7 +355,10 @@
       "ai_reason": "유지보수는 납품·구축과는 다르며, 이노티움의 핵심 사업과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815409&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 26366047
+      "budget": 26366047,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 361,
@@ -214,7 +371,10 @@
       "ai_reason": "개인정보 원본 AI 학습 기술지원은 이노티움의 직접 납품 제품군과 낮은 관련성을 가짐.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816374&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 688058362
+      "budget": 688058362,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 383,
@@ -227,7 +387,10 @@
       "ai_reason": "유지보수 계약은 이노티움의 납품·구축 사업과 직접적 연관성이 낮음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829729&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 49154545
+      "budget": 49154545,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 391,
@@ -240,7 +403,10 @@
       "ai_reason": "유지보수 관련 사업으로 이노티움의 직접 납품 가능한 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829730&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 140987120
+      "budget": 140987120,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 428,
@@ -253,7 +419,10 @@
       "ai_reason": "유지보수 중심 사업으로 이노티움의 직접 납품 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855859&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 32904545
+      "budget": 32904545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 430,
@@ -266,10 +435,93 @@
       "ai_reason": "유지관리 사업은 직접적인 납품보다는 운영 및 관리에 초점이 맞춰져 있어 이노티움의 핵심 사업과 낮은 관련성을 가짐.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856679&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 1680401818
+      "budget": 1680401818,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 432,
+      "institution": "대구광역시 수성구",
+      "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "유지보수, 암호화장비",
+      "ai_reason": "유지보수 용역은 이노티움의 납품·구축 사업과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863442&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 43754545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 439,
+      "institution": "분당서울대학교병원",
+      "title": "DDoS 대응장비 구매",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "DDoS 대응",
+      "ai_reason": "DDoS 대응장비는 이노티움의 핵심 제품군과 직접적 연관성이 낮으며, 보안 솔루션 구축과 일부 관련성만 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856025&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 441,
+      "institution": "전북특별자치도 전주시",
+      "title": "효자노인복지관 전산장비(통합회원관리시스템) 구축 기자재 구입(긴급)",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-02",
+      "score": 2,
+      "category_tag": "통합회원관리시스템",
+      "ai_reason": "전산장비 및 회원관리시스템은 보안 소프트웨어 직접 납품과 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855388&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 96440000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 444,
+      "institution": "국토안전관리원",
+      "title": "백업시스템 증설을 위한 전산장비(VTL, PTL 드라이브) 구축",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "백업시스템, 전산장비",
+      "ai_reason": "백업 관련성이 있으나 하드웨어 중심으로 이노티움 제품 직접 납품과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860627&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 447800000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 디스크어레이"
     }
   ],
   "deadline": [
+    {
+      "id": 433,
+      "institution": "대전과학기술대학교",
+      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-11-30",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 123636364,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
     {
       "id": 391,
       "institution": "한전KDN(주)",
@@ -281,7 +533,10 @@
       "ai_reason": "유지보수 관련 사업으로 이노티움의 직접 납품 가능한 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829730&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 140987120
+      "budget": 140987120,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 400,
@@ -294,7 +549,10 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 428,
@@ -307,7 +565,74 @@
       "ai_reason": "유지보수 중심 사업으로 이노티움의 직접 납품 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855859&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 32904545
+      "budget": 32904545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 435,
+      "institution": "광주과학기술원",
+      "title": "정보보호시스템 및 전산망 유지보수 장비",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 36300000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 데스크톱컴퓨터"
+    },
+    {
+      "id": 441,
+      "institution": "전북특별자치도 전주시",
+      "title": "효자노인복지관 전산장비(통합회원관리시스템) 구축 기자재 구입(긴급)",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-02",
+      "score": 2,
+      "category_tag": "통합회원관리시스템",
+      "ai_reason": "전산장비 및 회원관리시스템은 보안 소프트웨어 직접 납품과 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855388&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 96440000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 432,
+      "institution": "대구광역시 수성구",
+      "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "유지보수, 암호화장비",
+      "ai_reason": "유지보수 용역은 이노티움의 납품·구축 사업과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863442&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 43754545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 444,
+      "institution": "국토안전관리원",
+      "title": "백업시스템 증설을 위한 전산장비(VTL, PTL 드라이브) 구축",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "백업시스템, 전산장비",
+      "ai_reason": "백업 관련성이 있으나 하드웨어 중심으로 이노티움 제품 직접 납품과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860627&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 447800000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 디스크어레이"
     }
   ],
   "inst_top10": [
@@ -321,7 +646,7 @@
     },
     {
       "name": "조달청",
-      "cnt": 19
+      "cnt": 21
     },
     {
       "name": "한전KDN(주)",
@@ -378,6 +703,10 @@
       "cnt": 6
     },
     {
+      "tag": "보안 컨설팅",
+      "cnt": 5
+    },
+    {
       "tag": "유지관리, 용역",
       "cnt": 4
     },
@@ -386,15 +715,15 @@
       "cnt": 4
     },
     {
-      "tag": "보안 컨설팅",
-      "cnt": 4
-    },
-    {
       "tag": "보안 관제, 유지관리",
       "cnt": 4
     },
     {
       "tag": "개인정보영향평가, PIA, 컨설팅",
+      "cnt": 4
+    },
+    {
+      "tag": "개인정보영향평가",
       "cnt": 4
     },
     {
@@ -408,13 +737,41 @@
     {
       "tag": "유지관리, 관제",
       "cnt": 3
-    },
-    {
-      "tag": "보안 컨설팅, 개인정보영향평가",
-      "cnt": 3
     }
   ],
   "raw": [
+    {
+      "id": 432,
+      "institution": "대구광역시 수성구",
+      "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "유지보수, 암호화장비",
+      "ai_reason": "유지보수 용역은 이노티움의 납품·구축 사업과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863442&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 43754545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 434,
+      "institution": "교육부",
+      "title": "2026년도 보육통합정보시스템 개인정보 영향평가 사업 계약",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 0,
+      "category_tag": "개인정보영향평가",
+      "ai_reason": "개인정보영향평가는 컨설팅·진단 사업으로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864211&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 54545455,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
     {
       "id": 430,
       "institution": "조달청",
@@ -426,7 +783,10 @@
       "ai_reason": "유지관리 사업은 직접적인 납품보다는 운영 및 관리에 초점이 맞춰져 있어 이노티움의 핵심 사업과 낮은 관련성을 가짐.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856679&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 1680401818
+      "budget": 1680401818,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 431,
@@ -439,7 +799,74 @@
       "ai_reason": "보안 교육·훈련 및 프로그램 운영은 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862049&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 86181818
+      "budget": 86181818,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 445,
+      "institution": "건국대학교",
+      "title": "[대학혁신지원사업] 건국대학교 ADOBE ETLA 라이센스 (3년+3개월)",
+      "reg_date": "2026-11-27",
+      "end_date": "2026-11-20",
+      "score": 0,
+      "category_tag": "소프트웨어 라이센스",
+      "ai_reason": "ADOBE ETLA 라이센스는 보안 소프트웨어 구축과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01824319&bidPbancOrd=001",
+      "source": "G2B",
+      "budget": 1072436625,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 소프트웨어유지및지원서비스"
+    },
+    {
+      "id": 443,
+      "institution": "조달청",
+      "title": "통합백업시스템 증설 물품 구매",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-11-27",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "보안백업 솔루션은 이노티움의 직접 납품 가능한 핵심 제품군에 포함됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859349&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 358900000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 441,
+      "institution": "전북특별자치도 전주시",
+      "title": "효자노인복지관 전산장비(통합회원관리시스템) 구축 기자재 구입(긴급)",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-02",
+      "score": 2,
+      "category_tag": "통합회원관리시스템",
+      "ai_reason": "전산장비 및 회원관리시스템은 보안 소프트웨어 직접 납품과 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855388&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 96440000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 444,
+      "institution": "국토안전관리원",
+      "title": "백업시스템 증설을 위한 전산장비(VTL, PTL 드라이브) 구축",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "백업시스템, 전산장비",
+      "ai_reason": "백업 관련성이 있으나 하드웨어 중심으로 이노티움 제품 직접 납품과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860627&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 447800000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 디스크어레이"
     },
     {
       "id": 429,
@@ -452,7 +879,42 @@
       "ai_reason": "보안 관제 및 유지보수는 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858628&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 1112910000
+      "budget": 1112910000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 442,
+      "institution": "한양대학교 에리카산학협력단",
+      "title": "한양대에리카 데이터보안활용혁신융합사업단_ GPU 구매 _261126",
+      "reg_date": "2026-11-26",
+      "end_date": "2026-12-01",
+      "score": 0,
+      "category_tag": "GPU 구매",
+      "ai_reason": "하드웨어 구매로 이노티움의 보안 소프트웨어/솔루션 납품과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858754&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 81750000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 440,
+      "institution": "분당서울대학교병원",
+      "title": "AX-Ready 서버 및 서버보안솔루션 구매(재공고)",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "AI 기반 업무혁신(AX), 서버보안솔루션",
+      "ai_reason": "AX 플랫폼 및 서버보안솔루션 구축은 이노티움의 직접 납품 가능 제품군에 해당.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855953&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 428,
@@ -465,7 +927,26 @@
       "ai_reason": "유지보수 중심 사업으로 이노티움의 직접 납품 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855859&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 32904545
+      "budget": 32904545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 439,
+      "institution": "분당서울대학교병원",
+      "title": "DDoS 대응장비 구매",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "DDoS 대응",
+      "ai_reason": "DDoS 대응장비는 이노티움의 핵심 제품군과 직접적 연관성이 낮으며, 보안 솔루션 구축과 일부 관련성만 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856025&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 425,
@@ -478,7 +959,10 @@
       "ai_reason": "감리 전용 사업으로 이노티움의 납품·구축 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855248&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 181818182
+      "budget": 181818182,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 426,
@@ -491,7 +975,10 @@
       "ai_reason": "감리 및 개인정보영향평가는 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01846686&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 135454545
+      "budget": 135454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 427,
@@ -504,7 +991,74 @@
       "ai_reason": "이노티움은 납품·구축 사업에 집중하며 운영·유지관리 용역은 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856235&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 761536364
+      "budget": 761536364,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 437,
+      "institution": "조달청",
+      "title": "상용SW 제3자단가(품목추가)(KCDS-GUARD v1.2_씨크랩)",
+      "reg_date": "2026-11-25",
+      "end_date": "2026-11-26",
+      "score": 0,
+      "category_tag": "보안 컨설팅",
+      "ai_reason": "씨크랩은 보안 컨설팅 및 감사 관련 제품으로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851430&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 90000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 438,
+      "institution": "분당서울대학교병원",
+      "title": "ECMO 시뮬레이터 1SET 구매",
+      "reg_date": "2026-11-25",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "의료 시뮬레이터, ECMO",
+      "ai_reason": "의료 장비 구매로 보안 소프트웨어/솔루션 납품과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855873&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 433,
+      "institution": "대전과학기술대학교",
+      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-11-30",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 123636364,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 435,
+      "institution": "광주과학기술원",
+      "title": "정보보호시스템 및 전산망 유지보수 장비",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "보안 솔루션 구축",
+      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 36300000,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 데스크톱컴퓨터"
     },
     {
       "id": 422,
@@ -517,7 +1071,10 @@
       "ai_reason": "유지관리 서비스는 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847096&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 316676364
+      "budget": 316676364,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 423,
@@ -530,7 +1087,10 @@
       "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853670&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 22647273
+      "budget": 22647273,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 424,
@@ -543,7 +1103,26 @@
       "ai_reason": "감리 사업은 이노티움의 납품·구축 특성과 무관합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849455&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 1000000000
+      "budget": 1000000000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 436,
+      "institution": "전남대학교 정보화본부",
+      "title": "생애전주기 AI교육 실습용 AI 플랫폼 임차",
+      "reg_date": "2026-11-24",
+      "end_date": "2026-12-04",
+      "score": 0,
+      "category_tag": "교육, AI 플랫폼 임차",
+      "ai_reason": "교육 및 플랫폼 임차는 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849020&bidPbancOrd=001",
+      "source": "G2B",
+      "budget": 136363636,
+      "biz_div": "물품",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 교육용소프트웨어"
     },
     {
       "id": 414,
@@ -556,7 +1135,10 @@
       "ai_reason": "보험 가입은 이노티움의 보안 솔루션 납품과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845178&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 27272727
+      "budget": 27272727,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 416,
@@ -569,7 +1151,10 @@
       "ai_reason": "컨설팅 및 평가 중심 사업으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842378&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 147810909
+      "budget": 147810909,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 417,
@@ -582,7 +1167,10 @@
       "ai_reason": "개인정보 영향평가는 컨설팅·감사 영역으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850453&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 40000000
+      "budget": 40000000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 418,
@@ -595,7 +1183,10 @@
       "ai_reason": "유지관리 및 서비스 용역은 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849906&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 206910909
+      "budget": 206910909,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 419,
@@ -608,7 +1199,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅·감사·진단 전용으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849816&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 90000000
+      "budget": 90000000,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 420,
@@ -621,7 +1215,10 @@
       "ai_reason": "감리용역은 이노티움의 사업 영역인 보안 소프트웨어/솔루션 납품과 무관합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849673&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 145680000
+      "budget": 145680000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 421,
@@ -634,7 +1231,10 @@
       "ai_reason": "이노티움 사업 특성과 무관하며 컨설팅/교육/진단 전용 사업임.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849360&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 32248182
+      "budget": 32248182,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 411,
@@ -647,7 +1247,10 @@
       "ai_reason": "클라우드 기반 통합백업시스템 구축은 랜섬웨어 방어 및 보안백업 솔루션과 직접 관련.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845319&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 669711673
+      "budget": 669711673,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 412,
@@ -660,7 +1263,10 @@
       "ai_reason": "이노티움은 모의해킹과 같은 컨설팅·진단 서비스를 제공하지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845353&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 550000000
+      "budget": 550000000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 413,
@@ -673,7 +1279,10 @@
       "ai_reason": "창업지원 및 서비스 운영은 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845648&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 72727273
+      "budget": 72727273,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 407,
@@ -686,7 +1295,10 @@
       "ai_reason": "유지관리 사업은 납품·구축이 아닌 서비스 제공에 해당합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840831&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 100000000
+      "budget": 100000000,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 408,
@@ -699,7 +1311,10 @@
       "ai_reason": "유지보수는 납품·구축과 무관하며 이노티움 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840434&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 109090909
+      "budget": 109090909,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 399,
@@ -712,7 +1327,10 @@
       "ai_reason": "이노티움은 모의해킹 및 컨설팅 사업을 수행하지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01838243&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 19300000
+      "budget": 19300000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 401,
@@ -725,7 +1343,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅/감사/진단 전용으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837741&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 163636364
+      "budget": 163636364,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 402,
@@ -738,7 +1359,10 @@
       "ai_reason": "유지보수는 납품·구축이 아닌 서비스로 이노티움 사업 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837642&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 26366047
+      "budget": 26366047,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 403,
@@ -751,7 +1375,10 @@
       "ai_reason": "유지보수는 납품·구축과 무관하며 이노티움 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840190&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 112424545
+      "budget": 112424545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468 / 품명 일치 정보시스템유지관리서비스"
     },
     {
       "id": 404,
@@ -764,7 +1391,10 @@
       "ai_reason": "관제 및 유지보수 용역은 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840361&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 147109091
+      "budget": 147109091,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 400,
@@ -777,7 +1407,10 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 283,
@@ -790,7 +1423,10 @@
       "ai_reason": "가상화 소프트웨어 구매는 일부 관련성이 있으나, 이노티움의 핵심 제품군과 직접적인 납품 가능성은 낮음.",
       "link": "https://www.kisa.or.kr/403/form?postSeq=10958&page=1",
       "source": "KISA",
-      "budget": 0
+      "budget": 0,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 395,
@@ -803,7 +1439,10 @@
       "ai_reason": "보안 소프트웨어 납품과 무관하며 관리 시스템 구축은 이노티움 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828456&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 272727273
+      "budget": 272727273,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 398,
@@ -816,7 +1455,10 @@
       "ai_reason": "행사 운영 및 교육 관련 사업으로 이노티움의 보안 솔루션 납품과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836488&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 545454545
+      "budget": 545454545,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 391,
@@ -829,7 +1471,10 @@
       "ai_reason": "유지보수 관련 사업으로 이노티움의 직접 납품 가능한 제품군과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829730&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 140987120
+      "budget": 140987120,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 390,
@@ -842,7 +1487,10 @@
       "ai_reason": "디지털 포렌식 및 유지관리는 컨설팅·조사·감사 영역으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831522&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 272727273
+      "budget": 272727273,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 392,
@@ -855,7 +1503,10 @@
       "ai_reason": "보안 교육·훈련 및 교류 프로그램 운영은 이노티움의 사업 범위와 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831475&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 86181818
+      "budget": 86181818,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 396,
@@ -868,7 +1519,10 @@
       "ai_reason": "컨설팅 및 진단 전용 사업으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831827&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 72713899
+      "budget": 72713899,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 386,
@@ -881,7 +1535,10 @@
       "ai_reason": "문서중앙화 시스템 고도화는 이노티움의 핵심 제품군에 직접 해당.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803932&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 136970000
+      "budget": 136970000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 383,
@@ -894,7 +1551,10 @@
       "ai_reason": "유지보수 계약은 이노티움의 납품·구축 사업과 직접적 연관성이 낮음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829729&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 49154545
+      "budget": 49154545,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 379,
@@ -907,7 +1567,10 @@
       "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828163&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 346809782
+      "budget": 346809782,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 381,
@@ -920,7 +1583,10 @@
       "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 해당합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828788&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 230501818
+      "budget": 230501818,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 384,
@@ -933,7 +1599,10 @@
       "ai_reason": "컨설팅 및 관리수준 강화는 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829531&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 180472727
+      "budget": 180472727,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 387,
@@ -946,7 +1615,10 @@
       "ai_reason": "운영 및 관리 중심 사업으로 이노티움의 납품·구축 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829309&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 890909091
+      "budget": 890909091,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 389,
@@ -959,7 +1631,10 @@
       "ai_reason": "보안 관제 및 유지관리는 이노티움의 납품·구축 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01830431&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 136363636
+      "budget": 136363636,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 377,
@@ -972,7 +1647,10 @@
       "ai_reason": "개인정보 영향평가는 컨설팅·감사·진단 영역으로 이노티움 사업과 무관합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825281&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 136333968
+      "budget": 136333968,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 378,
@@ -985,7 +1663,10 @@
       "ai_reason": "유지보수 용역은 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825732&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 134852727
+      "budget": 134852727,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 376,
@@ -998,7 +1679,10 @@
       "ai_reason": "문서 보안 관련 솔루션으로 이노티움의 문서중앙화 및 DLP 제품군과 직접 연관성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825226&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 115596041
+      "budget": 115596041,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 375,
@@ -1011,7 +1695,10 @@
       "ai_reason": "유지보수 및 관제 서비스는 이노티움의 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825162&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 40207472
+      "budget": 40207472,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 371,
@@ -1024,7 +1711,10 @@
       "ai_reason": "유지관리 및 운영은 컨설팅·감사·관제·교육에 해당하며 이노티움의 납품·구축 사업과 무관합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01820101&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 677272727
+      "budget": 677272727,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 372,
@@ -1037,7 +1727,10 @@
       "ai_reason": "유지보수 용역은 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817616&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 142774545
+      "budget": 142774545,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 373,
@@ -1050,7 +1743,10 @@
       "ai_reason": "유지관리 및 관제 서비스는 이노티움의 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01818024&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 66909091
+      "budget": 66909091,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 374,
@@ -1063,7 +1759,10 @@
       "ai_reason": "교육·훈련 중심으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01822113&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 90000000
+      "budget": 90000000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 388,
@@ -1076,7 +1775,10 @@
       "ai_reason": "감리 전용 사업으로 이노티움의 납품·구축 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816905&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 449090909
+      "budget": 449090909,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 362,
@@ -1089,7 +1791,10 @@
       "ai_reason": "고유식별정보 암호화는 개인정보보호 솔루션의 일부로 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816570&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 66500000
+      "budget": 66500000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 361,
@@ -1102,7 +1807,10 @@
       "ai_reason": "개인정보 원본 AI 학습 기술지원은 이노티움의 직접 납품 제품군과 낮은 관련성을 가짐.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816374&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 688058362
+      "budget": 688058362,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 363,
@@ -1115,7 +1823,10 @@
       "ai_reason": "이노티움은 컨설팅·감사·진단·평가 사업을 수행하지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816679&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 39990909
+      "budget": 39990909,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 364,
@@ -1128,7 +1839,10 @@
       "ai_reason": "유지관리 및 관제 서비스는 이노티움 사업 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01811838&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 330295455
+      "budget": 330295455,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 366,
@@ -1141,7 +1855,10 @@
       "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 해당합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813089&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 331436364
+      "budget": 331436364,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 367,
@@ -1154,7 +1871,10 @@
       "ai_reason": "유지관리 용역은 컨설팅·감사·교육에 가까워 이노티움 사업과 무관.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817315&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 199302727
+      "budget": 199302727,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 369,
@@ -1167,7 +1887,10 @@
       "ai_reason": "이노티움은 납품·구축 전문 기업으로 유지관리 및 운영위탁 사업은 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816161&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 2581521818
+      "budget": 2581521818,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 370,
@@ -1180,7 +1903,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅·감사·진단 영역으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01819354&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 45454545
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 359,
@@ -1193,7 +1919,10 @@
       "ai_reason": "유지보수는 납품·구축과는 다르며, 이노티움의 핵심 사업과 낮은 관련성.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815409&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 26366047
+      "budget": 26366047,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 354,
@@ -1206,7 +1935,10 @@
       "ai_reason": "유지관리 및 서비스 중심으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01810261&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 1344545455
+      "budget": 1344545455,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 355,
@@ -1219,7 +1951,10 @@
       "ai_reason": "조사 및 지원은 컨설팅·감사 영역으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812675&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 309090909
+      "budget": 309090909,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 356,
@@ -1232,7 +1967,10 @@
       "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 해당.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813170&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 442336364
+      "budget": 442336364,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 357,
@@ -1245,7 +1983,10 @@
       "ai_reason": "보안 관제 및 유지관리 서비스는 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812957&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 810045455
+      "budget": 810045455,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 358,
@@ -1258,7 +1999,10 @@
       "ai_reason": "감리 및 개인정보영향평가는 이노티움 사업 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808643&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 726363636
+      "budget": 726363636,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 353,
@@ -1271,7 +2015,10 @@
       "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련이 있어 이노티움 제품 납품 가능.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813706&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 14198645
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 351,
@@ -1284,7 +2031,10 @@
       "ai_reason": "DLP 관련 시스템 유지보수는 이노티움의 제품군과 관련성이 높음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813437&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 105637348
+      "budget": 105637348,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 347,
@@ -1297,7 +2047,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅·감사 영역으로 이노티움의 납품·구축 사업과 무관합니다.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809375&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 57418182
+      "budget": 57418182,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 348,
@@ -1310,7 +2063,10 @@
       "ai_reason": "이노티움은 영향평가와 같은 컨설팅·감사·진단 사업을 하지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812540&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 40000000
+      "budget": 40000000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 349,
@@ -1323,7 +2079,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅/감사/진단 영역으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812721&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 42727273
+      "budget": 42727273,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 350,
@@ -1336,7 +2095,10 @@
       "ai_reason": "감리 및 개인정보영향평가는 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01811551&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 134609090
+      "budget": 134609090,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 352,
@@ -1349,7 +2111,10 @@
       "ai_reason": "개인정보 영향평가는 컨설팅/감사/진단 전용으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813343&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 63662925
+      "budget": 63662925,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 342,
@@ -1362,7 +2127,10 @@
       "ai_reason": "백업시스템은 랜섬웨어 방어 및 보안백업 솔루션과 일부 관련 있으나, 데이터 이관은 직접적인 납품과는 거리가 있음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01729070&bidPbancOrd=001",
       "source": "G2B",
-      "budget": 76380000
+      "budget": 76380000,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 282,
@@ -1375,7 +2143,10 @@
       "ai_reason": "컨설팅·운영 지원 사업으로 이노티움의 납품·구축 특성과 무관함.",
       "link": "https://www.kisa.or.kr/403/form?postSeq=10940&page=3",
       "source": "KISA",
-      "budget": 0
+      "budget": 0,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 344,
@@ -1388,7 +2159,10 @@
       "ai_reason": "본 사업은 컨설팅 및 관제 서비스 중심으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809772&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 454545455
+      "budget": 454545455,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 338,
@@ -1401,7 +2175,10 @@
       "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 가까워 관련성이 낮음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805743&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 156327273
+      "budget": 156327273,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 284,
@@ -1414,7 +2191,10 @@
       "ai_reason": "컨설팅·운영 지원 사업으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.kisa.or.kr/403/form?postSeq=10936&page=3",
       "source": "KISA",
-      "budget": 0
+      "budget": 0,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 337,
@@ -1427,7 +2207,10 @@
       "ai_reason": "교육 운영 및 과정 개발은 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805118&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 407272727
+      "budget": 407272727,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 339,
@@ -1440,7 +2223,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅·진단 영역으로 이노티움의 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806973&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 63662925
+      "budget": 63662925,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 340,
@@ -1453,7 +2239,10 @@
       "ai_reason": "유지보수 사업은 납품·구축이 아닌 관리·운영에 해당하여 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807214&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 2390909091
+      "budget": 2390909091,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 334,
@@ -1466,7 +2255,10 @@
       "ai_reason": "개인정보 유출 방지 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련이 있어 납품 가능.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803448&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 39863636
+      "budget": 39863636,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 336,
@@ -1479,7 +2271,10 @@
       "ai_reason": "문서중앙화 구축과 백업 솔루션은 이노티움의 핵심 제품군에 해당.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805162&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 85818182
+      "budget": 85818182,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 287,
@@ -1492,7 +2287,10 @@
       "ai_reason": "개인정보 이노베이션 존 관련 사업은 컨설팅·교육 중심으로 이노티움의 납품 사업과 무관함.",
       "link": "https://www.kisa.or.kr/403/form?postSeq=10934&page=3",
       "source": "KISA",
-      "budget": 0
+      "budget": 0,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 327,
@@ -1505,7 +2303,10 @@
       "ai_reason": "보안 관제 및 유지관리 서비스는 이노티움의 사업 범위에 포함되지 않음.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803611&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 825196727
+      "budget": 825196727,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 331,
@@ -1518,7 +2319,10 @@
       "ai_reason": "사업 내용이 컨설팅·관제·운영 중심으로 이노티움의 납품·구축 특성과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802945&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 4772727273
+      "budget": 4772727273,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 332,
@@ -1531,7 +2335,10 @@
       "ai_reason": "개인정보영향평가 및 운영지원은 컨설팅/감사/진단에 해당하며 이노티움의 사업 범위와 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790853&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 165454545
+      "budget": 165454545,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 333,
@@ -1544,7 +2351,10 @@
       "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801580&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 100106364
+      "budget": 100106364,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 335,
@@ -1557,7 +2367,10 @@
       "ai_reason": "개인정보영향평가는 컨설팅/진단 전용으로 이노티움 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803094&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 18181818
+      "budget": 18181818,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     },
     {
       "id": 360,
@@ -1570,7 +2383,10 @@
       "ai_reason": "건설사업관리와 환경정보센터 조성은 이노티움의 보안 소프트웨어/솔루션 납품 사업과 무관함.",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803472&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 2529090909
+      "budget": 2529090909,
+      "biz_div": "",
+      "elig": "",
+      "elig_note": ""
     }
   ],
   "monthly_trend": [
@@ -1596,20 +2412,20 @@
     },
     {
       "month": "2026-11",
-      "total": 89,
-      "core": 9
+      "total": 103,
+      "core": 13
     }
   ],
   "insights": {
-    "top_category": "없음",
-    "top_category_count": 0,
-    "urgent_7day": 1,
-    "top_institution": "없음",
-    "total_budget": 1339932873,
-    "new_this_week": 17,
-    "db_total": 327
+    "top_category": "보안 솔루션 구축",
+    "top_category_count": 2,
+    "urgent_7day": 3,
+    "top_institution": "조달청",
+    "total_budget": 1858769237,
+    "new_this_week": 31,
+    "db_total": 341
   },
   "top_score": 7,
-  "updated_at": "2026-11-30 08:07",
+  "updated_at": "2026-11-30 13:24",
   "period": "2026-10-31 ~ 2026-11-30"
 }

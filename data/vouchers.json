@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 08:12",
-  "news_updated_at": "2026-11-30 08:12",
+  "updated_at": "2026-11-30 13:28",
+  "news_updated_at": "2026-11-30 13:28",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
@@ -11,7 +11,7 @@
     "hot": 23,
     "new": 1,
     "total": 40,
-    "news": 1
+    "news": 2
   },
   "errors": [],
   "items": [
@@ -744,6 +744,22 @@
     }
   ],
   "news": [
+    {
+      "source": "뉴스",
+      "title": "상미당홀딩스, 계열사 준법경영 성과 나누는 ‘제2회 컴플라이언스 페어’ 개최 - 뉴스미터",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOMHZvTk5XaV9KMXJJZ2ZzQks3WGtheWdvS2g0TkljUVFOZlZvcjNjZzd4YlRsRFVPRTJYMTRqTUpXTVpPM1NrMERJX0NJSU5F?oc=5",
+      "agency": "뉴스미터",
+      "period": "",
+      "reg_date": "2026-11-30",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "컴플라이언스"
+      ],
+      "t2": [],
+      "is_new": false
+    },
     {
       "source": "뉴스",
       "title": "전주 도심융합특구 후보지 선정… AI 신뢰성 검·인증 거점 추진 - 천지일보",
