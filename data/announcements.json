@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 103,
-    "top7": 5,
-    "total": 341,
-    "deadline": 8
+    "new_week": 109,
+    "top7": 6,
+    "total": 347,
+    "deadline": 11
   },
   "top": [
     {
@@ -39,6 +39,38 @@
       "elig_note": "업종·품명 제한 없음"
     },
     {
+      "id": 449,
+      "institution": "경북대학교병원",
+      "title": "개인정보 필터링 솔루션 구입 (재공고)",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "개인정보보호 솔루션",
+      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 72727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 451,
+      "institution": "한국핵융합에너지연구원",
+      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
+      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 44000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
       "id": 400,
       "institution": "한전KDN(주)",
       "title": "[재공고]재난종합상황실 DLP모니터 외 5종 유지보수",
@@ -53,22 +85,6 @@
       "biz_div": "용역",
       "elig": "unknown",
       "elig_note": "업종제한 정보 미수집"
-    },
-    {
-      "id": 433,
-      "institution": "대전과학기술대학교",
-      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
-      "reg_date": "2026-11-24",
-      "end_date": "2026-11-30",
-      "score": 7,
-      "category_tag": "보안 솔루션 구축",
-      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 123636364,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 435,
@@ -217,6 +233,38 @@
       "elig_note": "업종·품명 제한 없음"
     },
     {
+      "id": 449,
+      "institution": "경북대학교병원",
+      "title": "개인정보 필터링 솔루션 구입 (재공고)",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "개인정보보호 솔루션",
+      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 72727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 451,
+      "institution": "한국핵융합에너지연구원",
+      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
+      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 44000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
       "id": 351,
       "institution": "한전KDN(주)",
       "title": "[경쟁입찰]재난종합상황실 DLP모니터 외 5종 유지보수",
@@ -327,6 +375,22 @@
       "biz_div": "",
       "elig": "",
       "elig_note": ""
+    },
+    {
+      "id": 448,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "클라우드 기반 AI기반 지원 플랫폼",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 5,
+      "category_tag": "AI 기반 업무혁신(AX) 플랫폼",
+      "ai_reason": "클라우드 기반 AI 플랫폼은 이노티움의 AI 기반 업무혁신 제품군과 일부 연관 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864570&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 772727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
     },
     {
       "id": 338,
@@ -503,25 +567,25 @@
       "biz_div": "물품",
       "elig": "mismatch",
       "elig_note": "품명 제한: 디스크어레이"
+    },
+    {
+      "id": 450,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "실선 연동형 시험 데이터 수집 시스템",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 2,
+      "category_tag": "데이터 수집 시스템",
+      "ai_reason": "시험 데이터 수집 시스템은 보안 소프트웨어 납품과 직접적 연관성이 낮으며, 일부 관련 제품 포함 가능성이 제한적임.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864667&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 181818182,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
     }
   ],
   "deadline": [
-    {
-      "id": 433,
-      "institution": "대전과학기술대학교",
-      "title": "정보보안시스템(DNS전용장비등 3종) 구매 입찰",
-      "reg_date": "2026-11-24",
-      "end_date": "2026-11-30",
-      "score": 7,
-      "category_tag": "보안 솔루션 구축",
-      "ai_reason": "DNS 보안장비는 보안 시스템 구축과 관련성이 높아 일부 제품군 납품 가능성이 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853101&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 123636364,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
-    },
     {
       "id": 391,
       "institution": "한전KDN(주)",
@@ -633,6 +697,70 @@
       "biz_div": "물품",
       "elig": "mismatch",
       "elig_note": "품명 제한: 디스크어레이"
+    },
+    {
+      "id": 449,
+      "institution": "경북대학교병원",
+      "title": "개인정보 필터링 솔루션 구입 (재공고)",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "개인정보보호 솔루션",
+      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 72727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 451,
+      "institution": "한국핵융합에너지연구원",
+      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
+      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 44000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 448,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "클라우드 기반 AI기반 지원 플랫폼",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 5,
+      "category_tag": "AI 기반 업무혁신(AX) 플랫폼",
+      "ai_reason": "클라우드 기반 AI 플랫폼은 이노티움의 AI 기반 업무혁신 제품군과 일부 연관 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864570&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 772727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 450,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "실선 연동형 시험 데이터 수집 시스템",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 2,
+      "category_tag": "데이터 수집 시스템",
+      "ai_reason": "시험 데이터 수집 시스템은 보안 소프트웨어 납품과 직접적 연관성이 낮으며, 일부 관련 제품 포함 가능성이 제한적임.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864667&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 181818182,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
     }
   ],
   "inst_top10": [
@@ -695,20 +823,20 @@
       "cnt": 13
     },
     {
+      "tag": "개인정보보호 솔루션",
+      "cnt": 7
+    },
+    {
       "tag": "개인정보보호 컨설팅",
       "cnt": 6
     },
     {
-      "tag": "개인정보보호 솔루션",
-      "cnt": 6
+      "tag": "유지관리, 용역",
+      "cnt": 5
     },
     {
       "tag": "보안 컨설팅",
       "cnt": 5
-    },
-    {
-      "tag": "유지관리, 용역",
-      "cnt": 4
     },
     {
       "tag": "유지관리",
@@ -741,6 +869,54 @@
   ],
   "raw": [
     {
+      "id": 449,
+      "institution": "경북대학교병원",
+      "title": "개인정보 필터링 솔루션 구입 (재공고)",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "개인정보보호 솔루션",
+      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 72727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 451,
+      "institution": "한국핵융합에너지연구원",
+      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-08",
+      "score": 9,
+      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
+      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 44000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 448,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "클라우드 기반 AI기반 지원 플랫폼",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 5,
+      "category_tag": "AI 기반 업무혁신(AX) 플랫폼",
+      "ai_reason": "클라우드 기반 AI 플랫폼은 이노티움의 AI 기반 업무혁신 제품군과 일부 연관 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864570&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 772727273,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
       "id": 432,
       "institution": "대구광역시 수성구",
       "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
@@ -757,6 +933,22 @@
       "elig_note": "업종 일치 1468"
     },
     {
+      "id": 450,
+      "institution": "(재)한국조선해양기자재연구원",
+      "title": "실선 연동형 시험 데이터 수집 시스템",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 2,
+      "category_tag": "데이터 수집 시스템",
+      "ai_reason": "시험 데이터 수집 시스템은 보안 소프트웨어 납품과 직접적 연관성이 낮으며, 일부 관련 제품 포함 가능성이 제한적임.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864667&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 181818182,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
       "id": 434,
       "institution": "교육부",
       "title": "2026년도 보육통합정보시스템 개인정보 영향평가 사업 계약",
@@ -771,6 +963,38 @@
       "biz_div": "용역",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 446,
+      "institution": "충청북도",
+      "title": "2027년 충청북도 정보보호시스템 유지관리 용역",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-07",
+      "score": 0,
+      "category_tag": "유지관리, 용역",
+      "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867461&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 178428182,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 447,
+      "institution": "건양대학교 산학협력단",
+      "title": "[글로컬대학사업] 국방로봇웨어러블 전주기지원센터 국방 피지컬 AI 통합관제 S/W 연구개발 용역",
+      "reg_date": "2026-11-30",
+      "end_date": "2026-12-11",
+      "score": 0,
+      "category_tag": "관제, 연구개발, 용역",
+      "ai_reason": "관제 및 연구개발 중심으로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867422&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 110000000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 430,
@@ -1152,9 +1376,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842378&bidPbancOrd=000",
       "source": "G2B",
       "budget": 147810909,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 417,
@@ -1216,9 +1440,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849673&bidPbancOrd=000",
       "source": "G2B",
       "budget": 145680000,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "품명 제한: 전기감리용역"
     },
     {
       "id": 421,
@@ -1232,9 +1456,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849360&bidPbancOrd=000",
       "source": "G2B",
       "budget": 32248182,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 411,
@@ -1313,8 +1537,8 @@
       "source": "G2B",
       "budget": 109090909,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 399,
@@ -1744,9 +1968,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01818024&bidPbancOrd=000",
       "source": "G2B",
       "budget": 66909091,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 374,
@@ -2240,9 +2464,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807214&bidPbancOrd=000",
       "source": "G2B",
       "budget": 2390909091,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 334,
@@ -2412,20 +2636,20 @@
     },
     {
       "month": "2026-11",
-      "total": 103,
-      "core": 13
+      "total": 109,
+      "core": 15
     }
   ],
   "insights": {
     "top_category": "보안 솔루션 구축",
     "top_category_count": 2,
-    "urgent_7day": 3,
-    "top_institution": "조달청",
-    "total_budget": 1858769237,
-    "new_this_week": 31,
-    "db_total": 341
+    "urgent_7day": 4,
+    "top_institution": "한국핵융합에너지연구원",
+    "total_budget": 1975496510,
+    "new_this_week": 30,
+    "db_total": 347
   },
   "top_score": 7,
-  "updated_at": "2026-11-30 13:24",
-  "period": "2026-10-31 ~ 2026-11-30"
+  "updated_at": "2026-12-01 08:12",
+  "period": "2026-11-01 ~ 2026-12-01"
 }

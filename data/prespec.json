@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30 13:24",
-  "period": "2026-10-31 ~ 2026-11-30",
+  "updated_at": "2026-12-01 08:13",
+  "period": "2026-11-01 ~ 2026-12-01",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
     "total": 50,
-    "active": 3,
+    "active": 1,
     "tier1": 2
   },
   "errors": [],
@@ -480,8 +480,8 @@
       "budget": "9.5억",
       "contract": "",
       "reg_date": "2026-11-26",
-      "deadline": "2026-12-03",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -894,8 +894,8 @@
       "budget": "44백만",
       "contract": "",
       "reg_date": "2026-11-25",
-      "deadline": "2026-12-02",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템"
