@@ -1,0 +1,21 @@
+name: API 필드 진단 (1회성)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python tools/api_probe.py
+        env:
+          PYTHONIOENCODING: utf-8
+          G2B_API_KEY: ${{ secrets.G2B_API_KEY }}
