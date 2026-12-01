@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01 08:13",
-  "period": "2026-11-01 ~ 2026-12-01",
+  "updated_at": "2026-12-02 08:11",
+  "period": "2026-11-02 ~ 2026-12-02",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 50,
-    "active": 1,
+    "total": 54,
+    "active": 5,
     "tier1": 2
   },
   "errors": [],
@@ -235,6 +235,25 @@
       ],
       "score": 2,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00305774"
+    },
+    {
+      "biz_no": "R26BD00309472",
+      "title": "전산장비 및 정보보안솔루션 유지관리 용역",
+      "org": "어린이집안전공제회",
+      "task": "일반용역",
+      "budget_raw": 67000000,
+      "budget": "67백만",
+      "contract": "",
+      "reg_date": "2026-12-01",
+      "deadline": "2026-12-08",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안솔루션",
+        "정보보안"
+      ],
+      "score": 2,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309472"
     },
     {
       "biz_no": "R26BD00294175",
@@ -724,6 +743,24 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00294053"
     },
     {
+      "biz_no": "R26BD00309326",
+      "title": "서울시립병원 통합보안관제시스템 운영 및 유지보수",
+      "org": "서울시 시립보라매병원",
+      "task": "일반용역",
+      "budget_raw": 148692500,
+      "budget": "1.5억",
+      "contract": "",
+      "reg_date": "2026-12-01",
+      "deadline": "2026-12-08",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309326"
+    },
+    {
       "biz_no": "R26BD00301029",
       "title": "홈페이지 기능 개선 및 정보보안 강화",
       "org": "(재)공간정보품질관리원",
@@ -776,6 +813,24 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00304313"
+    },
+    {
+      "biz_no": "R26BD00309905",
+      "title": "2027년 하드웨어 및 보안시스템 통합 유지보수 용역",
+      "org": "용인도시공사",
+      "task": "일반용역",
+      "budget_raw": 99016000,
+      "budget": "99백만",
+      "contract": "",
+      "reg_date": "2026-12-01",
+      "deadline": "2026-12-08",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안시스템"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309905"
     },
     {
       "biz_no": "R26BD00293914",
@@ -920,6 +975,24 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00302372"
+    },
+    {
+      "biz_no": "R26BD00309784",
+      "title": "오라클 보안관제시스템 운영 및 소프트웨어 도입",
+      "org": "사단법인 금융보안원",
+      "task": "물품",
+      "budget_raw": 0,
+      "budget": "미기재",
+      "contract": "",
+      "reg_date": "2026-12-01",
+      "deadline": "2026-12-08",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309784"
     }
   ]
 }

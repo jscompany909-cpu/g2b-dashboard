@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01 08:17",
-  "news_updated_at": "2026-12-01 08:17",
+  "updated_at": "2026-12-02 08:15",
+  "news_updated_at": "2026-12-02 08:15",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1237,
+    "bizinfo": 1148,
     "nipa": 30
   },
   "kpi": {
-    "hot": 18,
-    "new": 3,
-    "total": 35,
+    "hot": 13,
+    "new": 2,
+    "total": 28,
     "news": 2
   },
   "errors": [],
@@ -91,25 +91,6 @@
         "기술개발",
         "데이터"
       ],
-      "is_new": true
-    },
-    {
-      "id": "PBLN_000000000126963",
-      "source": "기업마당",
-      "title": "의료기기ㆍ바이오 부품ㆍ모듈 인증시험 기술지원 참여기업 모집 수정 공고(AIㆍ빅데이터 기반 의료ㆍ바이오 첨단기기 연구제조센터 구축)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126963",
-      "agency": "산업통상부 · 범부처통합헬스케어협회",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-10-02",
-      "end_date": "",
-      "category": "기술",
-      "score": 5,
-      "t1": [],
-      "t2": [
-        "AI",
-        "인증",
-        "데이터"
-      ],
       "is_new": false
     },
     {
@@ -129,23 +110,6 @@
         "자율제조",
         "실증"
       ],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000123682",
-      "source": "기업마당",
-      "title": "2026년 ICT 중소기업 정보보호 지원 사업 수요기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123682",
-      "agency": "과학기술정보통신부 · 한국인터넷진흥원",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-06-26",
-      "end_date": "",
-      "category": "기술",
-      "score": 5,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
       "is_new": false
     },
     {
@@ -302,40 +266,6 @@
       "agency": "과학기술정보통신부 · 강원테크노파크",
       "period": "예산 소진시까지",
       "reg_date": "2026-11-18",
-      "end_date": "",
-      "category": "경영",
-      "score": 4,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000127551",
-      "source": "기업마당",
-      "title": "[세종] 2026년 중소기업 정보보호 지원사업 수요기업 모집 상시 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127551",
-      "agency": "과학기술정보통신부 · 세종테크노파크",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-10-29",
-      "end_date": "",
-      "category": "기술",
-      "score": 4,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000126754",
-      "source": "기업마당",
-      "title": "[대전] 2026년 중소기업 정보보호 지원 사업 수요기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126754",
-      "agency": "과학기술정보통신부 · 대전정보문화산업진흥원",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-09-23",
       "end_date": "",
       "category": "경영",
       "score": 4,
@@ -515,23 +445,6 @@
       "is_new": false
     },
     {
-      "id": "PBLN_000000000127847",
-      "source": "기업마당",
-      "title": "[전북] 2026년 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127847",
-      "agency": "전북특별자치도 · 전북테크노파크",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-11-11",
-      "end_date": "",
-      "category": "기술",
-      "score": 3,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
       "id": "PBLN_000000000126839",
       "source": "기업마당",
       "title": "[경남] 2026년 3차 중소기업 해외인증 획득 지원사업 참가 업체 모집 공고",
@@ -544,23 +457,6 @@
       "score": 3,
       "t1": [
         "해외인증"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000124174",
-      "source": "기업마당",
-      "title": "2026년 중소기업 정보보호 특화지원사업 수요기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124174",
-      "agency": "인천광역시 · 인천테크노파크",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-07-09",
-      "end_date": "",
-      "category": "경영",
-      "score": 3,
-      "t1": [
-        "정보보호"
       ],
       "t2": [],
       "is_new": false
@@ -619,24 +515,6 @@
       "is_new": false
     },
     {
-      "id": "PBLN_000000000120097",
-      "source": "기업마당",
-      "title": "2026년 데이터 품질인증 지원사업 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120097",
-      "agency": "과학기술정보통신부 · 한국데이터산업진흥원",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-03-30",
-      "end_date": "",
-      "category": "기술",
-      "score": 3,
-      "t1": [],
-      "t2": [
-        "인증",
-        "데이터"
-      ],
-      "is_new": false
-    },
-    {
       "id": "PBLN_000000000118245",
       "source": "기업마당",
       "title": "[경북] 2026년 중소벤처기업 지식재산권 및 해외인증 지원사업 참가기업 모집 공고",
@@ -657,6 +535,22 @@
   "news": [
     {
       "source": "뉴스",
+      "title": "AI 신뢰성 기반 ‘피지컬AI 선도도시’ 도약 본격화 - 전북금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CczZ0dWkxWWV1SEJ1d01IZUluUkxQMTFZZVJWdjdKcWZMWkROQ3ZfUms0UVhMRDByazdR?oc=5",
+      "agency": "전북금강일보",
+      "period": "",
+      "reg_date": "2026-12-01",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "중소기업 혁신바우처 2027, 접수 전 준비 순서 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVDhQSS1qNVI2b0dYeVA4QVhGOHBSNF9CalJvSGhpbnFwcjF2ZC1yVDVBd1dBaVhqV1dfd1B3cV9iLWkwYkxBMHU1NFdYUQ?oc=5",
       "agency": "브런치",
@@ -669,25 +563,6 @@
         "혁신바우처"
       ],
       "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "전주 도심융합특구 후보지 선정… AI 신뢰성 검·인증 거점 추진 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIXzRhQ2NENURkUnpfVFhHNnZobGdZUDRfVGIwQkNZdnR1LXdlZTdzQWNhd3J2U3NzU3NQSXZCRWl0VUJudV9hOWJtU2hmSTZmWWVSajZZV3RKMGxiUkZ1X1hSUEREOElHdWc?oc=5",
-      "agency": "천지일보",
-      "period": "",
-      "reg_date": "2026-11-24",
-      "end_date": "",
-      "category": "",
-      "score": 7,
-      "t1": [
-        "AI 신뢰성",
-        "신뢰성 검"
-      ],
-      "t2": [
-        "인증"
-      ],
       "is_new": false
     }
   ]

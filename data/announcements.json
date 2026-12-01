@@ -1,9 +1,9 @@
 {
   "kpi": {
     "new_week": 109,
-    "top7": 6,
+    "top7": 5,
     "total": 347,
-    "deadline": 11
+    "deadline": 9
   },
   "top": [
     {
@@ -67,24 +67,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
-    },
-    {
-      "id": 400,
-      "institution": "한전KDN(주)",
-      "title": "[재공고]재난종합상황실 DLP모니터 외 5종 유지보수",
-      "reg_date": "2026-11-17",
-      "end_date": "2026-12-01",
-      "score": 7,
-      "category_tag": "DLP 유지보수",
-      "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 105637348,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 435,
@@ -261,8 +245,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 351,
@@ -587,38 +571,6 @@
   ],
   "deadline": [
     {
-      "id": 391,
-      "institution": "한전KDN(주)",
-      "title": "2027년 전력연구원 디스크(NetApp) 및 백업 및 주변설비 유지보수",
-      "reg_date": "2026-11-16",
-      "end_date": "2026-12-01",
-      "score": 2,
-      "category_tag": "유지보수, NetApp, 백업",
-      "ai_reason": "유지보수 관련 사업으로 이노티움의 직접 납품 가능한 제품군과 낮은 관련성.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829730&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 140987120,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 400,
-      "institution": "한전KDN(주)",
-      "title": "[재공고]재난종합상황실 DLP모니터 외 5종 유지보수",
-      "reg_date": "2026-11-17",
-      "end_date": "2026-12-01",
-      "score": 7,
-      "category_tag": "DLP 유지보수",
-      "ai_reason": "DLP 관련 시스템 유지보수는 보안 솔루션 구축·도입과 관련성이 높음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837601&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 105637348,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
-    },
-    {
       "id": 428,
       "institution": "전남광주통합특별시 담양군",
       "title": "2027년 DB재난복구 통합백업 및 스토리지 유지보수용역",
@@ -727,8 +679,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 448,
@@ -897,8 +849,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 448,
@@ -2616,8 +2568,8 @@
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 65,
-      "core": 6
+      "total": 61,
+      "core": 5
     },
     {
       "month": "2026-07",
@@ -2641,15 +2593,15 @@
     }
   ],
   "insights": {
-    "top_category": "보안 솔루션 구축",
-    "top_category_count": 2,
-    "urgent_7day": 4,
+    "top_category": "제로트러스트, N2SF 아키텍처 구축",
+    "top_category_count": 1,
+    "urgent_7day": 3,
     "top_institution": "한국핵융합에너지연구원",
     "total_budget": 1975496510,
-    "new_this_week": 30,
+    "new_this_week": 24,
     "db_total": 347
   },
   "top_score": 7,
-  "updated_at": "2026-12-01 08:12",
-  "period": "2026-11-01 ~ 2026-12-01"
+  "updated_at": "2026-12-02 08:11",
+  "period": "2026-11-02 ~ 2026-12-02"
 }
