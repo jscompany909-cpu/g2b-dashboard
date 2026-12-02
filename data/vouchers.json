@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 03:17",
-  "news_updated_at": "2026-12-03 03:17",
+  "updated_at": "2026-12-03 08:20",
+  "news_updated_at": "2026-12-03 08:20",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
@@ -11,7 +11,7 @@
     "hot": 14,
     "new": 3,
     "total": 29,
-    "news": 2
+    "news": 1
   },
   "errors": [],
   "items": [
@@ -550,22 +550,6 @@
     }
   ],
   "news": [
-    {
-      "source": "뉴스",
-      "title": "AI 신뢰성 기반 ‘피지컬AI 선도도시’ 도약 본격화 - 전북금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CczZ0dWkxWWV1SEJ1d01IZUluUkxQMTFZZVJWdjdKcWZMWkROQ3ZfUms0UVhMRDByazdR?oc=5",
-      "agency": "전북금강일보",
-      "period": "",
-      "reg_date": "2026-12-01",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "AI 신뢰성"
-      ],
-      "t2": [],
-      "is_new": false
-    },
     {
       "source": "뉴스",
       "title": "중소기업 혁신바우처 2027, 접수 전 준비 순서 - 브런치",

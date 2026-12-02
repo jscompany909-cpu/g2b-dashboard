@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 104,
-    "top7": 5,
-    "total": 351,
-    "deadline": 6
+    "new_week": 119,
+    "top7": 8,
+    "total": 366,
+    "deadline": 9
   },
   "top": [
     {
@@ -67,6 +67,38 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 459,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "score": 9,
+      "category_tag": "랜섬웨어 차단, SW 유지보수",
+      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22107838,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 470,
+      "institution": "동의대학교",
+      "title": "동의대학교 백업 시스템 도입 사업 입찰공고(2026-30)",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "백업 시스템 도입은 이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875397&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 305014000,
+      "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
     },
@@ -83,8 +115,24 @@
       "source": "G2B",
       "budget": 3788658755,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 464,
+      "institution": "인하대학교",
+      "title": "원격 접속 보안 솔루션(SASE) 구매",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "원격접속보안, SASE",
+      "ai_reason": "보안 솔루션 구축과 관련성이 높으며 제로트러스트/N2SF 아키텍처와 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870587&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 41160000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     }
   ],
   "new": [
@@ -213,6 +261,38 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 459,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "score": 9,
+      "category_tag": "랜섬웨어 차단, SW 유지보수",
+      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22107838,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 470,
+      "institution": "동의대학교",
+      "title": "동의대학교 백업 시스템 도입 사업 입찰공고(2026-30)",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "백업 시스템 도입은 이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875397&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 305014000,
+      "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
     },
@@ -309,8 +389,40 @@
       "source": "G2B",
       "budget": 3788658755,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 464,
+      "institution": "인하대학교",
+      "title": "원격 접속 보안 솔루션(SASE) 구매",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "원격접속보안, SASE",
+      "ai_reason": "보안 솔루션 구축과 관련성이 높으며 제로트러스트/N2SF 아키텍처와 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870587&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 41160000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 467,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]이메일 APT 보안 라이선스 외 3종 구매",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "이메일 보안, APT 방어",
+      "ai_reason": "이메일 APT 보안은 보안 솔루션 구축과 관련이 있으며, 이노티움의 랜섬웨어 탐지·차단 솔루션과 연관 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871654&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 425000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 283,
@@ -551,9 +663,73 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 461,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업 및 주변설비 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874955&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 611029517,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 462,
+      "institution": "국가유산청",
+      "title": "국가유산 디지털 원천자원 백업용 전산소모품 구매",
+      "reg_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "score": 2,
+      "category_tag": "백업, 전산소모품",
+      "ai_reason": "전산소모품 구매는 이노티움의 보안 솔루션 구축과 직접적인 연관성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868262&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 19654545,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 463,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업솔루션(NetBackup) 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, NetBackup",
+      "ai_reason": "유지보수는 납품·구축이 아닌 서비스 영역으로 이노티움 사업과 낮은 관련성.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875009&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 547212475,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
     }
   ],
   "deadline": [
+    {
+      "id": 459,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "score": 9,
+      "category_tag": "랜섬웨어 차단, SW 유지보수",
+      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22107838,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
     {
       "id": 432,
       "institution": "대구광역시 수성구",
@@ -615,8 +791,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 448,
@@ -649,6 +825,38 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 461,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업 및 주변설비 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874955&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 611029517,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 463,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업솔루션(NetBackup) 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, NetBackup",
+      "ai_reason": "유지보수는 납품·구축이 아닌 서비스 영역으로 이노티움 사업과 낮은 관련성.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875009&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 547212475,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
     }
   ],
   "inst_top10": [
@@ -662,11 +870,11 @@
     },
     {
       "name": "조달청",
-      "cnt": 21
+      "cnt": 22
     },
     {
       "name": "한전KDN(주)",
-      "cnt": 15
+      "cnt": 20
     },
     {
       "name": "국민건강보험공단",
@@ -700,7 +908,7 @@
     },
     {
       "tag": "개인정보영향평가, PIA",
-      "cnt": 21
+      "cnt": 22
     },
     {
       "tag": "개인정보영향평가, 용역",
@@ -715,15 +923,15 @@
       "cnt": 7
     },
     {
+      "tag": "보안 컨설팅",
+      "cnt": 6
+    },
+    {
       "tag": "개인정보보호 컨설팅",
       "cnt": 6
     },
     {
       "tag": "유지관리, 용역",
-      "cnt": 5
-    },
-    {
-      "tag": "보안 컨설팅",
       "cnt": 5
     },
     {
@@ -757,6 +965,182 @@
   ],
   "raw": [
     {
+      "id": 470,
+      "institution": "동의대학교",
+      "title": "동의대학교 백업 시스템 도입 사업 입찰공고(2026-30)",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "백업 시스템 도입은 이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션과 직접적으로 관련 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875397&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 305014000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 459,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "score": 9,
+      "category_tag": "랜섬웨어 차단, SW 유지보수",
+      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22107838,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 467,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]이메일 APT 보안 라이선스 외 3종 구매",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "score": 7,
+      "category_tag": "이메일 보안, APT 방어",
+      "ai_reason": "이메일 APT 보안은 보안 솔루션 구축과 관련이 있으며, 이노티움의 랜섬웨어 탐지·차단 솔루션과 연관 가능성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871654&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 425000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 461,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업 및 주변설비 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874955&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 611029517,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 463,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 백업솔루션(NetBackup) 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, NetBackup",
+      "ai_reason": "유지보수는 납품·구축이 아닌 서비스 영역으로 이노티움 사업과 낮은 관련성.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875009&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 547212475,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 456,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담]개인정보접속기록 SW 유지보수",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "score": 0,
+      "category_tag": "유지보수, 개인정보접속기록",
+      "ai_reason": "유지보수는 납품·구축이 아닌 서비스로 이노티움 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873203&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22935929,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 457,
+      "institution": "재단법인경기도일자리재단",
+      "title": "경기도 청년 노동자 지원사업 차세대 시스템 개인정보 영향평가",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-14",
+      "score": 0,
+      "category_tag": "개인정보영향평가, PIA",
+      "ai_reason": "개인정보영향평가는 컨설팅/감사/진단 전용으로 이노티움 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871756&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 36363636,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 개인정보 영향평가기관/6525"
+    },
+    {
+      "id": 458,
+      "institution": "한국장학재단",
+      "title": "정보보호 및 개인정보보호 관리체계 인증(ISMS-P) 사전 컨설팅 사업",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-14",
+      "score": 0,
+      "category_tag": "보안 컨설팅",
+      "ai_reason": "ISMS-P 사전 컨설팅 사업은 이노티움의 납품·구축 사업과 무관하며 컨설팅에 해당합니다.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872017&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 211631818,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 460,
+      "institution": "충청북도 제천시",
+      "title": "사이버침해대응센터 및 정보보호시스템 통합유지보수 용역(협상)(재공고)",
+      "reg_date": "2026-12-02",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "보안 관제, 침해사고 대응",
+      "ai_reason": "유지보수 및 관제 서비스로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871940&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 147109091,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 468,
+      "institution": "한양대학교 에리카산학협력단",
+      "title": "한양대ERICA 데이터보안‧활용 혁신융합대학 사업단 교육용 GPU 구매(재공고)",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "score": 0,
+      "category_tag": "교육용 GPU 구매",
+      "ai_reason": "이노티움 사업 특성과 무관하며 하드웨어 구매 공고임.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872314&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 81750000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 469,
+      "institution": "조달청",
+      "title": "상용SW 제3자단가(SecureGateOW V1.0_한싹)",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-04",
+      "score": 0,
+      "category_tag": "보안 관제, 컨설팅",
+      "ai_reason": "상용SW 제3자단가와 관련된 SecureGateOW V1.0은 이노티움의 납품·구축 제품군과 무관하며, 관제·컨설팅 성격으로 판단됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869716&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 5580000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
       "id": 455,
       "institution": "사단법인 전국지방의료원연합회",
       "title": "지방의료원   DB 및 보안솔루션 유지보수 용역[긴급]",
@@ -769,8 +1153,40 @@
       "source": "G2B",
       "budget": 3788658755,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 464,
+      "institution": "인하대학교",
+      "title": "원격 접속 보안 솔루션(SASE) 구매",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "원격접속보안, SASE",
+      "ai_reason": "보안 솔루션 구축과 관련성이 높으며 제로트러스트/N2SF 아키텍처와 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870587&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 41160000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 462,
+      "institution": "국가유산청",
+      "title": "국가유산 디지털 원천자원 백업용 전산소모품 구매",
+      "reg_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "score": 2,
+      "category_tag": "백업, 전산소모품",
+      "ai_reason": "전산소모품 구매는 이노티움의 보안 솔루션 구축과 직접적인 연관성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868262&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 19654545,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 452,
@@ -785,8 +1201,8 @@
       "source": "G2B",
       "budget": 140987120,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
     },
     {
       "id": 453,
@@ -821,6 +1237,38 @@
       "elig_note": "업종·품명 제한 없음"
     },
     {
+      "id": 465,
+      "institution": "사단법인 금융보안원",
+      "title": "오라클 보안관제시스템 운영 및 소프트웨어 도입",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "보안 관제",
+      "ai_reason": "보안 관제 서비스는 이노티움 사업 범위에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870762&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 466,
+      "institution": "화순전남대학교병원",
+      "title": "화순전남대학교병원 디지털 홍보시스템 구축",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "디지털 홍보시스템",
+      "ai_reason": "홍보시스템 구축은 보안 소프트웨어 납품과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871062&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 62050000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보시스템개발서비스·정보인프라구축서비스"
+    },
+    {
       "id": 449,
       "institution": "경북대학교병원",
       "title": "개인정보 필터링 솔루션 구입 (재공고)",
@@ -849,8 +1297,8 @@
       "source": "G2B",
       "budget": 44000000,
       "biz_div": "물품",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 448,
@@ -1473,8 +1921,8 @@
       "source": "G2B",
       "budget": 100000000,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 408,
@@ -2449,20 +2897,20 @@
     },
     {
       "month": "2026-12",
-      "total": 4,
-      "core": 1
+      "total": 19,
+      "core": 5
     }
   ],
   "insights": {
-    "top_category": "제로트러스트, N2SF 아키텍처 구축",
-    "top_category_count": 1,
-    "urgent_7day": 2,
-    "top_institution": "한국핵융합에너지연구원",
-    "total_budget": 5638473447,
-    "new_this_week": 20,
-    "db_total": 351
+    "top_category": "랜섬웨어 방어, 보안백업",
+    "top_category_count": 2,
+    "urgent_7day": 3,
+    "top_institution": "한전KDN(주)",
+    "total_budget": 6431755285,
+    "new_this_week": 35,
+    "db_total": 366
   },
   "top_score": 7,
-  "updated_at": "2026-12-03 03:13",
+  "updated_at": "2026-12-03 08:15",
   "period": "2026-11-03 ~ 2026-12-03"
 }
