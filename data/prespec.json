@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02 08:11",
-  "period": "2026-11-02 ~ 2026-12-02",
+  "updated_at": "2026-12-03 03:14",
+  "period": "2026-11-03 ~ 2026-12-03",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 54,
+    "total": 53,
     "active": 5,
     "tier1": 2
   },
@@ -275,24 +275,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00294175"
     },
     {
-      "biz_no": "R26BD00293822",
-      "title": "2027~2028년 문화체육관광 사이버안전센터 보안관제 위탁운영",
-      "org": "문화체육관광부",
-      "task": "일반용역",
-      "budget_raw": 6527688200,
-      "budget": "65.3억",
-      "contract": "일반경쟁",
-      "reg_date": "2026-11-02",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00293822"
-    },
-    {
       "biz_no": "R26BD00301112",
       "title": "2027~2028 IITP 정보자원 및 정보보안 운영 유지관리",
       "org": "한국연구재단 정보통신기획평가원",
@@ -337,8 +319,8 @@
       "budget": "25.2억",
       "contract": "",
       "reg_date": "2026-11-27",
-      "deadline": "2026-12-04",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -545,24 +527,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295473"
     },
     {
-      "biz_no": "R26BD00293317",
-      "title": "(긴급)2027년 사이버침해대응센터(광주청사) 보안관제 용역(협상)",
-      "org": "전남광주통합특별시 광주청사",
-      "task": "기술용역",
-      "budget_raw": 807540000,
-      "budget": "8.1억",
-      "contract": "",
-      "reg_date": "2026-11-02",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00293317"
-    },
-    {
       "biz_no": "R26BD00297343",
       "title": "2027년 사이버침해대응센터 24시간 보안관제 용역",
       "org": "경상북도",
@@ -669,6 +633,24 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00303376"
+    },
+    {
+      "biz_no": "R26BD00310432",
+      "title": "2027년 정보 보안시스템 통합유지보수",
+      "org": "서울시 강서구시설관리공단",
+      "task": "일반용역",
+      "budget_raw": 288730330,
+      "budget": "2.9억",
+      "contract": "",
+      "reg_date": "2026-12-02",
+      "deadline": "2026-12-09",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안시스템"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00310432"
     },
     {
       "biz_no": "R26BD00301148",

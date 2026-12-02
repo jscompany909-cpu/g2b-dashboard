@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 109,
+    "new_week": 104,
     "top7": 5,
-    "total": 347,
-    "deadline": 9
+    "total": 351,
+    "deadline": 6
   },
   "top": [
     {
@@ -71,55 +71,23 @@
       "elig_note": "업종·품명 제한 없음"
     },
     {
-      "id": 435,
-      "institution": "광주과학기술원",
-      "title": "정보보호시스템 및 전산망 유지보수 장비",
-      "reg_date": "2026-11-24",
-      "end_date": "2026-12-02",
+      "id": 455,
+      "institution": "사단법인 전국지방의료원연합회",
+      "title": "지방의료원   DB 및 보안솔루션 유지보수 용역[긴급]",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
       "score": 7,
-      "category_tag": "보안 솔루션 구축",
-      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
+      "category_tag": "보안솔루션 유지보수",
+      "ai_reason": "보안 솔루션 유지보수는 시스템 구축·도입과 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868628&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 36300000,
-      "biz_div": "물품",
-      "elig": "mismatch",
-      "elig_note": "품명 제한: 데스크톱컴퓨터"
+      "budget": 3788658755,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     }
   ],
   "new": [
-    {
-      "id": 334,
-      "institution": "정보통신공제조합",
-      "title": "2026년 개인정보 유출 방지 솔루션 도입",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-11",
-      "score": 9,
-      "category_tag": "개인정보보호 솔루션",
-      "ai_reason": "개인정보 유출 방지 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련이 있어 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803448&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 39863636,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 336,
-      "institution": "전남광주통합특별시교육청 전남청사",
-      "title": "문서중앙화시스템 원격지 백업 구축 용역",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-13",
-      "score": 9,
-      "category_tag": "문서중앙화, 원격지 백업",
-      "ai_reason": "문서중앙화 구축과 백업 솔루션은 이노티움의 핵심 제품군에 해당.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805162&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 85818182,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
     {
       "id": 353,
       "institution": "한전KDN(주)",
@@ -327,6 +295,22 @@
       "biz_div": "물품",
       "elig": "mismatch",
       "elig_note": "품명 제한: 데스크톱컴퓨터"
+    },
+    {
+      "id": 455,
+      "institution": "사단법인 전국지방의료원연합회",
+      "title": "지방의료원   DB 및 보안솔루션 유지보수 용역[긴급]",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "보안솔루션 유지보수",
+      "ai_reason": "보안 솔루션 유지보수는 시스템 구축·도입과 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868628&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 3788658755,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 283,
@@ -571,54 +555,6 @@
   ],
   "deadline": [
     {
-      "id": 428,
-      "institution": "전남광주통합특별시 담양군",
-      "title": "2027년 DB재난복구 통합백업 및 스토리지 유지보수용역",
-      "reg_date": "2026-11-25",
-      "end_date": "2026-12-02",
-      "score": 2,
-      "category_tag": "백업, 유지보수",
-      "ai_reason": "유지보수 중심 사업으로 이노티움의 직접 납품 제품군과 낮은 관련성.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855859&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 32904545,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 435,
-      "institution": "광주과학기술원",
-      "title": "정보보호시스템 및 전산망 유지보수 장비",
-      "reg_date": "2026-11-24",
-      "end_date": "2026-12-02",
-      "score": 7,
-      "category_tag": "보안 솔루션 구축",
-      "ai_reason": "정보보호시스템 유지보수는 보안 솔루션 도입 및 구축과 연관 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853706&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 36300000,
-      "biz_div": "물품",
-      "elig": "mismatch",
-      "elig_note": "품명 제한: 데스크톱컴퓨터"
-    },
-    {
-      "id": 441,
-      "institution": "전북특별자치도 전주시",
-      "title": "효자노인복지관 전산장비(통합회원관리시스템) 구축 기자재 구입(긴급)",
-      "reg_date": "2026-11-26",
-      "end_date": "2026-12-02",
-      "score": 2,
-      "category_tag": "통합회원관리시스템",
-      "ai_reason": "전산장비 및 회원관리시스템은 보안 소프트웨어 직접 납품과 관련성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855388&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 96440000,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 정보시스템개발서비스"
-    },
-    {
       "id": 432,
       "institution": "대구광역시 수성구",
       "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
@@ -730,7 +666,7 @@
     },
     {
       "name": "한전KDN(주)",
-      "cnt": 14
+      "cnt": 15
     },
     {
       "name": "국민건강보험공단",
@@ -820,6 +756,70 @@
     }
   ],
   "raw": [
+    {
+      "id": 455,
+      "institution": "사단법인 전국지방의료원연합회",
+      "title": "지방의료원   DB 및 보안솔루션 유지보수 용역[긴급]",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "보안솔루션 유지보수",
+      "ai_reason": "보안 솔루션 유지보수는 시스템 구축·도입과 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868628&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 3788658755,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 452,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 2027년 전력연구원 디스크(NetApp) 및 백업 및 주변설비 유지보수",
+      "reg_date": "2026-12-01",
+      "end_date": "2026-12-14",
+      "score": 0,
+      "category_tag": "유지보수, NetApp, 주변설비",
+      "ai_reason": "유지보수 사업으로 이노티움의 납품·구축 특성과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869595&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 140987120,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 453,
+      "institution": "어린이집안전공제회",
+      "title": "전산장비 및 정보보안솔루션 유지관리 용역",
+      "reg_date": "2026-12-01",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "유지관리 용역",
+      "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 해당합니다.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868979&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 60909091,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 454,
+      "institution": "(재)범부처재생의료기술개발사업단",
+      "title": "첨단재생의료기술 전주기 도약 지원사업 기획 연구용역",
+      "reg_date": "2026-12-01",
+      "end_date": "2027-01-12",
+      "score": 0,
+      "category_tag": "컨설팅, 연구용역",
+      "ai_reason": "연구용역 및 기획은 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867741&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 136363636,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
     {
       "id": 449,
       "institution": "경북대학교병원",
@@ -2419,156 +2419,12 @@
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 334,
-      "institution": "정보통신공제조합",
-      "title": "2026년 개인정보 유출 방지 솔루션 도입",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-11",
-      "score": 9,
-      "category_tag": "개인정보보호 솔루션",
-      "ai_reason": "개인정보 유출 방지 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련이 있어 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803448&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 39863636,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 336,
-      "institution": "전남광주통합특별시교육청 전남청사",
-      "title": "문서중앙화시스템 원격지 백업 구축 용역",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-13",
-      "score": 9,
-      "category_tag": "문서중앙화, 원격지 백업",
-      "ai_reason": "문서중앙화 구축과 백업 솔루션은 이노티움의 핵심 제품군에 해당.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805162&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 85818182,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 287,
-      "institution": "KISA",
-      "title": "(재공고) 개인정보 이노베이션 존 연계 허브 인프라 임차",
-      "reg_date": "2026-11-02",
-      "end_date": "-",
-      "score": 0,
-      "category_tag": "컨설팅/감사/교육",
-      "ai_reason": "개인정보 이노베이션 존 관련 사업은 컨설팅·교육 중심으로 이노티움의 납품 사업과 무관함.",
-      "link": "https://www.kisa.or.kr/403/form?postSeq=10934&page=3",
-      "source": "KISA",
-      "budget": 0,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 327,
-      "institution": "조달청",
-      "title": "2027년 제주특별자치도 사이버침해대응센터 보안관제 및 정보보호시스템  유지관리 용역",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-12-02",
-      "score": 0,
-      "category_tag": "보안 관제, 유지관리",
-      "ai_reason": "보안 관제 및 유지관리 서비스는 이노티움의 사업 범위에 포함되지 않음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803611&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 825196727,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 331,
-      "institution": "조달청",
-      "title": "2027년~2029년 농림축산식품 사이버안전센터 위탁운영 및 개인정보보호 관리체계 강화 사업",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-12-01",
-      "score": 0,
-      "category_tag": "보안 관제, 개인정보보호 관리체계, 위탁운영",
-      "ai_reason": "사업 내용이 컨설팅·관제·운영 중심으로 이노티움의 납품·구축 특성과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802945&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 4772727273,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 332,
-      "institution": "조달청 서울지방조달청",
-      "title": "2027년 개인정보 침해요인 평가지원시스템 운영",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-18",
-      "score": 0,
-      "category_tag": "개인정보영향평가, 운영지원",
-      "ai_reason": "개인정보영향평가 및 운영지원은 컨설팅/감사/진단에 해당하며 이노티움의 사업 범위와 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790853&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 165454545,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 333,
-      "institution": "조달청 인천지방조달청",
-      "title": "2027년 정보보호시스템 유지관리 용역",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-13",
-      "score": 0,
-      "category_tag": "유지관리, 용역",
-      "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801580&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 100106364,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 335,
-      "institution": "한국생명존중희망재단",
-      "title": "자살예방교육 시스템 개인정보 영향평가",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-03",
-      "score": 0,
-      "category_tag": "개인정보영향평가, 교육",
-      "ai_reason": "개인정보영향평가는 컨설팅/진단 전용으로 이노티움 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803094&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 18181818,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 360,
-      "institution": "조달청",
-      "title": "전기차 전주기 탄소중립 통합환경정보센터 조성사업 건설사업관리용역",
-      "reg_date": "2026-11-02",
-      "end_date": "2026-11-25",
-      "score": 0,
-      "category_tag": "건설사업관리, 환경정보센터",
-      "ai_reason": "건설사업관리와 환경정보센터 조성은 이노티움의 보안 소프트웨어/솔루션 납품 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803472&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 2529090909,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
     }
   ],
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 61,
+      "total": 57,
       "core": 5
     },
     {
@@ -2590,18 +2446,23 @@
       "month": "2026-11",
       "total": 109,
       "core": 15
+    },
+    {
+      "month": "2026-12",
+      "total": 4,
+      "core": 1
     }
   ],
   "insights": {
     "top_category": "제로트러스트, N2SF 아키텍처 구축",
     "top_category_count": 1,
-    "urgent_7day": 3,
+    "urgent_7day": 2,
     "top_institution": "한국핵융합에너지연구원",
-    "total_budget": 1975496510,
-    "new_this_week": 24,
-    "db_total": 347
+    "total_budget": 5638473447,
+    "new_this_week": 20,
+    "db_total": 351
   },
   "top_score": 7,
-  "updated_at": "2026-12-02 08:11",
-  "period": "2026-11-02 ~ 2026-12-02"
+  "updated_at": "2026-12-03 03:13",
+  "period": "2026-11-03 ~ 2026-12-03"
 }

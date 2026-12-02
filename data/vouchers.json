@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02 08:15",
-  "news_updated_at": "2026-12-02 08:15",
+  "updated_at": "2026-12-03 03:17",
+  "news_updated_at": "2026-12-03 03:17",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1148,
+    "bizinfo": 1158,
     "nipa": 30
   },
   "kpi": {
-    "hot": 13,
-    "new": 2,
-    "total": 28,
+    "hot": 14,
+    "new": 3,
+    "total": 29,
     "news": 2
   },
   "errors": [],
@@ -443,6 +443,23 @@
         "데이터"
       ],
       "is_new": false
+    },
+    {
+      "id": "PBLN_000000000128222",
+      "source": "기업마당",
+      "title": "[전북] 2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128222",
+      "agency": "전북특별자치도 · 전북테크노파크",
+      "period": "2026-11-30 ~ 2026-12-11",
+      "reg_date": "2026-12-02",
+      "end_date": "2026-12-11",
+      "category": "기술",
+      "score": 3,
+      "t1": [
+        "정보보호"
+      ],
+      "t2": [],
+      "is_new": true
     },
     {
       "id": "PBLN_000000000126839",
