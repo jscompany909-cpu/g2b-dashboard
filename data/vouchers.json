@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-03 08:20",
-  "news_updated_at": "2026-12-03 08:20",
+  "updated_at": "2026-12-04 07:21",
+  "news_updated_at": "2026-12-04 07:21",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1158,
+    "bizinfo": 1168,
     "nipa": 30
   },
   "kpi": {
-    "hot": 14,
-    "new": 3,
+    "hot": 13,
+    "new": 4,
     "total": 29,
-    "news": 1
+    "news": 2
   },
   "errors": [],
   "items": [
@@ -51,6 +51,25 @@
         "R&D",
         "기술개발",
         "표준"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "PBLN_000000000128249",
+      "source": "기업마당",
+      "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D)",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128249",
+      "agency": "산업통상부 · 대구디지털혁신진흥원",
+      "period": "2026-12-02 ~ 2026-12-09",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-09",
+      "category": "기술",
+      "score": 5,
+      "t1": [],
+      "t2": [
+        "AX",
+        "R&D",
+        "기술개발"
       ],
       "is_new": true
     },
@@ -163,25 +182,6 @@
       "t2": [
         "컨설팅",
         "수출"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000128042",
-      "source": "기업마당",
-      "title": "[대전] 2026년 6차 해외규격인증 획득지원사업 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128042",
-      "agency": "대전광역시 · 대전일자리경제진흥원",
-      "period": "2026-11-19 ~ 2026-12-03",
-      "reg_date": "2026-11-20",
-      "end_date": "2026-12-03",
-      "category": "수출",
-      "score": 4,
-      "t1": [
-        "해외규격"
-      ],
-      "t2": [
-        "인증"
       ],
       "is_new": false
     },
@@ -550,6 +550,22 @@
     }
   ],
   "news": [
+    {
+      "source": "뉴스",
+      "title": "수출바우처 2027, 1차 공고 전 준비 순서 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tX2p5T2VXc1VXVlVyOU54cWtaa3dQQk42Qkd3bC1sdUIxYm5DaTFkWkVkRUVFX2QxeWFwdGw1Qnl5TlBjaUpQMjhTT1ZNUQ?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-02",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
     {
       "source": "뉴스",
       "title": "중소기업 혁신바우처 2027, 접수 전 준비 순서 - 브런치",

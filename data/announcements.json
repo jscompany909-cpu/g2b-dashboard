@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 119,
+    "new_week": 122,
     "top7": 8,
-    "total": 366,
-    "deadline": 9
+    "total": 374,
+    "deadline": 13
   },
   "top": [
     {
@@ -71,22 +71,6 @@
       "elig_note": "품명 일치 보안소프트웨어"
     },
     {
-      "id": 459,
-      "institution": "한전KDN(주)",
-      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
-      "reg_date": "2026-12-02",
-      "end_date": "2026-12-03",
-      "score": 9,
-      "category_tag": "랜섬웨어 차단, SW 유지보수",
-      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 22107838,
-      "biz_div": "용역",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
-    },
-    {
       "id": 470,
       "institution": "동의대학교",
       "title": "동의대학교 백업 시스템 도입 사업 입찰공고(2026-30)",
@@ -101,6 +85,22 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 477,
+      "institution": "한전KDN(주)",
+      "title": "[재공고]업무용 PC클라우드 백업장치 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878974&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 정보통신공사업/0036"
     },
     {
       "id": 455,
@@ -297,6 +297,22 @@
       "elig_note": "업종·품명 제한 없음"
     },
     {
+      "id": 477,
+      "institution": "한전KDN(주)",
+      "title": "[재공고]업무용 PC클라우드 백업장치 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878974&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 정보통신공사업/0036"
+    },
+    {
       "id": 351,
       "institution": "한전KDN(주)",
       "title": "[경쟁입찰]재난종합상황실 DLP모니터 외 5종 유지보수",
@@ -471,22 +487,6 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보시스템개발서비스"
-    },
-    {
-      "id": 338,
-      "institution": "조달청 인천지방조달청",
-      "title": "(긴급)2027년 정보보호시스템 유지관리 용역(협상에 의한 계약)",
-      "reg_date": "2026-11-03",
-      "end_date": "2026-11-17",
-      "score": 2,
-      "category_tag": "유지관리, 정보보호시스템",
-      "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 가까워 관련성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805743&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 156327273,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
     },
     {
       "id": 359,
@@ -711,25 +711,57 @@
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1426·1468"
-    }
-  ],
-  "deadline": [
+    },
     {
-      "id": 459,
+      "id": 471,
       "institution": "한전KDN(주)",
-      "title": "[수의시담]랜섬웨어 차단 솔루션 SW 유지보수",
-      "reg_date": "2026-12-02",
-      "end_date": "2026-12-03",
-      "score": 9,
-      "category_tag": "랜섬웨어 차단, SW 유지보수",
-      "ai_reason": "랜섬웨어 탐지·차단 솔루션은 이노티움의 핵심 제품군에 해당하며 직접 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000",
+      "title": "[재공고] 27년 MDMS 백업설비 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업설비",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878832&bidPbancOrd=000",
       "source": "G2B",
-      "budget": 22107838,
+      "budget": 393854804,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 474,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 스토리지 운영_백업(IBM Spectrum) 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "백업 유지보수",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 연관성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878853&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 271424385,
       "biz_div": "용역",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
     },
+    {
+      "id": 475,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 암호화용 키관리 솔루션 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "키관리 솔루션 유지보수",
+      "ai_reason": "유지보수는 직접 납품과 관련성이 낮으며, 키관리 솔루션은 이노티움의 핵심 제품군에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878844&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 131319254,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    }
+  ],
+  "deadline": [
     {
       "id": 432,
       "institution": "대구광역시 수성구",
@@ -747,6 +779,22 @@
       "elig_note": "업종 일치 1468"
     },
     {
+      "id": 474,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 스토리지 운영_백업(IBM Spectrum) 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "백업 유지보수",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 연관성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878853&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 271424385,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
       "id": 444,
       "institution": "국토안전관리원",
       "title": "백업시스템 증설을 위한 전산장비(VTL, PTL 드라이브) 구축",
@@ -761,6 +809,22 @@
       "biz_div": "물품",
       "elig": "mismatch",
       "elig_note": "품명 제한: 디스크어레이"
+    },
+    {
+      "id": 475,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 암호화용 키관리 솔루션 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "키관리 솔루션 유지보수",
+      "ai_reason": "유지보수는 직접 납품과 관련성이 낮으며, 키관리 솔루션은 이노티움의 핵심 제품군에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878844&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 131319254,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 449,
@@ -857,6 +921,54 @@
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 471,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 27년 MDMS 백업설비 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업설비",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878832&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 393854804,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 477,
+      "institution": "한전KDN(주)",
+      "title": "[재공고]업무용 PC클라우드 백업장치 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878974&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 정보통신공사업/0036"
+    },
+    {
+      "id": 430,
+      "institution": "조달청",
+      "title": "2027~2028년 네트워크 및 정보보호시스템 유지관리",
+      "reg_date": "2026-11-27",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "유지관리",
+      "ai_reason": "유지관리 사업은 직접적인 납품보다는 운영 및 관리에 초점이 맞춰져 있어 이노티움의 핵심 사업과 낮은 관련성을 가짐.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856679&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 1680401818,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     }
   ],
   "inst_top10": [
@@ -865,16 +977,16 @@
       "cnt": 33
     },
     {
+      "name": "한전KDN(주)",
+      "cnt": 27
+    },
+    {
       "name": "KISA",
       "cnt": 24
     },
     {
       "name": "조달청",
       "cnt": 22
-    },
-    {
-      "name": "한전KDN(주)",
-      "cnt": 20
     },
     {
       "name": "국민건강보험공단",
@@ -943,6 +1055,10 @@
       "cnt": 4
     },
     {
+      "tag": "랜섬웨어 방어, 보안백업",
+      "cnt": 4
+    },
+    {
       "tag": "개인정보영향평가, PIA, 컨설팅",
       "cnt": 4
     },
@@ -956,10 +1072,6 @@
     },
     {
       "tag": "유지보수, 용역",
-      "cnt": 3
-    },
-    {
-      "tag": "유지관리, 관제",
       "cnt": 3
     }
   ],
@@ -976,6 +1088,134 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875397&bidPbancOrd=000",
       "source": "G2B",
       "budget": 305014000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 477,
+      "institution": "한전KDN(주)",
+      "title": "[재공고]업무용 PC클라우드 백업장치 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "랜섬웨어 방어, 보안백업",
+      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련성이 높음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878974&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 14198645,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 정보통신공사업/0036"
+    },
+    {
+      "id": 471,
+      "institution": "한전KDN(주)",
+      "title": "[재공고] 27년 MDMS 백업설비 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 2,
+      "category_tag": "유지보수, 백업설비",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878832&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 393854804,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 474,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 스토리지 운영_백업(IBM Spectrum) 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-04",
+      "score": 2,
+      "category_tag": "백업 유지보수",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 연관성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878853&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 271424385,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 475,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 암호화용 키관리 솔루션 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-07",
+      "score": 2,
+      "category_tag": "키관리 솔루션 유지보수",
+      "ai_reason": "유지보수는 직접 납품과 관련성이 낮으며, 키관리 솔루션은 이노티움의 핵심 제품군에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878844&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 131319254,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 472,
+      "institution": "한전KDN(주)",
+      "title": "[경쟁입찰]N2SF 기반 AI서비스 연계구조 설계 및 보안통제 기술검증 용역",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 0,
+      "category_tag": "보안 컨설팅, 기술검증",
+      "ai_reason": "용역 중심으로 컨설팅 및 기술검증이 포함되어 있어 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878608&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 190000000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 473,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2026년도 한국서부발전 주요정보시스템 모의해킹(취약점진단)",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "score": 0,
+      "category_tag": "모의해킹, 취약점진단",
+      "ai_reason": "이노티움 사업은 컨설팅·감사·진단·교육을 포함하지 않으며, 모의해킹 및 취약점진단은 직접 납품 가능한 제품군과 무관합니다.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875634&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 18000000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 476,
+      "institution": "한전KDN(주)",
+      "title": "[재공고]한전본사 개인정보화기기 유지보수",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-15",
+      "score": 0,
+      "category_tag": "개인정보화기기 유지보수",
+      "ai_reason": "유지보수는 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878955&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 1597951133,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 478,
+      "institution": "전북특별자치도교육청 전북특별자치도전주교육지원청 전주기전중학교",
+      "title": "2027학년도 전주기전중학교 교복 학교주관구매  입찰공고",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-24",
+      "score": 0,
+      "category_tag": "교복 구매",
+      "ai_reason": "교복 구매는 보안 소프트웨어/솔루션과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856122&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 72981818,
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
@@ -2787,86 +3027,6 @@
       "biz_div": "용역",
       "elig": "unknown",
       "elig_note": "업종제한 정보 미수집"
-    },
-    {
-      "id": 338,
-      "institution": "조달청 인천지방조달청",
-      "title": "(긴급)2027년 정보보호시스템 유지관리 용역(협상에 의한 계약)",
-      "reg_date": "2026-11-03",
-      "end_date": "2026-11-17",
-      "score": 2,
-      "category_tag": "유지관리, 정보보호시스템",
-      "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 가까워 관련성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805743&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 156327273,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 284,
-      "institution": "KISA",
-      "title": "(입찰취소공고) 입찰공고(2026-258) 개인정보 보호책임자 지정·신고 제도 운영 지원",
-      "reg_date": "2026-11-03",
-      "end_date": "-",
-      "score": 0,
-      "category_tag": "개인정보 보호책임자 지정·신고, 운영 지원",
-      "ai_reason": "컨설팅·운영 지원 사업으로 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.kisa.or.kr/403/form?postSeq=10936&page=3",
-      "source": "KISA",
-      "budget": 0,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 337,
-      "institution": "조달청",
-      "title": "2027년 개인정보 보호 교육 운영 및 교육과정 개발 지원",
-      "reg_date": "2026-11-03",
-      "end_date": "2026-12-15",
-      "score": 0,
-      "category_tag": "개인정보 보호 교육, 교육과정 개발",
-      "ai_reason": "교육 운영 및 과정 개발은 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805118&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 407272727,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 339,
-      "institution": "한국지능정보사회진흥원",
-      "title": "지방세 AI 상담 서비스 개인정보 영향평가",
-      "reg_date": "2026-11-03",
-      "end_date": "2026-11-04",
-      "score": 0,
-      "category_tag": "개인정보영향평가, PIA",
-      "ai_reason": "개인정보영향평가는 컨설팅·진단 영역으로 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806973&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 63662925,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 340,
-      "institution": "조달청 서울지방조달청",
-      "title": "2027년도 정보보호시스템 통합유지보수 사업",
-      "reg_date": "2026-11-03",
-      "end_date": "2026-11-27",
-      "score": 0,
-      "category_tag": "유지보수, 통합관리",
-      "ai_reason": "유지보수 사업은 납품·구축이 아닌 관리·운영에 해당하여 이노티움 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807214&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 2390909091,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
     }
   ],
   "monthly_trend": [
@@ -2897,20 +3057,20 @@
     },
     {
       "month": "2026-12",
-      "total": 19,
-      "core": 5
+      "total": 27,
+      "core": 6
     }
   ],
   "insights": {
     "top_category": "랜섬웨어 방어, 보안백업",
     "top_category_count": 2,
-    "urgent_7day": 3,
+    "urgent_7day": 2,
     "top_institution": "한전KDN(주)",
-    "total_budget": 6431755285,
-    "new_this_week": 35,
-    "db_total": 366
+    "total_budget": 6445953930,
+    "new_this_week": 38,
+    "db_total": 374
   },
   "top_score": 7,
-  "updated_at": "2026-12-03 08:15",
-  "period": "2026-11-03 ~ 2026-12-03"
+  "updated_at": "2026-12-04 07:16",
+  "period": "2026-11-04 ~ 2026-12-04"
 }
