@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 122,
-    "top7": 8,
-    "total": 374,
-    "deadline": 13
+    "new_week": 127,
+    "top7": 11,
+    "total": 379,
+    "deadline": 14
   },
   "top": [
     {
@@ -103,6 +103,22 @@
       "elig_note": "업종 제한: 정보통신공사업/0036"
     },
     {
+      "id": 483,
+      "institution": "한국원자력환경공단",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-11",
+      "score": 9,
+      "category_tag": "백업솔루션, 라이선스 구매",
+      "ai_reason": "이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878448&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 28181818,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
       "id": 455,
       "institution": "사단법인 전국지방의료원연합회",
       "title": "지방의료원   DB 및 보안솔루션 유지보수 용역[긴급]",
@@ -133,6 +149,38 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 481,
+      "institution": "대구대학교",
+      "title": "웹방화벽(정보보호시스템) 구입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "웹방화벽, 정보보호시스템",
+      "ai_reason": "보안 솔루션 구축·도입 관련으로 이노티움 제품군과 일부 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877341&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 62727273,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 482,
+      "institution": "사단법인 금융보안원",
+      "title": "대외구간 방화벽 구축 관련 시스템 도입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "방화벽 구축, 보안 솔루션",
+      "ai_reason": "보안 솔루션 구축과 관련 있으나 방화벽은 이노티움의 핵심 제품군에 직접 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
     }
   ],
   "new": [
@@ -313,6 +361,22 @@
       "elig_note": "업종 제한: 정보통신공사업/0036"
     },
     {
+      "id": 483,
+      "institution": "한국원자력환경공단",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-11",
+      "score": 9,
+      "category_tag": "백업솔루션, 라이선스 구매",
+      "ai_reason": "이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878448&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 28181818,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
       "id": 351,
       "institution": "한전KDN(주)",
       "title": "[경쟁입찰]재난종합상황실 DLP모니터 외 5종 유지보수",
@@ -439,6 +503,38 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 481,
+      "institution": "대구대학교",
+      "title": "웹방화벽(정보보호시스템) 구입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "웹방화벽, 정보보호시스템",
+      "ai_reason": "보안 솔루션 구축·도입 관련으로 이노티움 제품군과 일부 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877341&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 62727273,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 482,
+      "institution": "사단법인 금융보안원",
+      "title": "대외구간 방화벽 구축 관련 시스템 도입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "방화벽 구축, 보안 솔루션",
+      "ai_reason": "보안 솔루션 구축과 관련 있으나 방화벽은 이노티움의 핵심 제품군에 직접 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
     },
     {
       "id": 283,
@@ -759,6 +855,22 @@
       "biz_div": "용역",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 479,
+      "institution": "분당서울대학교병원",
+      "title": "DDoS 대응 시스템 구축",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "DDoS 대응",
+      "ai_reason": "DDoS 대응은 네트워크 보안 영역으로 이노티움의 핵심 제품군과 낮은 관련성을 가짐.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877305&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     }
   ],
   "deadline": [
@@ -889,6 +1001,22 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보시스템개발서비스"
+    },
+    {
+      "id": 483,
+      "institution": "한국원자력환경공단",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-11",
+      "score": 9,
+      "category_tag": "백업솔루션, 라이선스 구매",
+      "ai_reason": "이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878448&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 28181818,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 461,
@@ -1109,6 +1237,54 @@
       "elig_note": "업종 제한: 정보통신공사업/0036"
     },
     {
+      "id": 483,
+      "institution": "한국원자력환경공단",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "reg_date": "2026-12-03",
+      "end_date": "2026-12-11",
+      "score": 9,
+      "category_tag": "백업솔루션, 라이선스 구매",
+      "ai_reason": "이노티움의 랜섬웨어 탐지·차단 및 보안백업 솔루션 직접 납품 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878448&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 28181818,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 481,
+      "institution": "대구대학교",
+      "title": "웹방화벽(정보보호시스템) 구입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "웹방화벽, 정보보호시스템",
+      "ai_reason": "보안 솔루션 구축·도입 관련으로 이노티움 제품군과 일부 연관 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877341&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 62727273,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 482,
+      "institution": "사단법인 금융보안원",
+      "title": "대외구간 방화벽 구축 관련 시스템 도입",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 7,
+      "category_tag": "방화벽 구축, 보안 솔루션",
+      "ai_reason": "보안 솔루션 구축과 관련 있으나 방화벽은 이노티움의 핵심 제품군에 직접 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
       "id": 471,
       "institution": "한전KDN(주)",
       "title": "[재공고] 27년 MDMS 백업설비 유지보수",
@@ -1155,6 +1331,22 @@
       "biz_div": "용역",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 479,
+      "institution": "분당서울대학교병원",
+      "title": "DDoS 대응 시스템 구축",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "DDoS 대응",
+      "ai_reason": "DDoS 대응은 네트워크 보안 영역으로 이노티움의 핵심 제품군과 낮은 관련성을 가짐.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877305&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 472,
@@ -1216,6 +1408,22 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856122&bidPbancOrd=000",
       "source": "G2B",
       "budget": 72981818,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 480,
+      "institution": "분당서울대학교병원",
+      "title": "ECMO 시뮬레이터 구매",
+      "reg_date": "2026-12-03",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "보안 컨설팅/교육",
+      "ai_reason": "ECMO 시뮬레이터는 의료 장비로 보안 소프트웨어 납품과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877556&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
@@ -3057,20 +3265,20 @@
     },
     {
       "month": "2026-12",
-      "total": 27,
-      "core": 6
+      "total": 32,
+      "core": 9
     }
   ],
   "insights": {
     "top_category": "랜섬웨어 방어, 보안백업",
     "top_category_count": 2,
-    "urgent_7day": 2,
+    "urgent_7day": 3,
     "top_institution": "한전KDN(주)",
-    "total_budget": 6445953930,
-    "new_this_week": 38,
-    "db_total": 374
+    "total_budget": 6536863021,
+    "new_this_week": 43,
+    "db_total": 379
   },
   "top_score": 7,
-  "updated_at": "2026-12-04 07:16",
+  "updated_at": "2026-12-04 08:15",
   "period": "2026-11-04 ~ 2026-12-04"
 }
