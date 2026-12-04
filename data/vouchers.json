@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04 08:21",
-  "news_updated_at": "2026-12-04 08:21",
+  "updated_at": "2026-12-05 08:21",
+  "news_updated_at": "2026-12-05 08:21",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1168,
+    "bizinfo": 1133,
     "nipa": 30
   },
   "kpi": {
     "hot": 13,
-    "new": 4,
-    "total": 29,
-    "news": 2
+    "new": 3,
+    "total": 27,
+    "news": 3
   },
   "errors": [],
   "items": [
@@ -33,26 +33,6 @@
         "컨설팅"
       ],
       "is_new": false
-    },
-    {
-      "id": "PBLN_000000000128191",
-      "source": "기업마당",
-      "title": "2026년 대구 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128191",
-      "agency": "과학기술정보통신부 · 대구디지털혁신진흥원",
-      "period": "2026-11-27 ~ 2026-12-04",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-04",
-      "category": "기술",
-      "score": 5,
-      "t1": [],
-      "t2": [
-        "AX",
-        "R&D",
-        "기술개발",
-        "표준"
-      ],
-      "is_new": true
     },
     {
       "id": "PBLN_000000000128249",
@@ -427,24 +407,6 @@
       "is_new": false
     },
     {
-      "id": "PBLN_000000000128022",
-      "source": "기업마당",
-      "title": "2027년 AI데이터센터 서비스 이용자 정기모집(1트랙) 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128022",
-      "agency": "과학기술정보통신부 · 인공지능산업융합사업단",
-      "period": "2026-11-13 ~ 2026-12-04",
-      "reg_date": "2026-11-19",
-      "end_date": "2026-12-04",
-      "category": "기술",
-      "score": 3,
-      "t1": [],
-      "t2": [
-        "AI",
-        "데이터"
-      ],
-      "is_new": false
-    },
-    {
       "id": "PBLN_000000000128222",
       "source": "기업마당",
       "title": "[전북] 2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
@@ -552,6 +514,22 @@
   "news": [
     {
       "source": "뉴스",
+      "title": "중소기업 혁신바우처 2027, 접수 전 준비 순서 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVDhQSS1qNVI2b0dYeVA4QVhGOHBSNF9CalJvSGhpbnFwcjF2ZC1yVDVBd1dBaVhqV1dfd1B3cV9iLWkwYkxBMHU1NFdYUQ?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-05",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "혁신바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "수출바우처 2027, 1차 공고 전 준비 순서 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tX2p5T2VXc1VXVlVyOU54cWtaa3dQQk42Qkd3bC1sdUIxYm5DaTFkWkVkRUVFX2QxeWFwdGw1Qnl5TlBjaUpQMjhTT1ZNUQ?oc=5",
       "agency": "브런치",
@@ -568,18 +546,20 @@
     },
     {
       "source": "뉴스",
-      "title": "중소기업 혁신바우처 2027, 접수 전 준비 순서 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVDhQSS1qNVI2b0dYeVA4QVhGOHBSNF9CalJvSGhpbnFwcjF2ZC1yVDVBd1dBaVhqV1dfd1B3cV9iLWkwYkxBMHU1NFdYUQ?oc=5",
-      "agency": "브런치",
+      "title": "블록 레인 자회사 베라코어 컴플라이언스 그룹, 전 세계 규제 디지털 자산 기업에 ‘부분 준법감시’와 AI 기반 감독 제공 - Yellow.com",
+      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOVDAtVFpTQm9hYll3VHNxbHZHN0dMTFdsUG1jOXlnRVdubVpkTkpJdG5JZWZ1YnRHdWY5MGktMUwwUnRrTG9oM3pGSFc2QmloZFBMSy1oOFR0X1oyeU5YVnZjOXRCVEptLUtIX21tMkpwR01aRUl5VDQ3NXdxd0RGUFJnczFrV1c4U2doNS1MYWNTY3JWTlRjYnFNcjlIT29PQUNDT2F2d0JhZ2RVVjFCSk1ON3JIWnZLS0loMDRGLTlCWTlaY2lzNDdDMmVsdDFLV2w3YV9YLXRjOTN2Njd3VFFzanJkN1J1V2twMXpRV0JqZVhsVEFRVzNtRDRyR3FrclMzSC0tTEtQblBfb2NWQXZaelJEeTdTZy1aSTRobkQwRFdnUXIzWExJWGVhdlFQOVdpQXlsVE9LOUJXaVlCYjJxNjdobUJXTkpOdlg2WEtSU0Zjd1I2Yjd1Z2hxTHBMREhnMzJvUkZpRF9zS1l2VWI0cHJHZTdELWZUdTI2WGdKdFlfYlh1SzVYYl9aRW45SjN4YzQ1bHV0Y250YmdFdmYtdUZ3bzM5NVFUQkVmMjdPLTdaS0FkZUJYUk5sMUh3MmcxeEZaanVUd25ZZjZuMlY1X2QyeUZEWEt3dzVKN0dMSExha1U4dkVVRjdXcmFVc2dmQlI5UDk1dGRKZDZPS3ppeDRXMUUwUFJ0Z1prVmpXNVgzQjVUeFFGWUdrbG5jWE1GT2RLV1ZKZDBudVJhLUVLTXBLVEQ1c0R4UmVwdEpKeVNKcGE4WEw1RXJGZ0NSbWRDazFFelBkdXZPNUg0UTJPTEFtTjg3Wm5QajZYMjE4MXk3UElXY3FJZHQ4eUpoUDdOMlpzZm5qT2ZBWmhHRG9sYU1xZVptcVB3?oc=5",
+      "agency": "Yellow.com",
       "period": "",
-      "reg_date": "2026-11-30",
+      "reg_date": "2026-11-29",
       "end_date": "",
       "category": "",
-      "score": 3,
+      "score": 4,
       "t1": [
-        "혁신바우처"
+        "컴플라이언스"
       ],
-      "t2": [],
+      "t2": [
+        "AI"
+      ],
       "is_new": false
     }
   ]

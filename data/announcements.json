@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 127,
-    "top7": 11,
-    "total": 379,
-    "deadline": 14
+    "new_week": 131,
+    "top7": 13,
+    "total": 386,
+    "deadline": 13
   },
   "top": [
     {
@@ -181,6 +181,38 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 484,
+      "institution": "조달청",
+      "title": "통합 강원대학교 ICT 인프라 구축 사업(2단계) - 서버·스토리지·백업 인프라 도입 -",
+      "reg_date": "2026-12-04",
+      "end_date": "2027-01-05",
+      "score": 7,
+      "category_tag": "백업 솔루션, 랜섬웨어 방어",
+      "ai_reason": "백업 인프라 도입은 랜섬웨어 방어 및 보안백업 솔루션 구축과 연관성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878356&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 2337634000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 487,
+      "institution": "한국지역난방공사",
+      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-08",
+      "score": 7,
+      "category_tag": "망간 자료교환, 보안 솔루션 구축",
+      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 11180000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     }
   ],
   "new": [
@@ -537,6 +569,38 @@
       "elig_note": "품명 일치 정보인프라구축서비스"
     },
     {
+      "id": 484,
+      "institution": "조달청",
+      "title": "통합 강원대학교 ICT 인프라 구축 사업(2단계) - 서버·스토리지·백업 인프라 도입 -",
+      "reg_date": "2026-12-04",
+      "end_date": "2027-01-05",
+      "score": 7,
+      "category_tag": "백업 솔루션, 랜섬웨어 방어",
+      "ai_reason": "백업 인프라 도입은 랜섬웨어 방어 및 보안백업 솔루션 구축과 연관성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878356&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 2337634000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 487,
+      "institution": "한국지역난방공사",
+      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-08",
+      "score": 7,
+      "category_tag": "망간 자료교환, 보안 솔루션 구축",
+      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 11180000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
       "id": 283,
       "institution": "KISA",
       "title": "(재공고)개인정보 이노베이션 존 연계 허브 구축을 위한 가상화 소프트웨어 구매",
@@ -548,22 +612,6 @@
       "link": "https://www.kisa.or.kr/403/form?postSeq=10958&page=1",
       "source": "KISA",
       "budget": 0,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 342,
-      "institution": "해양수산부",
-      "title": "Oracle DBMS‧백업시스템 라이센스 구매 및 데이터 이관 용역",
-      "reg_date": "2026-11-04",
-      "end_date": "2026-09-18",
-      "score": 5,
-      "category_tag": "백업시스템, 데이터 이관",
-      "ai_reason": "백업시스템은 랜섬웨어 방어 및 보안백업 솔루션과 일부 관련 있으나, 데이터 이관은 직접적인 납품과는 거리가 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01729070&bidPbancOrd=001",
-      "source": "G2B",
-      "budget": 76380000,
       "biz_div": "",
       "elig": "",
       "elig_note": ""
@@ -871,41 +919,25 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 490,
+      "institution": "사단법인 금융보안원",
+      "title": "호스트 기반 침입탐지시스템 라이선스 갱신",
+      "reg_date": "2026-12-04",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "침입탐지시스템, 라이선스 갱신",
+      "ai_reason": "침입탐지시스템은 이노티움의 핵심 제품군에 포함되지 않으며, 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881493&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
     }
   ],
   "deadline": [
-    {
-      "id": 432,
-      "institution": "대구광역시 수성구",
-      "title": "2027년 보안시스템(암호화장비) 유지보수 용역",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-04",
-      "score": 2,
-      "category_tag": "유지보수, 암호화장비",
-      "ai_reason": "유지보수 용역은 이노티움의 납품·구축 사업과 직접적 관련성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863442&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 43754545,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 474,
-      "institution": "한전KDN(주)",
-      "title": "[수의시담] 2027년 스토리지 운영_백업(IBM Spectrum) 유지보수",
-      "reg_date": "2026-12-03",
-      "end_date": "2026-12-04",
-      "score": 2,
-      "category_tag": "백업 유지보수",
-      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 연관성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878853&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 271424385,
-      "biz_div": "용역",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
-    },
     {
       "id": 444,
       "institution": "국토안전관리원",
@@ -969,6 +1001,22 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 487,
+      "institution": "한국지역난방공사",
+      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-08",
+      "score": 7,
+      "category_tag": "망간 자료교환, 보안 솔루션 구축",
+      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 11180000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 448,
@@ -1106,7 +1154,7 @@
     },
     {
       "name": "한전KDN(주)",
-      "cnt": 27
+      "cnt": 28
     },
     {
       "name": "KISA",
@@ -1114,7 +1162,7 @@
     },
     {
       "name": "조달청",
-      "cnt": 22
+      "cnt": 23
     },
     {
       "name": "국민건강보험공단",
@@ -1152,7 +1200,7 @@
     },
     {
       "tag": "개인정보영향평가, 용역",
-      "cnt": 14
+      "cnt": 15
     },
     {
       "tag": "개인정보영향평가, 컨설팅",
@@ -1204,6 +1252,118 @@
     }
   ],
   "raw": [
+    {
+      "id": 484,
+      "institution": "조달청",
+      "title": "통합 강원대학교 ICT 인프라 구축 사업(2단계) - 서버·스토리지·백업 인프라 도입 -",
+      "reg_date": "2026-12-04",
+      "end_date": "2027-01-05",
+      "score": 7,
+      "category_tag": "백업 솔루션, 랜섬웨어 방어",
+      "ai_reason": "백업 인프라 도입은 랜섬웨어 방어 및 보안백업 솔루션 구축과 연관성이 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878356&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 2337634000,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 487,
+      "institution": "한국지역난방공사",
+      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-08",
+      "score": 7,
+      "category_tag": "망간 자료교환, 보안 솔루션 구축",
+      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 11180000,
+      "biz_div": "물품",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 490,
+      "institution": "사단법인 금융보안원",
+      "title": "호스트 기반 침입탐지시스템 라이선스 갱신",
+      "reg_date": "2026-12-04",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "침입탐지시스템, 라이선스 갱신",
+      "ai_reason": "침입탐지시스템은 이노티움의 핵심 제품군에 포함되지 않으며, 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881493&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 485,
+      "institution": "건국대학교",
+      "title": "건국대학교 데이터, 개인정보 규제와 AI기업의 데이터 경쟁력 격차 실태조사",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-18",
+      "score": 0,
+      "category_tag": "컨설팅, 실태조사",
+      "ai_reason": "실태조사는 컨설팅·조사 영역으로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880349&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 21818182,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 486,
+      "institution": "한전KDN(주)",
+      "title": "[수의시담] 2027년 DB암호화 Agent(K-Sign) 유지보수",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-07",
+      "score": 0,
+      "category_tag": "유지보수, DB암호화",
+      "ai_reason": "유지보수는 납품·구축 사업과 무관하며, DB암호화는 이노티움의 핵심 제품군에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879299&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 274131261,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 488,
+      "institution": "서울특별시교육청",
+      "title": "서울특별시교육청 디지털 배지 기반 (가칭)성장인증배지플랫폼 개인정보 영향평가 용역",
+      "reg_date": "2026-12-04",
+      "end_date": "2026-12-11",
+      "score": 0,
+      "category_tag": "개인정보영향평가, 용역",
+      "ai_reason": "개인정보 영향평가는 컨설팅/감사/진단 전용으로 이노티움 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877272&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 74416364,
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 개인정보 영향평가기관/6525"
+    },
+    {
+      "id": 489,
+      "institution": "서울특별시 구로구",
+      "title": "2027~2028 정보보호시스템 유지보수 및 보안관리 용역",
+      "reg_date": "2026-12-04",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "유지보수, 보안관리 용역",
+      "ai_reason": "유지보수 및 관리 용역은 컨설팅·관제 서비스로 이노티움 사업과 무관합니다.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881561&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 321159091,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
     {
       "id": 470,
       "institution": "동의대학교",
@@ -2704,9 +2864,9 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01830431&bidPbancOrd=000",
       "source": "G2B",
       "budget": 136363636,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
+      "biz_div": "용역",
+      "elig": "mismatch",
+      "elig_note": "업종 제한: 정보보호 전문서비스 기업/1542, 보안관제전문업체/6526"
     },
     {
       "id": 377,
@@ -3187,54 +3347,6 @@
       "biz_div": "",
       "elig": "",
       "elig_note": ""
-    },
-    {
-      "id": 342,
-      "institution": "해양수산부",
-      "title": "Oracle DBMS‧백업시스템 라이센스 구매 및 데이터 이관 용역",
-      "reg_date": "2026-11-04",
-      "end_date": "2026-09-18",
-      "score": 5,
-      "category_tag": "백업시스템, 데이터 이관",
-      "ai_reason": "백업시스템은 랜섬웨어 방어 및 보안백업 솔루션과 일부 관련 있으나, 데이터 이관은 직접적인 납품과는 거리가 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01729070&bidPbancOrd=001",
-      "source": "G2B",
-      "budget": 76380000,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 282,
-      "institution": "KISA",
-      "title": "개인정보 보호책임자 지정·신고 제도 운영 지원",
-      "reg_date": "2026-11-04",
-      "end_date": "-",
-      "score": 0,
-      "category_tag": "개인정보 보호책임자 지정·신고",
-      "ai_reason": "컨설팅·운영 지원 사업으로 이노티움의 납품·구축 특성과 무관함.",
-      "link": "https://www.kisa.or.kr/403/form?postSeq=10940&page=3",
-      "source": "KISA",
-      "budget": 0,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 344,
-      "institution": "조달청 서울지방조달청",
-      "title": "27년 사이버 보안관제 및 국가 망 보안체계(N2SF) 적용 기반 마련 컨설팅 사업",
-      "reg_date": "2026-11-04",
-      "end_date": "2026-11-19",
-      "score": 0,
-      "category_tag": "보안 컨설팅, 관제 서비스",
-      "ai_reason": "본 사업은 컨설팅 및 관제 서비스 중심으로 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809772&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 454545455,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
     }
   ],
   "monthly_trend": [
@@ -3265,20 +3377,20 @@
     },
     {
       "month": "2026-12",
-      "total": 32,
-      "core": 9
+      "total": 39,
+      "core": 11
     }
   ],
   "insights": {
     "top_category": "랜섬웨어 방어, 보안백업",
     "top_category_count": 2,
-    "urgent_7day": 3,
+    "urgent_7day": 4,
     "top_institution": "한전KDN(주)",
-    "total_budget": 6536863021,
-    "new_this_week": 43,
-    "db_total": 379
+    "total_budget": 8885677021,
+    "new_this_week": 47,
+    "db_total": 386
   },
   "top_score": 7,
-  "updated_at": "2026-12-04 08:15",
-  "period": "2026-11-04 ~ 2026-12-04"
+  "updated_at": "2026-12-05 08:18",
+  "period": "2026-11-05 ~ 2026-12-05"
 }
