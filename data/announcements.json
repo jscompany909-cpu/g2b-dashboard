@@ -1,6 +1,6 @@
 {
   "kpi": {
-    "new_week": 131,
+    "new_week": 124,
     "top7": 13,
     "total": 386,
     "deadline": 13
@@ -217,22 +217,6 @@
   ],
   "new": [
     {
-      "id": 353,
-      "institution": "한전KDN(주)",
-      "title": "[경쟁입찰]업무용 PC클라우드 백업장치 유지보수",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-17",
-      "score": 9,
-      "category_tag": "랜섬웨어 방어, 보안백업",
-      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련이 있어 이노티움 제품 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813706&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 14198645,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
-    },
-    {
       "id": 376,
       "institution": "한전KDN(주)",
       "title": "[재공고]문서암호화(DRM) SW 유지보수",
@@ -407,22 +391,6 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
-    },
-    {
-      "id": 351,
-      "institution": "한전KDN(주)",
-      "title": "[경쟁입찰]재난종합상황실 DLP모니터 외 5종 유지보수",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-17",
-      "score": 7,
-      "category_tag": "DLP 유지보수, 보안 솔루션",
-      "ai_reason": "DLP 관련 시스템 유지보수는 이노티움의 제품군과 관련성이 높음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813437&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 105637348,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
     },
     {
       "id": 362,
@@ -3235,124 +3203,12 @@
       "biz_div": "",
       "elig": "",
       "elig_note": ""
-    },
-    {
-      "id": 353,
-      "institution": "한전KDN(주)",
-      "title": "[경쟁입찰]업무용 PC클라우드 백업장치 유지보수",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-17",
-      "score": 9,
-      "category_tag": "랜섬웨어 방어, 보안백업",
-      "ai_reason": "업무용 PC 클라우드 백업은 보안백업 솔루션과 직접 관련이 있어 이노티움 제품 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813706&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 14198645,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
-    },
-    {
-      "id": 351,
-      "institution": "한전KDN(주)",
-      "title": "[경쟁입찰]재난종합상황실 DLP모니터 외 5종 유지보수",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-17",
-      "score": 7,
-      "category_tag": "DLP 유지보수, 보안 솔루션",
-      "ai_reason": "DLP 관련 시스템 유지보수는 이노티움의 제품군과 관련성이 높음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813437&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 105637348,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 347,
-      "institution": "경찰청",
-      "title": "전기통신금융사기 통합대응단 시스템 고도화 개인정보영향평가",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-06",
-      "score": 0,
-      "category_tag": "개인정보영향평가, 컨설팅",
-      "ai_reason": "개인정보영향평가는 컨설팅·감사 영역으로 이노티움의 납품·구축 사업과 무관합니다.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809375&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 57418182,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 348,
-      "institution": "국민건강보험공단",
-      "title": "ERP 시스템 개인정보 영향평가",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-06",
-      "score": 0,
-      "category_tag": "개인정보영향평가, PIA",
-      "ai_reason": "이노티움은 영향평가와 같은 컨설팅·감사·진단 사업을 하지 않음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812540&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 40000000,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 349,
-      "institution": "국민건강보험공단",
-      "title": "국가건강검진 흉부방사선 제도 개편에 따른 개인정보 영향평가",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-06",
-      "score": 0,
-      "category_tag": "개인정보영향평가, PIA",
-      "ai_reason": "개인정보영향평가는 컨설팅/감사/진단 영역으로 이노티움 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812721&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 42727273,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 350,
-      "institution": "근로복지공단본부",
-      "title": "「소득기반 고용산재보험 정보시스템 개선사업」감리 및 개인정보영향평가 용역사업",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-17",
-      "score": 0,
-      "category_tag": "감리, 개인정보영향평가",
-      "ai_reason": "감리 및 개인정보영향평가는 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01811551&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 134609090,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 352,
-      "institution": "한국지능정보사회진흥원",
-      "title": "경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스 개인정보 영향평가",
-      "reg_date": "2026-11-05",
-      "end_date": "2026-11-06",
-      "score": 0,
-      "category_tag": "개인정보영향평가, PIA",
-      "ai_reason": "개인정보 영향평가는 컨설팅/감사/진단 전용으로 이노티움 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813343&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 63662925,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
     }
   ],
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 57,
+      "total": 54,
       "core": 5
     },
     {
@@ -3386,11 +3242,11 @@
     "top_category_count": 2,
     "urgent_7day": 4,
     "top_institution": "한전KDN(주)",
-    "total_budget": 8885677021,
+    "total_budget": 8765841028,
     "new_this_week": 47,
     "db_total": 386
   },
   "top_score": 7,
-  "updated_at": "2026-12-05 08:18",
-  "period": "2026-11-05 ~ 2026-12-05"
+  "updated_at": "2026-12-06 08:14",
+  "period": "2026-11-06 ~ 2026-12-06"
 }

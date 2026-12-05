@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-05 08:21",
-  "news_updated_at": "2026-12-05 08:21",
+  "updated_at": "2026-12-06 08:18",
+  "news_updated_at": "2026-12-06 08:18",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1133,
+    "bizinfo": 1126,
     "nipa": 30
   },
   "kpi": {
-    "hot": 13,
+    "hot": 12,
     "new": 3,
-    "total": 27,
-    "news": 3
+    "total": 26,
+    "news": 2
   },
   "errors": [],
   "items": [
@@ -128,23 +128,6 @@
         "수출",
         "ESG"
       ],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000119910",
-      "source": "기업마당",
-      "title": "2026년 정보보호제품 신속확인 신규 제품 수수료 지원 사업 안내 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119910",
-      "agency": "과학기술정보통신부 · 한국인터넷진흥원",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-03-25",
-      "end_date": "",
-      "category": "기술",
-      "score": 5,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
       "is_new": false
     },
     {
@@ -542,24 +525,6 @@
         "수출바우처"
       ],
       "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "블록 레인 자회사 베라코어 컴플라이언스 그룹, 전 세계 규제 디지털 자산 기업에 ‘부분 준법감시’와 AI 기반 감독 제공 - Yellow.com",
-      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOVDAtVFpTQm9hYll3VHNxbHZHN0dMTFdsUG1jOXlnRVdubVpkTkpJdG5JZWZ1YnRHdWY5MGktMUwwUnRrTG9oM3pGSFc2QmloZFBMSy1oOFR0X1oyeU5YVnZjOXRCVEptLUtIX21tMkpwR01aRUl5VDQ3NXdxd0RGUFJnczFrV1c4U2doNS1MYWNTY3JWTlRjYnFNcjlIT29PQUNDT2F2d0JhZ2RVVjFCSk1ON3JIWnZLS0loMDRGLTlCWTlaY2lzNDdDMmVsdDFLV2w3YV9YLXRjOTN2Njd3VFFzanJkN1J1V2twMXpRV0JqZVhsVEFRVzNtRDRyR3FrclMzSC0tTEtQblBfb2NWQXZaelJEeTdTZy1aSTRobkQwRFdnUXIzWExJWGVhdlFQOVdpQXlsVE9LOUJXaVlCYjJxNjdobUJXTkpOdlg2WEtSU0Zjd1I2Yjd1Z2hxTHBMREhnMzJvUkZpRF9zS1l2VWI0cHJHZTdELWZUdTI2WGdKdFlfYlh1SzVYYl9aRW45SjN4YzQ1bHV0Y250YmdFdmYtdUZ3bzM5NVFUQkVmMjdPLTdaS0FkZUJYUk5sMUh3MmcxeEZaanVUd25ZZjZuMlY1X2QyeUZEWEt3dzVKN0dMSExha1U4dkVVRjdXcmFVc2dmQlI5UDk1dGRKZDZPS3ppeDRXMUUwUFJ0Z1prVmpXNVgzQjVUeFFGWUdrbG5jWE1GT2RLV1ZKZDBudVJhLUVLTXBLVEQ1c0R4UmVwdEpKeVNKcGE4WEw1RXJGZ0NSbWRDazFFelBkdXZPNUg0UTJPTEFtTjg3Wm5QajZYMjE4MXk3UElXY3FJZHQ4eUpoUDdOMlpzZm5qT2ZBWmhHRG9sYU1xZVptcVB3?oc=5",
-      "agency": "Yellow.com",
-      "period": "",
-      "reg_date": "2026-11-29",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "컴플라이언스"
-      ],
-      "t2": [
-        "AI"
-      ],
       "is_new": false
     }
   ]

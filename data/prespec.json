@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05 08:18",
-  "period": "2026-11-05 ~ 2026-12-05",
+  "updated_at": "2026-12-06 08:15",
+  "period": "2026-11-06 ~ 2026-12-06",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 54,
+    "total": 50,
     "active": 11,
     "tier1": 1
   },
@@ -347,24 +347,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297408"
     },
     {
-      "biz_no": "R26BD00295455",
-      "title": "사이버침해대응센터 보안관제 및 정보보호시스템 유지보수 용역",
-      "org": "세종특별자치시",
-      "task": "일반용역",
-      "budget_raw": 2327121690,
-      "budget": "23.3억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-11-05",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295455"
-    },
-    {
       "biz_no": "R26BD00305277",
       "title": "2027~2028년 강원사이버통합보안관제센터 보안관제 용역",
       "org": "강원특별자치도",
@@ -399,24 +381,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00304720"
-    },
-    {
-      "biz_no": "R26BD00295624",
-      "title": "2027년~2028년 정보통신시스템 유지보수 및 보안관제 용역(긴급)",
-      "org": "서울특별시 중구",
-      "task": "일반용역",
-      "budget_raw": 1528552000,
-      "budget": "15.3억",
-      "contract": "",
-      "reg_date": "2026-11-05",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295624"
     },
     {
       "biz_no": "R26BD00300284",
@@ -525,24 +489,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00298333"
-    },
-    {
-      "biz_no": "R26BD00295473",
-      "title": "2027~2028년 보안관제시스템 유지관리용역",
-      "org": "충청북도교육청 충청북도교육연구정보원",
-      "task": "일반용역",
-      "budget_raw": 937885890,
-      "budget": "9.4억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-11-05",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295473"
     },
     {
       "biz_no": "R26BD00297343",
@@ -831,24 +777,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295960"
-    },
-    {
-      "biz_no": "R26BD00295748",
-      "title": "2027년 세종시문화관광재단 전산·정보보안 시스템 통합유지보수 용역",
-      "org": "재단법인세종시문화관광재단",
-      "task": "일반용역",
-      "budget_raw": 70000000,
-      "budget": "70백만",
-      "contract": "",
-      "reg_date": "2026-11-05",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295748"
     },
     {
       "biz_no": "R26BD00305212",
