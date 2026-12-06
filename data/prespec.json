@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 08:15",
-  "period": "2026-11-06 ~ 2026-12-06",
+  "updated_at": "2026-12-07 08:14",
+  "period": "2026-11-07 ~ 2026-12-07",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 50,
-    "active": 11,
+    "total": 48,
+    "active": 6,
     "tier1": 1
   },
   "errors": [],
@@ -246,8 +246,8 @@
       "budget": "67백만",
       "contract": "",
       "reg_date": "2026-12-01",
-      "deadline": "2026-12-08",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안솔루션",
@@ -661,8 +661,8 @@
       "budget": "1.5억",
       "contract": "",
       "reg_date": "2026-12-01",
-      "deadline": "2026-12-08",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -751,32 +751,14 @@
       "budget": "99백만",
       "contract": "",
       "reg_date": "2026-12-01",
-      "deadline": "2026-12-08",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템"
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309905"
-    },
-    {
-      "biz_no": "R26BD00295960",
-      "title": "디지털트윈 통합플랫폼 정보보안경영시스템(ISO27001) 컨설팅 및 인증 용역",
-      "org": "(재)원주의료기기산업진흥원",
-      "task": "일반용역",
-      "budget_raw": 70000000,
-      "budget": "70백만",
-      "contract": "",
-      "reg_date": "2026-11-06",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00295960"
     },
     {
       "biz_no": "R26BD00305212",
@@ -805,32 +787,14 @@
       "budget": "67백만",
       "contract": "",
       "reg_date": "2026-12-03",
-      "deadline": "2026-12-10",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템"
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00310773"
-    },
-    {
-      "biz_no": "R26BD00296241",
-      "title": "숭의여자대학교 전산 정보보안 운영 인력 용역",
-      "org": "숭의여자대학",
-      "task": "일반용역",
-      "budget_raw": 54300000,
-      "budget": "54백만",
-      "contract": "",
-      "reg_date": "2026-11-06",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00296241"
     },
     {
       "biz_no": "R26BD00300343",
@@ -913,8 +877,8 @@
       "budget": "미기재",
       "contract": "",
       "reg_date": "2026-12-01",
-      "deadline": "2026-12-08",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
