@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-07 08:17",
-  "news_updated_at": "2026-12-07 08:17",
+  "updated_at": "2026-12-08 08:20",
+  "news_updated_at": "2026-12-08 08:20",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1124,
+    "bizinfo": 1119,
     "nipa": 30
   },
   "kpi": {
     "hot": 12,
-    "new": 3,
+    "new": 2,
     "total": 26,
-    "news": 14
+    "news": 17
   },
   "errors": [],
   "items": [
@@ -201,7 +201,7 @@
       "t2": [
         "컨설팅"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "PBLN_000000000128016",
@@ -497,11 +497,45 @@
   "news": [
     {
       "source": "뉴스",
-      "title": "코트라·중진공, 2027년 수출바우처 개편 논의…시장 다변화 지원 강화 - 코스인코리아닷컴",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZWXM1TXVtZno1UVdZVU5ZdnhvUFdjYThBUzE5VFFpYmtGZ1lNTmRwd0M1b2hGSF9aVmI1UU5BRThaMTg1bjFvQ1VnZ2taQkpDLVU4UG5sYUpRNDNSWlJRd0Nibw?oc=5",
-      "agency": "코스인코리아닷컴",
+      "title": "수출바우처 2027, 인증에만 다 쓰면 안 된다 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tZWRmMjlzN1AyMUt5bEhvMUxsS05wUVJQVDV5VW9fZ2Jpd205UExBSXFWZjJWUVpqWE9yM28tclNXWGlOMnBz?oc=5",
+      "agency": "브런치",
       "period": "",
-      "reg_date": "2026-12-06",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [
+        "인증"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "중진공, 2026년 하반기 수출바우처 총괄수행기관 협의회 개최 - 진주신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ueHZ0OG96SXg2b1otejVZMjF0SGcyelUxaUsyV3NoMkJRNklCRGlsZE1LSEFUSEFxTFB4UVJwUUFUQUR0SFgxSko3VUlPOFQ2T0xOdEpGcFdoaUxxYXdHT2tfaFNsRTJ6OTNyMtIBbEFVX3lxTE1ueHZ0OG96SXg2b1otejVZMjF0SGcyelUxaUsyV3NoMkJRNklCRGlsZE1LSEFUSEFxTFB4UVJwUUFUQUR0SFgxSko3VUlPOFQ2T0xOdEpGcFdoaUxxYXdHT2tfaFNsRTJ6OTNyMg?oc=5",
+      "agency": "진주신문",
+      "period": "",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "중기부 수출바우처 정산, 12월 시작은 어렵다 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LTjBPWVN0UEI0QTdZWXlUQjJsMV9vV1JCV1dIR1ZBWjZUbTZlOEdvX3pubzdndjZUNWJVY0k2QzFFQ21wWDNV?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-07",
       "end_date": "",
       "category": "",
       "score": 3,
@@ -545,9 +579,9 @@
     },
     {
       "source": "뉴스",
-      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSXByeWlURUk5VHdIQjVOb0FFS0taMV9TY0hMR0NZYno1SWVsTGM5clJYUFdLMVI4SUIxbVRuR010d0UxWGRJQ1c5N01jT2VWZ1A5emU2UTdvYk3SAWBBVV95cUxORG1jSW5NUm04YmJ4bm1sM0NnWFlxSTM1cW1TT3JyYy1JNGZvcG1zWTJrLWRzVmVXWUxGaUhta25RQ0x6elRHUmFoamZ6TmgwbEtRSDJ1cVBtTnFhNHNHYUo?oc=5",
-      "agency": "연합뉴스",
+      "title": "코트라·중진공, 2027년 수출바우처 개편 앞두고 수행기관 협의회 개최 - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qbE1mMTNDSURSa1pkeHplYVI3NHNiRVh6UmdtLWdEVnJCRVFiZ0JzU0k0S0kxX3gwS1JRSENFMFZ5a0RSeUxpYTVVdS02WXV0dWZBT190ZDd5U295cWJVdkdNNGtiaDQ?oc=5",
+      "agency": "Dosya Haber",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -561,9 +595,25 @@
     },
     {
       "source": "뉴스",
-      "title": "코트라·중진공, 2027년 수출바우처 개편 앞두고 수행기관 협의회 개최 - Dosya Haber",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qbE1mMTNDSURSa1pkeHplYVI3NHNiRVh6UmdtLWdEVnJCRVFiZ0JzU0k0S0kxX3gwS1JRSENFMFZ5a0RSeUxpYTVVdS02WXV0dWZBT190ZDd5U295cWJVdkdNNGtiaDQ?oc=5",
-      "agency": "Dosya Haber",
+      "title": "코트라·중진공, 2027년 수출바우처 개편 논의…시장 다변화 지원 강화 - 코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZWXM1TXVtZno1UVdZVU5ZdnhvUFdjYThBUzE5VFFpYmtGZ1lNTmRwd0M1b2hGSF9aVmI1UU5BRThaMTg1bjFvQ1VnZ2taQkpDLVU4UG5sYUpRNDNSWlJRd0Nibw?oc=5",
+      "agency": "코스인코리아닷컴",
+      "period": "",
+      "reg_date": "2026-12-06",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSXByeWlURUk5VHdIQjVOb0FFS0taMV9TY0hMR0NZYno1SWVsTGM5clJYUFdLMVI4SUIxbVRuR010d0UxWGRJQ1c5N01jT2VWZ1A5emU2UTdvYk3SAWBBVV95cUxORG1jSW5NUm04YmJ4bm1sM0NnWFlxSTM1cW1TT3JyYy1JNGZvcG1zWTJrLWRzVmVXWUxGaUhta25RQ0x6elRHUmFoamZ6TmgwbEtRSDJ1cVBtTnFhNHNHYUo?oc=5",
+      "agency": "연합뉴스",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -593,9 +643,9 @@
     },
     {
       "source": "뉴스",
-      "title": "코트라·중진공, 수출바우처 개편 논의 … 중소·중견기업 해외 진출 지원 강화 - 워크투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRnctTFI0WG0yZ0E0cVk2dVRtOW1aN0RjeHlWWXFDWXlOUGE2VmZuaWgxWmJ3emFSV3RhLXpqel93bjZkbDZ3ZEg5Mkp3N0Q5X00tMEFwNjZEVUJ3a2g5YmsyNV9wZHE0SURheQ?oc=5",
-      "agency": "워크투데이",
+      "title": "중진공·코트라, 수출바우처 협의회 개최 - 경남뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIV3Y5eWlXTEpCQjNEQm5aSUxuN2dIeUdkaFN0Slc1eVNwY0hhMjBRQkhYSVhVSW42WVduQTVvUThjYnhMaEJzeWVFNnlaRjc5YVRsNVhMZVZpX2ZCaDNtcFlDcGI1R2Fl?oc=5",
+      "agency": "경남뉴스",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -609,9 +659,9 @@
     },
     {
       "source": "뉴스",
-      "title": "중진공·코트라, 수출바우처 협의회 개최 - 경남뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIV3Y5eWlXTEpCQjNEQm5aSUxuN2dIeUdkaFN0Slc1eVNwY0hhMjBRQkhYSVhVSW42WVduQTVvUThjYnhMaEJzeWVFNnlaRjc5YVRsNVhMZVZpX2ZCaDNtcFlDcGI1R2Fl?oc=5",
-      "agency": "경남뉴스",
+      "title": "코트라·중진공, 수출바우처 개편 논의 … 중소·중견기업 해외 진출 지원 강화 - 워크투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRnctTFI0WG0yZ0E0cVk2dVRtOW1aN0RjeHlWWXFDWXlOUGE2VmZuaWgxWmJ3emFSV3RhLXpqel93bjZkbDZ3ZEg5Mkp3N0Q5X00tMEFwNjZEVUJ3a2g5YmsyNV9wZHE0SURheQ?oc=5",
+      "agency": "워크투데이",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",

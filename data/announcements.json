@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 118,
+    "new_week": 123,
     "top7": 13,
-    "total": 386,
-    "deadline": 13
+    "total": 391,
+    "deadline": 11
   },
   "top": [
     {
@@ -891,38 +891,6 @@
   ],
   "deadline": [
     {
-      "id": 444,
-      "institution": "국토안전관리원",
-      "title": "백업시스템 증설을 위한 전산장비(VTL, PTL 드라이브) 구축",
-      "reg_date": "2026-11-26",
-      "end_date": "2026-12-07",
-      "score": 2,
-      "category_tag": "백업시스템, 전산장비",
-      "ai_reason": "백업 관련성이 있으나 하드웨어 중심으로 이노티움 제품 직접 납품과는 거리가 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860627&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 447800000,
-      "biz_div": "물품",
-      "elig": "mismatch",
-      "elig_note": "품명 제한: 디스크어레이"
-    },
-    {
-      "id": 475,
-      "institution": "한전KDN(주)",
-      "title": "[수의시담] 2027년 암호화용 키관리 솔루션 유지보수",
-      "reg_date": "2026-12-03",
-      "end_date": "2026-12-07",
-      "score": 2,
-      "category_tag": "키관리 솔루션 유지보수",
-      "ai_reason": "유지보수는 직접 납품과 관련성이 낮으며, 키관리 솔루션은 이노티움의 핵심 제품군에 포함되지 않음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878844&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 131319254,
-      "biz_div": "용역",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
-    },
-    {
       "id": 449,
       "institution": "경북대학교병원",
       "title": "개인정보 필터링 솔루션 구입 (재공고)",
@@ -1109,12 +1077,12 @@
       "cnt": 28
     },
     {
-      "name": "KISA",
+      "name": "조달청",
       "cnt": 24
     },
     {
-      "name": "조달청",
-      "cnt": 23
+      "name": "KISA",
+      "cnt": 24
     },
     {
       "name": "국민건강보험공단",
@@ -1179,6 +1147,10 @@
       "cnt": 4
     },
     {
+      "tag": "보안 컨설팅, 개인정보영향평가",
+      "cnt": 4
+    },
+    {
       "tag": "보안 관제, 유지관리",
       "cnt": 4
     },
@@ -1197,13 +1169,89 @@
     {
       "tag": "컨설팅/감사/교육",
       "cnt": 3
-    },
-    {
-      "tag": "유지보수, 용역",
-      "cnt": 3
     }
   ],
   "raw": [
+    {
+      "id": 493,
+      "institution": "한국자산관리공사",
+      "title": "2026년 개인정보보호 배상책임보험 가입",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-16",
+      "score": 0,
+      "category_tag": "개인정보보호 배상책임보험",
+      "ai_reason": "보험 가입은 이노티움의 보안 솔루션 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885515&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 37067000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 491,
+      "institution": "강원대학교 산학협력단",
+      "title": "기술사업화 전주기 KNU Collabo Platform 고도화 구축(1단계)",
+      "reg_date": "2026-12-07",
+      "end_date": "2026-12-18",
+      "score": 0,
+      "category_tag": "컨설팅/교육/진단",
+      "ai_reason": "기술사업화 플랫폼 구축은 컨설팅 및 교육 중심으로 이노티움의 납품 가능한 제품군과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882759&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 90909091,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 492,
+      "institution": "조달청",
+      "title": "상용SW 제3자단가(EZRO-PSM V4.0_주식회사 이지서티)",
+      "reg_date": "2026-12-07",
+      "end_date": "2026-12-09",
+      "score": 0,
+      "category_tag": "보안 컨설팅, 개인정보영향평가",
+      "ai_reason": "이지서티 제품은 개인정보영향평가 및 컨설팅 중심으로 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880422&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 9050000000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 보안소프트웨어"
+    },
+    {
+      "id": 494,
+      "institution": "사단법인 금융보안원",
+      "title": "보안관제 가상화 VDI 라이선스 도입",
+      "reg_date": "2026-12-07",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "보안 관제, VDI",
+      "ai_reason": "보안 관제와 VDI는 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884027&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 0,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 495,
+      "institution": "총신대학교",
+      "title": "총신대학교 교육용 소프트웨어(Adobe CCE) 라이센스 연간사용권 구매",
+      "reg_date": "2026-12-07",
+      "end_date": "2026-12-16",
+      "score": 0,
+      "category_tag": "소프트웨어 라이센스 구매",
+      "ai_reason": "이노티움 사업 특성과 무관한 단순 소프트웨어 라이센스 구매 공고.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885093&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 25415000,
+      "biz_div": "물품",
+      "elig": "ok",
+      "elig_note": "품명 일치 소프트웨어유지및지원서비스"
+    },
     {
       "id": 484,
       "institution": "조달청",
@@ -2369,8 +2417,8 @@
       "source": "G2B",
       "budget": 206910909,
       "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     },
     {
       "id": 419,
@@ -3096,7 +3144,7 @@
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 46,
+      "total": 43,
       "core": 5
     },
     {
@@ -3121,20 +3169,20 @@
     },
     {
       "month": "2026-12",
-      "total": 39,
+      "total": 44,
       "core": 11
     }
   ],
   "insights": {
     "top_category": "랜섬웨어 방어, 보안백업",
     "top_category_count": 2,
-    "urgent_7day": 4,
+    "urgent_7day": 5,
     "top_institution": "한전KDN(주)",
     "total_budget": 8765841028,
-    "new_this_week": 47,
-    "db_total": 386
+    "new_this_week": 44,
+    "db_total": 391
   },
   "top_score": 7,
-  "updated_at": "2026-12-07 08:13",
-  "period": "2026-11-07 ~ 2026-12-07"
+  "updated_at": "2026-12-08 08:17",
+  "period": "2026-11-08 ~ 2026-12-08"
 }
