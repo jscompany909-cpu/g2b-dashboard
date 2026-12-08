@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-08 08:20",
-  "news_updated_at": "2026-12-08 08:20",
+  "updated_at": "2026-12-09 08:20",
+  "news_updated_at": "2026-12-09 08:20",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1119,
+    "bizinfo": 1124,
     "nipa": 30
   },
   "kpi": {
-    "hot": 12,
-    "new": 2,
+    "hot": 11,
+    "new": 3,
     "total": 26,
-    "news": 17
+    "news": 20
   },
   "errors": [],
   "items": [
@@ -183,6 +183,25 @@
         "인증"
       ],
       "is_new": false
+    },
+    {
+      "id": "PBLN_000000000128296",
+      "source": "기업마당",
+      "title": "2027년 AX실증밸리조성(R&D) 사업 신규지원 대상과제 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128296",
+      "agency": "과학기술정보통신부 · 인공지능산업융합사업단",
+      "period": "2026-12-17 ~ 2027-01-06",
+      "reg_date": "2026-12-08",
+      "end_date": "2027-01-06",
+      "category": "기술",
+      "score": 4,
+      "t1": [],
+      "t2": [
+        "AX",
+        "R&D",
+        "실증"
+      ],
+      "is_new": true
     },
     {
       "id": "PBLN_000000000128187",
@@ -407,23 +426,6 @@
       "is_new": true
     },
     {
-      "id": "PBLN_000000000126839",
-      "source": "기업마당",
-      "title": "[경남] 2026년 3차 중소기업 해외인증 획득 지원사업 참가 업체 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126839",
-      "agency": "경상남도 · 경남무역",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-09-29",
-      "end_date": "",
-      "category": "수출",
-      "score": 3,
-      "t1": [
-        "해외인증"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
       "id": "PBLN_000000000123769",
       "source": "기업마당",
       "title": "[인천] 2026년 중동 상황 위기 대응 긴급 수출바우처 지원사업 참여기업 모집 공고",
@@ -497,6 +499,88 @@
   "news": [
     {
       "source": "뉴스",
+      "title": "수출바우처 2027 예산 3,137억 통과 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MLU1xQXpoZjBfRlg5aU9UR1NiYno5c0U0WmVEbFE0ZmZMNE9EZ1pnWXIzQ3FiWklOQlhySmYyTFd1WUR0T09V?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-08",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "수출바우처 견적, 일본과 미국은 기획부터 다르다 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54SlBlSnpLc2hKd3NyS1kyT192c2xTQUMtejFHYUVfVWlfR3dyOXRKVnhtdjVXVTdVUmd5cFJkRWpMelZQSzY4?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-08",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "수출바우처, 해외에 써야 정산까지 간다 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aUzNxVzNaQkZ0RVltQ2pqVnJKaXpaY2tTRG1hUG0tYkdDVmNfaTVlUVQzU2hfdC1UdkFDVGpSYzhHUWotYWg0?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-08",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "플래티어 '엑스젠', AI 신뢰성 인증 획득…국내 AI 플랫폼 첫 사례 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TVUlMdFlqTnhRRWxQZVE5MEZrUVRiTTF6ZjB4cEFaVDZHaThSSFhnOUFpa19EcC04VGV3MGNQQk5UNElmZERXdnlpUzRwMmNHX3B3U055WVF0QkNSREQ0TXlUV1d0MVd4N0tjRUwxenVueG8?oc=5",
+      "agency": "마켓인",
+      "period": "",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [
+        "인증"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "중진공, 2026년 하반기 수출바우처 총괄수행기관 협의회 개최 - 진주신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ETWJGblJNVXF1dDZvZGVUU1phWWhQY1lwWnV0bURfRE1LVGJTV1RhZko2ODIxTmxSRTh0Q0FrNHpnZm1qSDdlSEt1alZlRFJpSWdIczlSWU4yVTBfWFg1c3VyREF5V29k0gFsQVVfeXFMTW54dnQ4b3pJeDZvWi16NVkyMXRIZzJ6VTFpSzJXc2gyQlE2SUJEaWxkTUtIQVRIQXFMUHhRUnBRQVRBRHRIWDFKSjdVSU84VDZPTE50SkZwV2hpTHFhd0dPa19oU2xFMno5M3Iy?oc=5",
+      "agency": "진주신문",
+      "period": "",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "수출바우처 2027, 인증에만 다 쓰면 안 된다 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tZWRmMjlzN1AyMUt5bEhvMUxsS05wUVJQVDV5VW9fZ2Jpd205UExBSXFWZjJWUVpqWE9yM28tclNXWGlOMnBz?oc=5",
       "agency": "브런치",
@@ -511,22 +595,6 @@
       "t2": [
         "인증"
       ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "중진공, 2026년 하반기 수출바우처 총괄수행기관 협의회 개최 - 진주신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ueHZ0OG96SXg2b1otejVZMjF0SGcyelUxaUsyV3NoMkJRNklCRGlsZE1LSEFUSEFxTFB4UVJwUUFUQUR0SFgxSko3VUlPOFQ2T0xOdEpGcFdoaUxxYXdHT2tfaFNsRTJ6OTNyMtIBbEFVX3lxTE1ueHZ0OG96SXg2b1otejVZMjF0SGcyelUxaUsyV3NoMkJRNklCRGlsZE1LSEFUSEFxTFB4UVJwUUFUQUR0SFgxSko3VUlPOFQ2T0xOdEpGcFdoaUxxYXdHT2tfaFNsRTJ6OTNyMg?oc=5",
-      "agency": "진주신문",
-      "period": "",
-      "reg_date": "2026-12-07",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
       "is_new": false
     },
     {
@@ -579,6 +647,22 @@
     },
     {
       "source": "뉴스",
+      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSXByeWlURUk5VHdIQjVOb0FFS0taMV9TY0hMR0NZYno1SWVsTGM5clJYUFdLMVI4SUIxbVRuR010d0UxWGRJQ1c5N01jT2VWZ1A5emU2UTdvYk3SAWBBVV95cUxORG1jSW5NUm04YmJ4bm1sM0NnWFlxSTM1cW1TT3JyYy1JNGZvcG1zWTJrLWRzVmVXWUxGaUhta25RQ0x6elRHUmFoamZ6TmgwbEtRSDJ1cVBtTnFhNHNHYUo?oc=5",
+      "agency": "연합뉴스",
+      "period": "",
+      "reg_date": "2026-12-06",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "코트라·중진공, 2027년 수출바우처 개편 앞두고 수행기관 협의회 개최 - Dosya Haber",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qbE1mMTNDSURSa1pkeHplYVI3NHNiRVh6UmdtLWdEVnJCRVFiZ0JzU0k0S0kxX3gwS1JRSENFMFZ5a0RSeUxpYTVVdS02WXV0dWZBT190ZDd5U295cWJVdkdNNGtiaDQ?oc=5",
       "agency": "Dosya Haber",
@@ -598,22 +682,6 @@
       "title": "코트라·중진공, 2027년 수출바우처 개편 논의…시장 다변화 지원 강화 - 코스인코리아닷컴",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZWXM1TXVtZno1UVdZVU5ZdnhvUFdjYThBUzE5VFFpYmtGZ1lNTmRwd0M1b2hGSF9aVmI1UU5BRThaMTg1bjFvQ1VnZ2taQkpDLVU4UG5sYUpRNDNSWlJRd0Nibw?oc=5",
       "agency": "코스인코리아닷컴",
-      "period": "",
-      "reg_date": "2026-12-06",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSXByeWlURUk5VHdIQjVOb0FFS0taMV9TY0hMR0NZYno1SWVsTGM5clJYUFdLMVI4SUIxbVRuR010d0UxWGRJQ1c5N01jT2VWZ1A5emU2UTdvYk3SAWBBVV95cUxORG1jSW5NUm04YmJ4bm1sM0NnWFlxSTM1cW1TT3JyYy1JNGZvcG1zWTJrLWRzVmVXWUxGaUhta25RQ0x6elRHUmFoamZ6TmgwbEtRSDJ1cVBtTnFhNHNHYUo?oc=5",
-      "agency": "연합뉴스",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -739,27 +807,11 @@
     },
     {
       "source": "뉴스",
-      "title": "중진공, '수출바우처 총괄 수행기관 협의회' 개최 - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWFIzeDVGSzF6TFB1dWkzN0pHMlR5blNfTTR2VlIyMy1iWXliSjFXLWYydkZoVkRjaTFENGhDbVBvQUUwNGNXcE9DZm1qYUloTHItWWhfMHEyVTEwa0JUYUJVY2wwNzlQNWgyblFZUFEtc2dxQzlpdE1RZlA0bC1TUjJB?oc=5",
-      "agency": "아시아경제",
-      "period": "",
-      "reg_date": "2026-12-06",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "수출바우처 2027, 1차 공고 전 준비 순서 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tX2p5T2VXc1VXVlVyOU54cWtaa3dQQk42Qkd3bC1sdUIxYm5DaTFkWkVkRUVFX2QxeWFwdGw1Qnl5TlBjaUpQMjhTT1ZNUQ?oc=5",
       "agency": "브런치",
       "period": "",
-      "reg_date": "2026-12-02",
+      "reg_date": "2026-12-03",
       "end_date": "",
       "category": "",
       "score": 3,

@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-08 08:17",
-  "period": "2026-11-08 ~ 2026-12-08",
+  "updated_at": "2026-12-09 08:16",
+  "period": "2026-11-09 ~ 2026-12-09",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 51,
-    "active": 8,
-    "tier1": 1
+    "total": 52,
+    "active": 6,
+    "tier1": 2
   },
   "errors": [],
   "items": [
+    {
+      "biz_no": "R26BD00313555",
+      "title": "Mac PC용 내부정보유출방지시스템(DLP) 재구축",
+      "org": "중소기업은행",
+      "task": "물품",
+      "budget_raw": 55000000,
+      "budget": "55백만",
+      "contract": "",
+      "reg_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "status": "게시중",
+      "t1": [
+        "DLP",
+        "정보유출방지",
+        "내부정보유출"
+      ],
+      "t2": [],
+      "score": 9,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00313555"
+    },
     {
       "biz_no": "R26BD00300353",
       "title": "2027년-2028년 사이버보안시스템 통합 유지관리 및 보안관제운영 용역",
@@ -75,8 +95,8 @@
       "budget": "14.8억",
       "contract": "",
       "reg_date": "2026-12-03",
-      "deadline": "2026-12-10",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제",
@@ -427,8 +447,8 @@
       "budget": "12.6억",
       "contract": "제한경쟁",
       "reg_date": "2026-12-03",
-      "deadline": "2026-12-10",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -859,8 +879,8 @@
       "budget": "41백만",
       "contract": "",
       "reg_date": "2026-12-03",
-      "deadline": "2026-12-10",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "AI 보안"

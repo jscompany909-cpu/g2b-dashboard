@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 123,
-    "top7": 13,
-    "total": 391,
-    "deadline": 11
+    "new_week": 126,
+    "top7": 11,
+    "total": 394,
+    "deadline": 10
   },
   "top": [
     {
@@ -37,38 +37,6 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
-    },
-    {
-      "id": 449,
-      "institution": "경북대학교병원",
-      "title": "개인정보 필터링 솔루션 구입 (재공고)",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-08",
-      "score": 9,
-      "category_tag": "개인정보보호 솔루션",
-      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 72727273,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 정보인프라구축서비스"
-    },
-    {
-      "id": 451,
-      "institution": "한국핵융합에너지연구원",
-      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-08",
-      "score": 9,
-      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
-      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 44000000,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
     },
     {
       "id": 470,
@@ -117,6 +85,22 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 498,
+      "institution": "부천도시공사",
+      "title": "2027년 부천도시공사 전자문서보안시스템(DRM) 유지관리 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "문서중앙화, DRM, 유지관리",
+      "ai_reason": "전자문서보안시스템 유지관리는 이노티움의 문서중앙화 및 DLP 솔루션과 직접 관련됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888516&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22822727,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 455,
@@ -197,22 +181,6 @@
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 487,
-      "institution": "한국지역난방공사",
-      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
-      "reg_date": "2026-12-04",
-      "end_date": "2026-12-08",
-      "score": 7,
-      "category_tag": "망간 자료교환, 보안 솔루션 구축",
-      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 11180000,
-      "biz_div": "물품",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
     }
   ],
   "new": [
@@ -391,6 +359,22 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 498,
+      "institution": "부천도시공사",
+      "title": "2027년 부천도시공사 전자문서보안시스템(DRM) 유지관리 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "문서중앙화, DRM, 유지관리",
+      "ai_reason": "전자문서보안시스템 유지관리는 이노티움의 문서중앙화 및 DLP 솔루션과 직접 관련됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888516&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22822727,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 362,
@@ -869,8 +853,8 @@
       "source": "G2B",
       "budget": 0,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 490,
@@ -887,57 +871,25 @@
       "biz_div": "물품",
       "elig": "ok",
       "elig_note": "품명 일치 정보인프라구축서비스"
+    },
+    {
+      "id": 496,
+      "institution": "전남광주통합특별시 서구",
+      "title": "2027년도 대민업무용 가상화서버 및 통합백업시스템 유지보수 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "score": 2,
+      "category_tag": "유지보수, 통합백업",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886824&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 25949555,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     }
   ],
   "deadline": [
-    {
-      "id": 449,
-      "institution": "경북대학교병원",
-      "title": "개인정보 필터링 솔루션 구입 (재공고)",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-08",
-      "score": 9,
-      "category_tag": "개인정보보호 솔루션",
-      "ai_reason": "개인정보 필터링 솔루션은 이노티움의 개인정보보호 솔루션 제품군과 직접적으로 관련되어 납품 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865072&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 72727273,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 정보인프라구축서비스"
-    },
-    {
-      "id": 451,
-      "institution": "한국핵융합에너지연구원",
-      "title": "외부 접속 제로트러스트 보안체계 구축 라이선스",
-      "reg_date": "2026-11-30",
-      "end_date": "2026-12-08",
-      "score": 9,
-      "category_tag": "제로트러스트, N2SF 아키텍처 구축",
-      "ai_reason": "이노티움의 제로트러스트/N2SF 아키텍처 구축 제품군과 직접적으로 관련 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866753&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 44000000,
-      "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
-    },
-    {
-      "id": 487,
-      "institution": "한국지역난방공사",
-      "title": "개인정보자료 통제 강화를 위한 망간 자료교환 시스템",
-      "reg_date": "2026-12-04",
-      "end_date": "2026-12-08",
-      "score": 7,
-      "category_tag": "망간 자료교환, 보안 솔루션 구축",
-      "ai_reason": "망간 자료교환 시스템은 보안 솔루션 구축과 관련성이 높아 이노티움의 제품군 일부가 적용 가능.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881058&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 11180000,
-      "biz_div": "물품",
-      "elig": "open",
-      "elig_note": "업종·품명 제한 없음"
-    },
     {
       "id": 448,
       "institution": "(재)한국조선해양기자재연구원",
@@ -985,6 +937,22 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 496,
+      "institution": "전남광주통합특별시 서구",
+      "title": "2027년도 대민업무용 가상화서버 및 통합백업시스템 유지보수 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "score": 2,
+      "category_tag": "유지보수, 통합백업",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886824&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 25949555,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 461,
@@ -1049,6 +1017,22 @@
       "biz_div": "용역",
       "elig": "mismatch",
       "elig_note": "업종 제한: 정보통신공사업/0036"
+    },
+    {
+      "id": 498,
+      "institution": "부천도시공사",
+      "title": "2027년 부천도시공사 전자문서보안시스템(DRM) 유지관리 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "문서중앙화, DRM, 유지관리",
+      "ai_reason": "전자문서보안시스템 유지관리는 이노티움의 문서중앙화 및 DLP 솔루션과 직접 관련됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888516&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22822727,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
     },
     {
       "id": 430,
@@ -1173,6 +1157,38 @@
   ],
   "raw": [
     {
+      "id": 498,
+      "institution": "부천도시공사",
+      "title": "2027년 부천도시공사 전자문서보안시스템(DRM) 유지관리 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "score": 9,
+      "category_tag": "문서중앙화, DRM, 유지관리",
+      "ai_reason": "전자문서보안시스템 유지관리는 이노티움의 문서중앙화 및 DLP 솔루션과 직접 관련됨.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888516&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22822727,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
+      "id": 496,
+      "institution": "전남광주통합특별시 서구",
+      "title": "2027년도 대민업무용 가상화서버 및 통합백업시스템 유지보수 용역",
+      "reg_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "score": 2,
+      "category_tag": "유지보수, 통합백업",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886824&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 25949555,
+      "biz_div": "용역",
+      "elig": "unknown",
+      "elig_note": "업종제한 정보 미수집"
+    },
+    {
       "id": 493,
       "institution": "한국자산관리공사",
       "title": "2026년 개인정보보호 배상책임보험 가입",
@@ -1184,6 +1200,22 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885515&bidPbancOrd=000",
       "source": "G2B",
       "budget": 37067000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 497,
+      "institution": "중소기업은행",
+      "title": "2027년 개인정보보호 손해배상책임보험 가입",
+      "reg_date": "2026-12-08",
+      "end_date": "-",
+      "score": 0,
+      "category_tag": "개인정보보호 손해배상책임보험",
+      "ai_reason": "보험 가입은 이노티움의 보안 솔루션 납품과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888513&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 22500000,
       "biz_div": "용역",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
@@ -1505,8 +1537,8 @@
       "source": "G2B",
       "budget": 0,
       "biz_div": "물품",
-      "elig": "ok",
-      "elig_note": "품명 일치 보안소프트웨어"
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
     },
     {
       "id": 472,
@@ -3144,7 +3176,7 @@
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 43,
+      "total": 39,
       "core": 5
     },
     {
@@ -3169,20 +3201,20 @@
     },
     {
       "month": "2026-12",
-      "total": 44,
-      "core": 11
+      "total": 47,
+      "core": 12
     }
   ],
   "insights": {
     "top_category": "랜섬웨어 방어, 보안백업",
     "top_category_count": 2,
-    "urgent_7day": 5,
+    "urgent_7day": 3,
     "top_institution": "한전KDN(주)",
-    "total_budget": 8765841028,
-    "new_this_week": 44,
-    "db_total": 391
+    "total_budget": 8788663755,
+    "new_this_week": 39,
+    "db_total": 394
   },
   "top_score": 7,
-  "updated_at": "2026-12-08 08:17",
-  "period": "2026-11-08 ~ 2026-12-08"
+  "updated_at": "2026-12-09 08:15",
+  "period": "2026-11-09 ~ 2026-12-09"
 }
