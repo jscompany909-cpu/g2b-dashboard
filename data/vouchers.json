@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 08:20",
-  "news_updated_at": "2026-12-09 08:20",
+  "updated_at": "2026-12-10 08:23",
+  "news_updated_at": "2026-12-10 08:23",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
@@ -9,9 +9,9 @@
   },
   "kpi": {
     "hot": 11,
-    "new": 3,
-    "total": 26,
-    "news": 20
+    "new": 1,
+    "total": 25,
+    "news": 23
   },
   "errors": [],
   "items": [
@@ -33,25 +33,6 @@
         "컨설팅"
       ],
       "is_new": false
-    },
-    {
-      "id": "PBLN_000000000128249",
-      "source": "기업마당",
-      "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128249",
-      "agency": "산업통상부 · 대구디지털혁신진흥원",
-      "period": "2026-12-02 ~ 2026-12-09",
-      "reg_date": "2026-12-03",
-      "end_date": "2026-12-09",
-      "category": "기술",
-      "score": 5,
-      "t1": [],
-      "t2": [
-        "AX",
-        "R&D",
-        "기술개발"
-      ],
-      "is_new": true
     },
     {
       "id": "PBLN_000000000120694",
@@ -423,7 +404,7 @@
         "정보보호"
       ],
       "t2": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "PBLN_000000000123769",
@@ -499,6 +480,40 @@
   "news": [
     {
       "source": "뉴스",
+      "title": "람다256, 온체인 컴플라이언스 플랫폼 ‘클레어 FRAML’ 공개 - 데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CU3piOGoyZWx1ZTlJa08yNnYzNXlzVGNocjN5cWVNYVdEanVwTVIwUGlmMEZ4dUdBUW0xSnJFeHhzdXhFSlpNLTJRRi1LS0hiX1lrbkRIWVpZbXRMY0FPcDcwSHNfUk9yaFlveQ?oc=5",
+      "agency": "데이터넷",
+      "period": "",
+      "reg_date": "2026-12-10",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "컴플라이언스"
+      ],
+      "t2": [
+        "데이터"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "수출바우처 지원사업, 2027년 첫 신청 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qNVh0WEZ0Wk9EWV9wYUNjWi1HVk1GR3RDM3dCMmZPQzAxRHg2ci0wTGVfaGJWXzZuNU5sbGpBaERMbVVORkE?oc=5",
+      "agency": "브런치",
+      "period": "",
+      "reg_date": "2026-12-09",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "수출바우처 2027 예산 3,137억 통과 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MLU1xQXpoZjBfRlg5aU9UR1NiYno5c0U0WmVEbFE0ZmZMNE9EZ1pnWXIzQ3FiWklOQlhySmYyTFd1WUR0T09V?oc=5",
       "agency": "브런치",
@@ -565,6 +580,24 @@
     },
     {
       "source": "뉴스",
+      "title": "플래티어, AI 신뢰성 민간 인증 획득 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fX2Fva2JXRlFWQXBaNmdLYkkyY1F5OHJ2TGMyUVpGejZNTnRCNWxFdXE2VlEtd2J1WmxiX2ZQZWtBU2lXZS0waUFHQ3Rwd05yUWF1dFpJRQ?oc=5",
+      "agency": "브릿지경제",
+      "period": "",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [
+        "인증"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "중진공, 2026년 하반기 수출바우처 총괄수행기관 협의회 개최 - 진주신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ETWJGblJNVXF1dDZvZGVUU1phWWhQY1lwWnV0bURfRE1LVGJTV1RhZko2ODIxTmxSRTh0Q0FrNHpnZm1qSDdlSEt1alZlRFJpSWdIczlSWU4yVTBfWFg1c3VyREF5V29k0gFsQVVfeXFMTW54dnQ4b3pJeDZvWi16NVkyMXRIZzJ6VTFpSzJXc2gyQlE2SUJEaWxkTUtIQVRIQXFMUHhRUnBRQVRBRHRIWDFKSjdVSU84VDZPTE50SkZwV2hpTHFhd0dPa19oU2xFMno5M3Iy?oc=5",
       "agency": "진주신문",
@@ -595,6 +628,22 @@
       "t2": [
         "인증"
       ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "\"내년 2배 확대 대비\"…중진공·코트라, 위기극복 수출바우처 속도 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcFlzb1lZVzR3bkFUbUN3cl91UjV4T1NKXy16MHp6S1cxek01TENybEFTbXBWb2M2elhObk83bWdlbjZxNFlWdWhoWFUwUGVoYU1OZlVJN2RmQ3Qx?oc=5",
+      "agency": "뉴스1",
+      "period": "",
+      "reg_date": "2026-12-07",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
       "is_new": false
     },
     {
@@ -696,7 +745,7 @@
     {
       "source": "뉴스",
       "title": "중진공·코트라, 수출바우처 운영 개선 논의… 중소기업 수출 지원 강화 - 브릿지경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hbzJGSDhjLUFOc0VKWm13REFmb19VQUEzVkhKejNEd3Q1Rl9keEJuTnFjZ2dkaHhqb3RBWExzbjdJRjVRYko5bVNfWXZ2d3RZNnM2di0wRWlwZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02UGIxd2ppNGdQTWNrWlZobGRLYzl1YjQ5cno2SWY3ZTNhWnhzbnZtMTEzaEstME5BRVVsaTZ2UHZSSnkyMG1FT0phcWNHN0FBbnV1ZTBtMA?oc=5",
       "agency": "브릿지경제",
       "period": "",
       "reg_date": "2026-12-06",
@@ -762,22 +811,6 @@
       "title": "수출바우처 이용 절차 간소화 추진…KOTRA, 서비스 개선 방향 논의 - 데일리안",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM0NrU0FvQWJURDBkUFVQSWVsdDRyc2xnUk0zaEw1NENBeEF4RURWU2NyNTE5a2dXMERIZ21kbVRaU1pTcTRaNW1NVDdleXNxclBFS0t6UzFyNkN4SlFERE5BdEhvMWhLRG1MYjJpRmFqU3Buam43R3NnZUtOcDVSbG9UOXBjdVh0TF83YUFjVHRGXzZkOVBnQ3FrOHFJaHRTUEZxU28xYnBITTFod0JXZHRXMk1hY2kxWnZ2dmMySDVBQV94VVNzaDhSQTZoZGMxTzRQQ2s0cFZBYXI4VzBHbzd3UV9ycjZ6b0ROdWM0VHNGY3hsZnNDZHR2NG92ZzdRblVmSEdWVmx5OGFpeWc?oc=5",
       "agency": "데일리안",
-      "period": "",
-      "reg_date": "2026-12-06",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "\"내년 2배 확대 대비\"…중진공·코트라, 위기극복 수출바우처 속도 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcFlzb1lZVzR3bkFUbUN3cl91UjV4T1NKXy16MHp6S1cxek01TENybEFTbXBWb2M2elhObk83bWdlbjZxNFlWdWhoWFUwUGVoYU1OZlVJN2RmQ3Qx?oc=5",
-      "agency": "뉴스1",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",

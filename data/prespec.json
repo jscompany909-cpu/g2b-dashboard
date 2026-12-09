@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09 08:16",
-  "period": "2026-11-09 ~ 2026-12-09",
+  "updated_at": "2026-12-10 08:20",
+  "period": "2026-11-10 ~ 2026-12-10",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 52,
-    "active": 6,
+    "total": 50,
+    "active": 5,
     "tier1": 2
   },
   "errors": [],
@@ -87,6 +87,25 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297696"
     },
     {
+      "biz_no": "R26BD00314093",
+      "title": "정보보안시스템 통합유지관리 용역",
+      "org": "(주)강원랜드",
+      "task": "일반용역",
+      "budget_raw": 2800150020,
+      "budget": "28.0억",
+      "contract": "",
+      "reg_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안시스템",
+        "정보보안"
+      ],
+      "score": 2,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00314093"
+    },
+    {
       "biz_no": "R26BD00311472",
       "title": "사이버보안 상시 보안관제 체계 운영 용역",
       "org": "한국지역난방공사",
@@ -142,25 +161,6 @@
       ],
       "score": 2,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00300441"
-    },
-    {
-      "biz_no": "R26BD00297222",
-      "title": "2027~2028년 정보보안시스템 통합 유지보수",
-      "org": "재단법인 한국자활복지개발원",
-      "task": "일반용역",
-      "budget_raw": 403350000,
-      "budget": "4.0억",
-      "contract": "일반경쟁",
-      "reg_date": "2026-11-09",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안시스템",
-        "정보보안"
-      ],
-      "score": 2,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297222"
     },
     {
       "biz_no": "R26BD00304262",
@@ -285,8 +285,8 @@
       "budget": "98.5억",
       "contract": "",
       "reg_date": "2026-12-04",
-      "deadline": "2026-12-11",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -511,24 +511,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00298333"
     },
     {
-      "biz_no": "R26BD00297343",
-      "title": "2027년 사이버침해대응센터 24시간 보안관제 용역",
-      "org": "경상북도",
-      "task": "일반용역",
-      "budget_raw": 800000000,
-      "budget": "8.0억",
-      "contract": "",
-      "reg_date": "2026-11-09",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297343"
-    },
-    {
       "biz_no": "R26BD00299246",
       "title": "27년 방위사업청 보안관제 위탁용역",
       "org": "방위사업청",
@@ -735,32 +717,14 @@
       "budget": "1.3억",
       "contract": "",
       "reg_date": "2026-12-04",
-      "deadline": "2026-12-11",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템"
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00311817"
-    },
-    {
-      "biz_no": "R26BD00297198",
-      "title": "2027년 하남시 정보보안 시스템 통합 유지관리 용역",
-      "org": "경기도 하남시",
-      "task": "일반용역",
-      "budget_raw": 120038000,
-      "budget": "1.2억",
-      "contract": "",
-      "reg_date": "2026-11-09",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297198"
     },
     {
       "biz_no": "R26BD00304313",
