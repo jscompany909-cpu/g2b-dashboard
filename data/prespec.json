@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10 08:20",
-  "period": "2026-11-10 ~ 2026-12-10",
+  "updated_at": "2026-12-11 08:20",
+  "period": "2026-11-11 ~ 2026-12-11",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 50,
-    "active": 5,
+    "total": 48,
+    "active": 6,
     "tier1": 2
   },
   "errors": [],
@@ -66,25 +66,6 @@
       "t2": [],
       "score": 3,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00302631"
-    },
-    {
-      "biz_no": "R26BD00297696",
-      "title": "AI 기반 보안관제센터 운영 사업(27~29년) 용역",
-      "org": "한국예탁결제원",
-      "task": "일반용역",
-      "budget_raw": 8100799755,
-      "budget": "81.0억",
-      "contract": "일반경쟁",
-      "reg_date": "2026-11-10",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제",
-        "AI 기반"
-      ],
-      "score": 2,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297696"
     },
     {
       "biz_no": "R26BD00314093",
@@ -349,24 +330,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00307812"
     },
     {
-      "biz_no": "R26BD00297408",
-      "title": "2027~2028년 보안관제 위탁운영",
-      "org": "식품의약품안전처",
-      "task": "일반용역",
-      "budget_raw": 2466357000,
-      "budget": "24.7억",
-      "contract": "일반경쟁",
-      "reg_date": "2026-11-10",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297408"
-    },
-    {
       "biz_no": "R26BD00305277",
       "title": "2027~2028년 강원사이버통합보안관제센터 보안관제 용역",
       "org": "강원특별자치도",
@@ -455,24 +418,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00310869"
-    },
-    {
-      "biz_no": "R26BD00297427",
-      "title": "2027년 정보보호시스템 유지보수 및 보안관제 운영 용역",
-      "org": "경상남도",
-      "task": "일반용역",
-      "budget_raw": 1234085780,
-      "budget": "12.3억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-11-10",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00297427"
     },
     {
       "biz_no": "R26BD00307447",
@@ -869,6 +814,24 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00302372"
+    },
+    {
+      "biz_no": "R26BD00314857",
+      "title": "보안관제 가상화 VDI 라이선스 도입",
+      "org": "사단법인 금융보안원",
+      "task": "물품",
+      "budget_raw": 0,
+      "budget": "미기재",
+      "contract": "",
+      "reg_date": "2026-12-10",
+      "deadline": "2026-12-17",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00314857"
     },
     {
       "biz_no": "R26BD00312656",
