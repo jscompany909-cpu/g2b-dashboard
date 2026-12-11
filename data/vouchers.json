@@ -1,19 +1,21 @@
 {
-  "updated_at": "2026-12-11 08:23",
-  "news_updated_at": "2026-12-11 08:23",
+  "updated_at": "2026-12-12 08:22",
+  "news_updated_at": "2026-12-12 08:22",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1121,
+    "bizinfo": 1067,
     "nipa": 30
   },
   "kpi": {
-    "hot": 11,
+    "hot": 8,
     "new": 1,
-    "total": 25,
-    "news": 33
+    "total": 22,
+    "news": 29
   },
-  "errors": [],
+  "errors": [
+    "기업마당 p73: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=73: HTTP Error 404: Not Found"
+  ],
   "items": [
     {
       "id": "PBLN_000000000123922",
@@ -31,26 +33,6 @@
       ],
       "t2": [
         "컨설팅"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000120694",
-      "source": "기업마당",
-      "title": "[충북] 2026년 수출기업 해외규격인증 취득 지원사업 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120694",
-      "agency": "충청북도 · 청주상공회의소",
-      "period": "2026-04-03 ~ 2026-12-11",
-      "reg_date": "2026-04-10",
-      "end_date": "2026-12-11",
-      "category": "기술",
-      "score": 5,
-      "t1": [
-        "해외규격"
-      ],
-      "t2": [
-        "인증",
-        "수출"
       ],
       "is_new": false
     },
@@ -390,23 +372,6 @@
       "is_new": false
     },
     {
-      "id": "PBLN_000000000128222",
-      "source": "기업마당",
-      "title": "[전북] 2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128222",
-      "agency": "전북특별자치도 · 전북테크노파크",
-      "period": "2026-11-30 ~ 2026-12-11",
-      "reg_date": "2026-12-02",
-      "end_date": "2026-12-11",
-      "category": "기술",
-      "score": 3,
-      "t1": [
-        "정보보호"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
       "id": "PBLN_000000000123769",
       "source": "기업마당",
       "title": "[인천] 2026년 중동 상황 위기 대응 긴급 수출바우처 지원사업 참여기업 모집 공고",
@@ -458,30 +423,29 @@
       ],
       "t2": [],
       "is_new": false
-    },
-    {
-      "id": "PBLN_000000000118245",
-      "source": "기업마당",
-      "title": "[경북] 2026년 중소벤처기업 지식재산권 및 해외인증 지원사업 참가기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118245",
-      "agency": "경상북도 · 경상북도경제진흥원",
-      "period": "예산 소진시까지",
-      "reg_date": "2026-02-05",
-      "end_date": "",
-      "category": "기술",
-      "score": 3,
-      "t1": [
-        "해외인증"
-      ],
-      "t2": [],
-      "is_new": false
     }
   ],
   "news": [
     {
       "source": "뉴스",
+      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
+      "agency": "커넥트이천",
+      "period": "",
+      "reg_date": "2026-12-11",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
       "title": "중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대 - 한국사회복지저널",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaDE3eHhlaHlXdzVPRXNpWDRrOWtVVC12THZCMTRhY193WHFnREZTd21Cc3R1VWk3bjk3blJLV2JmUmoyWkhLajJqb2RoUWI1ZHhXS3pNZVYxb0pWT0NDT0R0Vkhxekxidy1v?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03T2lDOXQyTHlxRjBnaGN3SUpqVTlYd2FoMDJ2SGNOaEYxdVNENUJVWDRHS1ZaUmRVb3ZYMFFHRUtGT3B0LUZvTENqQnZuUW1sRmZBOGdyY095NWJJUjlvZUowdXo3R3BFWkR5ZA?oc=5",
       "agency": "한국사회복지저널",
       "period": "",
       "reg_date": "2026-12-11",
@@ -514,26 +478,8 @@
     },
     {
       "source": "뉴스",
-      "title": "람다256, 온체인 컴플라이언스 플랫폼 ‘클레어 FRAML’ 공개 - 데이터넷",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CU3piOGoyZWx1ZTlJa08yNnYzNXlzVGNocjN5cWVNYVdEanVwTVIwUGlmMEZ4dUdBUW0xSnJFeHhzdXhFSlpNLTJRRi1LS0hiX1lrbkRIWVpZbXRMY0FPcDcwSHNfUk9yaFlveQ?oc=5",
-      "agency": "데이터넷",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "컴플라이언스"
-      ],
-      "t2": [
-        "데이터"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "2027년 中企 수출지원 8053억원…수출바우처 예산 두 배로 확대 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16b0VZZXpIYXVFQlJQeVJpLUtxVElQWTNsNjVEZXRfSzkxbEptTXJNbFk2bnJIcmxYYm9Yd3Qzc3Z0bmI2LWhPVHBONGdZQnFsdlJ2T9IBVEFVX3lxTE16b0VZZXpIYXVFQlJQeVJpLUtxVElQWTNsNjVEZXRfSzkxbEptTXJNbFk2bnJIcmxYYm9Yd3Qzc3Z0bmI2LWhPVHBONGdZQnFsdlJ2Tw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sUl9WSjRfeGNGX3lXZnE0WXhqM01Xc2RRWHAyZTE4d1dLaEJjY1hVWFUwemZxZEh6MzdDOGRCQVVDSGNOakhwMW1MaTNzZFZEejd6UFFZN1PSAVRBVV95cUxNem9FWWV6SGF1RUJSUHlSaS1LcVRJUFkzbDY1RGV0X0s5MWxKbU1yTWxZNm5ySHJsWGJvWHd0M3N2dG5iNi1oT1RwTjRnWUJxbHZSdk8?oc=5",
       "agency": "세계일보",
       "period": "",
       "reg_date": "2026-12-10",
@@ -581,40 +527,8 @@
     {
       "source": "뉴스",
       "title": "중기부, 내년 수출바우처 이원화…지원 예산 2배 이상 확대 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zU0hFbTFaNXBfNzlIenBCVmxINFBndTFRT2pxRXk0QkVJUVNPcUYxRExsX3lWZE9DUkx6Z1dYc2FqdnA1YXhJZktqemlqaldDVjZoaFFYQWhQeGPSAWBBVV95cUxOemJMXzloaTY4WS1abEVETXdRQ1pjYVNhbWtFUV9fVzQwdWRvbW01dXRVT20tdDR4a3dna0gybzZzclhMOVU3ejZ5Y0RoYTRDUldhYUtTYmZZMTFVQWloUTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56YkxfOWhpNjhZLVpsRURNd1FDWmNhU2Fta0VRX19XNDB1ZG9tbTV1dFVPbS10NHhrd2drSDJvNnNyWEw5VTd6NnljRGhhNENSV2FhS1NiZlkxMVVBaWhRNNIBYEFVX3lxTE56YkxfOWhpNjhZLVpsRURNd1FDWmNhU2Fta0VRX19XNDB1ZG9tbTV1dFVPbS10NHhrd2drSDJvNnNyWEw5VTd6NnljRGhhNENSV2FhS1NiZlkxMVVBaWhRNA?oc=5",
       "agency": "연합뉴스",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "중기부, 내년 수출바우처 3137억 투입…유망기업 최장 5년 지원 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDcl8zeGFFRHFodUhtN1BGY2FVXzRMdjAxTHFrRXIzWDFyZGRwTlNmS0pnYVBVNHQzRXNybHZqUGJRaDllYUtnclg0SFZSTnVSYzI1NWZkUkVBWmttWGRBNUI5b20?oc=5",
-      "agency": "서울경제TV",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "필요한 서비스 골라 쓰는 中企 수출바우처…내년 3137억 원 푼다 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q2Q1QlJsWWVZcTU4R3ZUamp4c1dYRkVGbWYwNzVReUhZRVkyeE03N0RoNTRmajAyMjBuRzVOM3VSb2dqU0ZBamp5Z3NGWTBPdFJwWTJBeWlFNllu?oc=5",
-      "agency": "뉴스1",
       "period": "",
       "reg_date": "2026-12-10",
       "end_date": "",
@@ -631,6 +545,22 @@
       "title": "중기부, 수출바우처 이원화…“내년 3137억원 지원” - www.dt.co.kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XdFh1QzhJdmM0ZU1lbWlkTS1nRzJFNkltOW83NXI2dUdnNWpXT0NYUW1RbWw2QUM2MTVHengxd2JsSWEyeExnZTdER1FRdw?oc=5",
       "agency": "www.dt.co.kr",
+      "period": "",
+      "reg_date": "2026-12-10",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "필요한 서비스 골라 쓰는 中企 수출바우처…내년 3137억 원 푼다 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q2Q1QlJsWWVZcTU4R3ZUamp4c1dYRkVGbWYwNzVReUhZRVkyeE03N0RoNTRmajAyMjBuRzVOM3VSb2dqU0ZBamp5Z3NGWTBPdFJwWTJBeWlFNllu?oc=5",
+      "agency": "뉴스1",
       "period": "",
       "reg_date": "2026-12-10",
       "end_date": "",
@@ -740,43 +670,9 @@
     },
     {
       "source": "뉴스",
-      "title": "수출바우처, 해외에 써야 정산까지 간다 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aUzNxVzNaQkZ0RVltQ2pqVnJKaXpaY2tTRG1hUG0tYkdDVmNfaTVlUVQzU2hfdC1UdkFDVGpSYzhHUWotYWg0?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-08",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "플래티어 '엑스젠', AI 신뢰성 인증 획득…국내 AI 플랫폼 첫 사례 - 마켓인",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TVUlMdFlqTnhRRWxQZVE5MEZrUVRiTTF6ZjB4cEFaVDZHaThSSFhnOUFpa19EcC04VGV3MGNQQk5UNElmZERXdnlpUzRwMmNHX3B3U055WVF0QkNSREQ0TXlUV1d0MVd4N0tjRUwxenVueG8?oc=5",
       "agency": "마켓인",
-      "period": "",
-      "reg_date": "2026-12-07",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "AI 신뢰성"
-      ],
-      "t2": [
-        "인증"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "플래티어, AI 신뢰성 민간 인증 획득 - 브릿지경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3QVNXYXJ6QjFDdUx4SEZNRXRJVUNYdHRTNDZsQXFzOWJRcjJfaVNzcWtZUEZqXzZmcXJ1Sl9obkVGOWxUekR2VGdrNEhaS0Z3WWxGX19XZlduZw?oc=5",
-      "agency": "브릿지경제",
       "period": "",
       "reg_date": "2026-12-07",
       "end_date": "",
@@ -842,38 +738,6 @@
     },
     {
       "source": "뉴스",
-      "title": "중기부 수출바우처 정산, 12월 시작은 어렵다 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LTjBPWVN0UEI0QTdZWXlUQjJsMV9vV1JCV1dIR1ZBWjZUbTZlOEdvX3pubzdndjZUNWJVY0k2QzFFQ21wWDNV?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-07",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "코트라·중진공 수출바우처 총괄 수행기관 협의회 개최 - CNC NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NWGw0VU9uWi1WcUIzYUktbHRla0lYX0NrWjQ4ZXc3OUFjVTY0Qm16RjVsNkk3Qk1ZZ2MzQUplWUpfcWpnT1lhQkNXZ0E4ZVgtd3E4Xzg4Tk5lSUdKYkRJZU13?oc=5",
-      "agency": "CNC NEWS",
-      "period": "",
-      "reg_date": "2026-12-06",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "코트라·중진공, 2027년 수출바우처 개편 앞두고 수행기관 협의회 개최 - Dosya Haber",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qbE1mMTNDSURSa1pkeHplYVI3NHNiRVh6UmdtLWdEVnJCRVFiZ0JzU0k0S0kxX3gwS1JRSENFMFZ5a0RSeUxpYTVVdS02WXV0dWZBT190ZDd5U295cWJVdkdNNGtiaDQ?oc=5",
       "agency": "Dosya Haber",
@@ -893,6 +757,22 @@
       "title": "코트라·중진공, 2027년 수출바우처 개편 논의…시장 다변화 지원 강화 - 코스인코리아닷컴",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZWXM1TXVtZno1UVdZVU5ZdnhvUFdjYThBUzE5VFFpYmtGZ1lNTmRwd0M1b2hGSF9aVmI1UU5BRThaMTg1bjFvQ1VnZ2taQkpDLVU4UG5sYUpRNDNSWlJRd0Nibw?oc=5",
       "agency": "코스인코리아닷컴",
+      "period": "",
+      "reg_date": "2026-12-06",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "코트라·중진공 수출바우처 총괄 수행기관 협의회 개최 - CNC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NWGw0VU9uWi1WcUIzYUktbHRla0lYX0NrWjQ4ZXc3OUFjVTY0Qm16RjVsNkk3Qk1ZZ2MzQUplWUpfcWpnT1lhQkNXZ0E4ZVgtd3E4Xzg4Tk5lSUdKYkRJZU13?oc=5",
+      "agency": "CNC NEWS",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -986,9 +866,9 @@
     },
     {
       "source": "뉴스",
-      "title": "코트라, 수출바우처 개선 나서… 조선기자재 美 진출도 뒷받침 - S저널",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92dlRLVld2S094ZThqQmY5aWFmNkFKMTBYZG8tcW1OM1hmOFJoYVB3Wm12WEtZR2hpTmtnWWRkUE11NG9zTDB1a0NHdmxYODd3WVA2bTNKT2hMVFdWMDJJV0diX1k1MzJxNEJSVmlR?oc=5",
-      "agency": "S저널",
+      "title": "수출바우처 이용 절차 간소화 추진…KOTRA, 서비스 개선 방향 논의 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM0NrU0FvQWJURDBkUFVQSWVsdDRyc2xnUk0zaEw1NENBeEF4RURWU2NyNTE5a2dXMERIZ21kbVRaU1pTcTRaNW1NVDdleXNxclBFS0t6UzFyNkN4SlFERE5BdEhvMWhLRG1MYjJpRmFqU3Buam43R3NnZUtOcDVSbG9UOXBjdVh0TF83YUFjVHRGXzZkOVBnQ3FrOHFJaHRTUEZxU28xYnBITTFod0JXZHRXMk1hY2kxWnZ2dmMySDVBQV94VVNzaDhSQTZoZGMxTzRQQ2s0cFZBYXI4VzBHbzd3UV9ycjZ6b0ROdWM0VHNGY3hsZnNDZHR2NG92ZzdRblVmSEdWVmx5OGFpeWc?oc=5",
+      "agency": "데일리안",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
@@ -1002,9 +882,9 @@
     },
     {
       "source": "뉴스",
-      "title": "수출바우처 이용 절차 간소화 추진…KOTRA, 서비스 개선 방향 논의 - 데일리안",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM0NrU0FvQWJURDBkUFVQSWVsdDRyc2xnUk0zaEw1NENBeEF4RURWU2NyNTE5a2dXMERIZ21kbVRaU1pTcTRaNW1NVDdleXNxclBFS0t6UzFyNkN4SlFERE5BdEhvMWhLRG1MYjJpRmFqU3Buam43R3NnZUtOcDVSbG9UOXBjdVh0TF83YUFjVHRGXzZkOVBnQ3FrOHFJaHRTUEZxU28xYnBITTFod0JXZHRXMk1hY2kxWnZ2dmMySDVBQV94VVNzaDhSQTZoZGMxTzRQQ2s0cFZBYXI4VzBHbzd3UV9ycjZ6b0ROdWM0VHNGY3hsZnNDZHR2NG92ZzdRblVmSEdWVmx5OGFpeWc?oc=5",
-      "agency": "데일리안",
+      "title": "코트라, 수출바우처 개선 나서… 조선기자재 美 진출도 뒷받침 - S저널",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92dlRLVld2S094ZThqQmY5aWFmNkFKMTBYZG8tcW1OM1hmOFJoYVB3Wm12WEtZR2hpTmtnWWRkUE11NG9zTDB1a0NHdmxYODd3WVA2bTNKT2hMVFdWMDJJV0diX1k1MzJxNEJSVmlR?oc=5",
+      "agency": "S저널",
       "period": "",
       "reg_date": "2026-12-06",
       "end_date": "",
