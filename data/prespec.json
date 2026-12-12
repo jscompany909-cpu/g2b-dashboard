@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12 08:18",
-  "period": "2026-11-12 ~ 2026-12-12",
+  "updated_at": "2026-12-13 08:10",
+  "period": "2026-11-13 ~ 2026-12-13",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 48,
-    "active": 7,
+    "total": 45,
+    "active": 5,
     "tier1": 2
   },
   "errors": [],
@@ -182,25 +182,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301691"
     },
     {
-      "biz_no": "R26BD00299310",
-      "title": "2027년 정보보안시스템 유지관리 용역",
-      "org": "경상북도 영천시",
-      "task": "기술용역",
-      "budget_raw": 178995000,
-      "budget": "1.8억",
-      "contract": "",
-      "reg_date": "2026-11-12",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안시스템",
-        "정보보안"
-      ],
-      "score": 2,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00299310"
-    },
-    {
       "biz_no": "R26BD00304213",
       "title": "[혁신]다층적 정보보안시스템 구축 사업",
       "org": "대구보건대학산학협력단",
@@ -292,24 +273,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301112"
-    },
-    {
-      "biz_no": "R26BD00299537",
-      "title": "(긴급) 2027년~2028년 경기도 사이버침해대응센터 보안관제 용역",
-      "org": "경기도",
-      "task": "일반용역",
-      "budget_raw": 2777082000,
-      "budget": "27.8억",
-      "contract": "",
-      "reg_date": "2026-11-12",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00299537"
     },
     {
       "biz_no": "R26BD00307812",
@@ -436,24 +399,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00307447"
-    },
-    {
-      "biz_no": "R26BD00299246",
-      "title": "27년 방위사업청 보안관제 위탁용역",
-      "org": "방위사업청",
-      "task": "일반용역",
-      "budget_raw": 665504140,
-      "budget": "6.7억",
-      "contract": "일반경쟁",
-      "reg_date": "2026-11-12",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00299246"
     },
     {
       "biz_no": "R26BD00307310",
@@ -842,8 +787,8 @@
       "budget": "미기재",
       "contract": "",
       "reg_date": "2026-12-07",
-      "deadline": "2026-12-14",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -860,8 +805,8 @@
       "budget": "미기재",
       "contract": "",
       "reg_date": "2026-12-07",
-      "deadline": "2026-12-14",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"

@@ -1,6 +1,6 @@
 {
   "kpi": {
-    "new_week": 134,
+    "new_week": 132,
     "top7": 13,
     "total": 417,
     "deadline": 12
@@ -3427,45 +3427,13 @@
       "biz_div": "용역",
       "elig": "mismatch",
       "elig_note": "업종 제한: 정보보호 전문서비스 기업/1542, 보안관제전문업체/6526"
-    },
-    {
-      "id": 377,
-      "institution": "조달청 대구지방조달청",
-      "title": "AI 맞춤형 교수학습 플랫폼 고도화 사업 개인정보 영향평가",
-      "reg_date": "2026-11-12",
-      "end_date": "2026-12-01",
-      "score": 0,
-      "category_tag": "개인정보영향평가, PIA",
-      "ai_reason": "개인정보 영향평가는 컨설팅·감사·진단 영역으로 이노티움 사업과 무관합니다.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825281&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 136333968,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 378,
-      "institution": "경상북도 포항시",
-      "title": "2027년 포항시 네트워크 및 암호화 장비 유지보수 용역(긴급)",
-      "reg_date": "2026-11-12",
-      "end_date": "-",
-      "score": 0,
-      "category_tag": "유지보수, 용역",
-      "ai_reason": "유지보수 용역은 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825732&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 134852727,
-      "biz_div": "용역",
-      "elig": "unknown",
-      "elig_note": "업종제한 정보 미수집"
     }
   ],
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 31,
-      "core": 5
+      "total": 26,
+      "core": 4
     },
     {
       "month": "2026-07",
@@ -3503,6 +3471,6 @@
     "db_total": 417
   },
   "top_score": 7,
-  "updated_at": "2026-12-12 08:17",
-  "period": "2026-11-12 ~ 2026-12-12"
+  "updated_at": "2026-12-13 08:09",
+  "period": "2026-11-13 ~ 2026-12-13"
 }
