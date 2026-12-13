@@ -1,6 +1,6 @@
 {
   "kpi": {
-    "new_week": 132,
+    "new_week": 125,
     "top7": 13,
     "total": 417,
     "deadline": 12
@@ -216,22 +216,6 @@
     }
   ],
   "new": [
-    {
-      "id": 386,
-      "institution": "조달청 서울지방조달청",
-      "title": "기관 문서중앙화 시스템 고도화 용역",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-11-26",
-      "score": 9,
-      "category_tag": "문서중앙화 구축",
-      "ai_reason": "문서중앙화 시스템 고도화는 이노티움의 핵심 제품군에 직접 해당.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803932&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 136970000,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
     {
       "id": 411,
       "institution": "경기도 이천시",
@@ -679,22 +663,6 @@
       "biz_div": "물품",
       "elig": "open",
       "elig_note": "업종·품명 제한 없음"
-    },
-    {
-      "id": 383,
-      "institution": "울산대학교",
-      "title": "보안솔루션(서버 및 DB 보안) 통합유지보수 계약",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-11-23",
-      "score": 2,
-      "category_tag": "유지보수, 서버보안, DB보안",
-      "ai_reason": "유지보수 계약은 이노티움의 납품·구축 사업과 직접적 연관성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829729&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 49154545,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
     },
     {
       "id": 391,
@@ -3315,124 +3283,12 @@
       "biz_div": "",
       "elig": "",
       "elig_note": ""
-    },
-    {
-      "id": 386,
-      "institution": "조달청 서울지방조달청",
-      "title": "기관 문서중앙화 시스템 고도화 용역",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-11-26",
-      "score": 9,
-      "category_tag": "문서중앙화 구축",
-      "ai_reason": "문서중앙화 시스템 고도화는 이노티움의 핵심 제품군에 직접 해당.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803932&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 136970000,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 383,
-      "institution": "울산대학교",
-      "title": "보안솔루션(서버 및 DB 보안) 통합유지보수 계약",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-11-23",
-      "score": 2,
-      "category_tag": "유지보수, 서버보안, DB보안",
-      "ai_reason": "유지보수 계약은 이노티움의 납품·구축 사업과 직접적 연관성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829729&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 49154545,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 379,
-      "institution": "조달청",
-      "title": "2027년~2028년 네트워크 및 정보보호시스템 유지관리 용역",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-12-04",
-      "score": 0,
-      "category_tag": "유지관리, 용역",
-      "ai_reason": "유지관리 용역은 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828163&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 346809782,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 381,
-      "institution": "경기도 양주시",
-      "title": "2027년 정보보호시스템 통합유지관리 용역",
-      "reg_date": "2026-11-13",
-      "end_date": "-",
-      "score": 0,
-      "category_tag": "유지관리",
-      "ai_reason": "유지관리 용역은 납품·구축이 아닌 서비스 제공에 해당합니다.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828788&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 230501818,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 384,
-      "institution": "조달청 대전지방조달청",
-      "title": "2027년 정보보안 및 개인정보보호 관리수준 강화",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-12-04",
-      "score": 0,
-      "category_tag": "보안 컨설팅, 관리수준 강화",
-      "ai_reason": "컨설팅 및 관리수준 강화는 이노티움의 납품·구축 사업과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829531&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 180472727,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 387,
-      "institution": "조달청 서울지방조달청",
-      "title": "2027년 개인정보 보호센터 운영",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-11-25",
-      "score": 0,
-      "category_tag": "개인정보 보호센터 운영",
-      "ai_reason": "운영 및 관리 중심 사업으로 이노티움의 납품·구축 특성과 무관함.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829309&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 890909091,
-      "biz_div": "",
-      "elig": "",
-      "elig_note": ""
-    },
-    {
-      "id": 389,
-      "institution": "국방부 전쟁기념사업회",
-      "title": "2027년 사이버 보안관제 및 정보보호시스템 유지관리",
-      "reg_date": "2026-11-13",
-      "end_date": "2026-12-01",
-      "score": 0,
-      "category_tag": "보안 관제, 유지관리",
-      "ai_reason": "보안 관제 및 유지관리는 이노티움의 납품·구축 사업 범위에 포함되지 않음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01830431&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 136363636,
-      "biz_div": "용역",
-      "elig": "mismatch",
-      "elig_note": "업종 제한: 정보보호 전문서비스 기업/1542, 보안관제전문업체/6526"
     }
   ],
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 26,
+      "total": 24,
       "core": 4
     },
     {
@@ -3464,13 +3320,13 @@
   "insights": {
     "top_category": "보안시스템 구축·유지관리",
     "top_category_count": 1,
-    "urgent_7day": 4,
+    "urgent_7day": 5,
     "top_institution": "한전KDN(주)",
-    "total_budget": 9057700691,
+    "total_budget": 8920730691,
     "new_this_week": 31,
     "db_total": 417
   },
   "top_score": 7,
-  "updated_at": "2026-12-13 08:09",
-  "period": "2026-11-13 ~ 2026-12-13"
+  "updated_at": "2026-12-14 08:14",
+  "period": "2026-11-14 ~ 2026-12-14"
 }
