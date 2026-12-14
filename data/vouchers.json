@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14 19:56",
-  "news_updated_at": "2026-12-14 19:56",
+  "updated_at": "2026-12-15 08:12",
+  "news_updated_at": "2026-12-15 08:12",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1073,
+    "bizinfo": 1058,
     "nipa": 30
   },
   "kpi": {
     "hot": 8,
     "new": 1,
-    "total": 22,
-    "news": 17
+    "total": 21,
+    "news": 16
   },
   "errors": [
-    "기업마당 p73: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=73: HTTP Error 404: Not Found"
+    "기업마당 p72: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=72: HTTP Error 404: Not Found"
   ],
   "items": [
     {
@@ -33,25 +33,6 @@
       ],
       "t2": [
         "컨설팅"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "PBLN_000000000128091",
-      "source": "기업마당",
-      "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091",
-      "agency": "산업통상부 · 창원산업진흥원",
-      "period": "2026-11-23 ~ 2026-12-14",
-      "reg_date": "2026-11-24",
-      "end_date": "2026-12-14",
-      "category": "기술",
-      "score": 5,
-      "t1": [],
-      "t2": [
-        "AI",
-        "기술개발",
-        "데이터"
       ],
       "is_new": false
     },
@@ -476,9 +457,9 @@
     },
     {
       "source": "뉴스",
-      "title": "중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대 - 한국사회복지저널",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03T2lDOXQyTHlxRjBnaGN3SUpqVTlYd2FoMDJ2SGNOaEYxdVNENUJVWDRHS1ZaUmRVb3ZYMFFHRUtGT3B0LUZvTENqQnZuUW1sRmZBOGdyY095NWJJUjlvZUowdXo3R3BFWkR5ZA?oc=5",
-      "agency": "한국사회복지저널",
+      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
+      "agency": "커넥트이천",
       "period": "",
       "reg_date": "2026-12-11",
       "end_date": "",
@@ -492,9 +473,9 @@
     },
     {
       "source": "뉴스",
-      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
-      "agency": "커넥트이천",
+      "title": "중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대 - 한국사회복지저널",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03T2lDOXQyTHlxRjBnaGN3SUpqVTlYd2FoMDJ2SGNOaEYxdVNENUJVWDRHS1ZaUmRVb3ZYMFFHRUtGT3B0LUZvTENqQnZuUW1sRmZBOGdyY095NWJJUjlvZUowdXo3R3BFWkR5ZA?oc=5",
+      "agency": "한국사회복지저널",
       "period": "",
       "reg_date": "2026-12-11",
       "end_date": "",
@@ -675,22 +656,6 @@
       "agency": "브런치",
       "period": "",
       "reg_date": "2026-12-09",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "수출바우처 견적, 일본과 미국은 기획부터 다르다 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54SlBlSnpLc2hKd3NyS1kyT192c2xTQUMtejFHYUVfVWlfR3dyOXRKVnhtdjVXVTdVUmd5cFJkRWpMelZQSzY4?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-08",
       "end_date": "",
       "category": "",
       "score": 3,

@@ -1,9 +1,9 @@
 {
   "kpi": {
     "new_week": 136,
-    "top7": 13,
+    "top7": 12,
     "total": 428,
-    "deadline": 14
+    "deadline": 12
   },
   "top": [
     {
@@ -194,22 +194,6 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878356&bidPbancOrd=000",
       "source": "G2B",
       "budget": 2337634000,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 499,
-      "institution": "경상남도 산청군",
-      "title": "2027년 개인정보보호 및 보안시스템 통합 유지관리 용역",
-      "reg_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "score": 7,
-      "category_tag": "보안시스템 구축·유지관리",
-      "ai_reason": "보안시스템 유지관리에는 이노티움 제품군 일부 도입 가능성이 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890221&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 45309091,
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1468"
@@ -1034,38 +1018,6 @@
     }
   ],
   "deadline": [
-    {
-      "id": 496,
-      "institution": "전남광주통합특별시 서구",
-      "title": "2027년도 대민업무용 가상화서버 및 통합백업시스템 유지보수 용역",
-      "reg_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "score": 2,
-      "category_tag": "유지보수, 통합백업",
-      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886824&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 25949555,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
-    {
-      "id": 499,
-      "institution": "경상남도 산청군",
-      "title": "2027년 개인정보보호 및 보안시스템 통합 유지관리 용역",
-      "reg_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "score": 7,
-      "category_tag": "보안시스템 구축·유지관리",
-      "ai_reason": "보안시스템 유지관리에는 이노티움 제품군 일부 도입 가능성이 있음.",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890221&bidPbancOrd=000",
-      "source": "G2B",
-      "budget": 45309091,
-      "biz_div": "용역",
-      "elig": "ok",
-      "elig_note": "업종 일치 1468"
-    },
     {
       "id": 461,
       "institution": "한전KDN(주)",
@@ -3544,7 +3496,7 @@
   "monthly_trend": [
     {
       "month": "2026-06",
-      "total": 24,
+      "total": 21,
       "core": 4
     },
     {
@@ -3576,13 +3528,13 @@
   "insights": {
     "top_category": "보안시스템 구축·유지관리",
     "top_category_count": 1,
-    "urgent_7day": 5,
+    "urgent_7day": 4,
     "top_institution": "한전KDN(주)",
     "total_budget": 8920730691,
-    "new_this_week": 42,
+    "new_this_week": 38,
     "db_total": 428
   },
   "top_score": 7,
-  "updated_at": "2026-12-14 19:51",
-  "period": "2026-11-14 ~ 2026-12-14"
+  "updated_at": "2026-12-15 08:08",
+  "period": "2026-11-15 ~ 2026-12-15"
 }
