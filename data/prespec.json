@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14 08:14",
+  "updated_at": "2026-12-14 19:52",
   "period": "2026-11-14 ~ 2026-12-14",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 39,
-    "active": 3,
+    "total": 41,
+    "active": 5,
     "tier1": 2
   },
   "errors": [],
@@ -416,6 +416,24 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301148"
     },
     {
+      "biz_no": "R26BD00315638",
+      "title": "정보보안포털 AI 연계 및 고도화 용역 사업",
+      "org": "한전KDN(주)",
+      "task": "기술용역",
+      "budget_raw": 227532000,
+      "budget": "2.3억",
+      "contract": "",
+      "reg_date": "2026-12-14",
+      "deadline": "2026-12-21",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "정보보안"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00315638"
+    },
+    {
       "biz_no": "R26BD00313102",
       "title": "2027년 세종문화회관 정보보안 유지관리",
       "org": "재단법인세종문화회관",
@@ -540,6 +558,24 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309905"
+    },
+    {
+      "biz_no": "R26BD00315996",
+      "title": "2027년 국방전직교육원 보안관제 위탁용역",
+      "org": "국방전직교육원",
+      "task": "일반용역",
+      "budget_raw": 94000000,
+      "budget": "94백만",
+      "contract": "",
+      "reg_date": "2026-12-14",
+      "deadline": "2026-12-21",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00315996"
     },
     {
       "biz_no": "R26BD00305212",

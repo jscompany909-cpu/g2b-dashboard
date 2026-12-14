@@ -1,9 +1,9 @@
 {
   "kpi": {
-    "new_week": 125,
+    "new_week": 136,
     "top7": 13,
-    "total": 417,
-    "deadline": 12
+    "total": 428,
+    "deadline": 14
   },
   "top": [
     {
@@ -983,6 +983,54 @@
       "biz_div": "용역",
       "elig": "ok",
       "elig_note": "업종 일치 1426·1468"
+    },
+    {
+      "id": 523,
+      "institution": "강원특별자치도 태백시",
+      "title": "2027년 공간정보 및 백업 등 정보시스템 유지관리 용역",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "정보시스템 유지관리, 백업",
+      "ai_reason": "유지관리와 백업은 일부 관련 있지만 직접 납품 가능한 제품군과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900173&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56103636,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 524,
+      "institution": "광주과학기술원",
+      "title": "2027년도 원내 정보보호시스템 및 전산망 유지보수",
+      "reg_date": "2026-12-14",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "유지보수",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902172&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 172727273,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 530,
+      "institution": "충청북도 진천군",
+      "title": "『2027년 정보보호시스템 유지보수 용역(연간단가)』에 따른 소액수의 견적제출 안내",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "유지보수, 용역",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903136&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56036364,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
     }
   ],
   "deadline": [
@@ -1163,6 +1211,38 @@
       "elig_note": "품명 일치 보안소프트웨어"
     },
     {
+      "id": 523,
+      "institution": "강원특별자치도 태백시",
+      "title": "2027년 공간정보 및 백업 등 정보시스템 유지관리 용역",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "정보시스템 유지관리, 백업",
+      "ai_reason": "유지관리와 백업은 일부 관련 있지만 직접 납품 가능한 제품군과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900173&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56103636,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 530,
+      "institution": "충청북도 진천군",
+      "title": "『2027년 정보보호시스템 유지보수 용역(연간단가)』에 따른 소액수의 견적제출 안내",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "유지보수, 용역",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903136&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56036364,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
       "id": 513,
       "institution": "호서대학교",
       "title": "백업시스템 교체",
@@ -1263,6 +1343,14 @@
       "cnt": 5
     },
     {
+      "tag": "교육 콘텐츠 개발",
+      "cnt": 5
+    },
+    {
+      "tag": "유지보수, 용역",
+      "cnt": 4
+    },
+    {
       "tag": "유지관리",
       "cnt": 4
     },
@@ -1273,17 +1361,185 @@
     {
       "tag": "개인정보영향평가, PIA, 컨설팅",
       "cnt": 4
-    },
-    {
-      "tag": "개인정보영향평가",
-      "cnt": 4
-    },
-    {
-      "tag": "컨설팅/감사/교육",
-      "cnt": 3
     }
   ],
   "raw": [
+    {
+      "id": 523,
+      "institution": "강원특별자치도 태백시",
+      "title": "2027년 공간정보 및 백업 등 정보시스템 유지관리 용역",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "정보시스템 유지관리, 백업",
+      "ai_reason": "유지관리와 백업은 일부 관련 있지만 직접 납품 가능한 제품군과는 거리가 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900173&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56103636,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 524,
+      "institution": "광주과학기술원",
+      "title": "2027년도 원내 정보보호시스템 및 전산망 유지보수",
+      "reg_date": "2026-12-14",
+      "end_date": "-",
+      "score": 2,
+      "category_tag": "유지보수",
+      "ai_reason": "유지보수는 이노티움의 핵심 사업인 '납품·구축'과 직접적 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902172&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 172727273,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 530,
+      "institution": "충청북도 진천군",
+      "title": "『2027년 정보보호시스템 유지보수 용역(연간단가)』에 따른 소액수의 견적제출 안내",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "score": 2,
+      "category_tag": "유지보수, 용역",
+      "ai_reason": "유지보수 용역은 납품·구축과 직접 관련성이 낮음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903136&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 56036364,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 522,
+      "institution": "조달청 부산지방조달청",
+      "title": "N2SF전환 및 사이버보안 실태평가 개선 컨설팅",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-30",
+      "score": 0,
+      "category_tag": "컨설팅, 실태평가",
+      "ai_reason": "컨설팅 및 실태평가는 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878546&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 144012727,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 525,
+      "institution": "강원대학교 산학협력단",
+      "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (N2SF보안설계)",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "교육 콘텐츠 개발",
+      "ai_reason": "교육 콘텐츠 개발은 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901550&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 526,
+      "institution": "강원대학교 산학협력단",
+      "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (PET데이터보안)",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "교육 콘텐츠 개발, PET 데이터보안",
+      "ai_reason": "교육 콘텐츠 개발은 이노티움의 납품·구축 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901084&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 527,
+      "institution": "강원대학교 산학협력단",
+      "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (AIDC인프라관리)",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "교육 콘텐츠 개발",
+      "ai_reason": "이노티움은 교육·훈련 사업을 수행하지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901905&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 528,
+      "institution": "강원대학교 산학협력단",
+      "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (AI보안)",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "교육 콘텐츠 개발",
+      "ai_reason": "이노티움은 교육 콘텐츠 개발 사업을 하지 않으며, 교육은 사업 범위에 포함되지 않음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902064&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 529,
+      "institution": "강원대학교 산학협력단",
+      "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (프라이버시솔루션)",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "교육 콘텐츠 개발",
+      "ai_reason": "이노티움은 교육·훈련 사업을 하지 않으며, 해당 공고는 교육 콘텐츠 개발에 초점이 맞춰져 있음.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902125&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 45454545,
+      "biz_div": "용역",
+      "elig": "ok",
+      "elig_note": "업종 일치 1468"
+    },
+    {
+      "id": 531,
+      "institution": "한국석유공사",
+      "title": "2027년도 SAP DB 암호화 유지관리 용역",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-16",
+      "score": 0,
+      "category_tag": "보안 컨설팅, 유지관리",
+      "ai_reason": "암호화 유지관리 용역은 컨설팅·감사·교육 등 이노티움 사업과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901506&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 16527000,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
+    {
+      "id": 532,
+      "institution": "국가과학기술인력개발원",
+      "title": "2027년 정보보안·개인정보보호 진단 및 개선 컨설팅 용역",
+      "reg_date": "2026-12-14",
+      "end_date": "2026-12-28",
+      "score": 0,
+      "category_tag": "보안 컨설팅, 진단",
+      "ai_reason": "컨설팅 및 진단 사업은 이노티움의 납품·구축 특성과 무관함.",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903358&bidPbancOrd=000",
+      "source": "G2B",
+      "budget": 81372727,
+      "biz_div": "용역",
+      "elig": "open",
+      "elig_note": "업종·품명 제한 없음"
+    },
     {
       "id": 518,
       "institution": "강원특별자치도 태백시",
@@ -3313,7 +3569,7 @@
     },
     {
       "month": "2026-12",
-      "total": 70,
+      "total": 81,
       "core": 17
     }
   ],
@@ -3323,10 +3579,10 @@
     "urgent_7day": 5,
     "top_institution": "한전KDN(주)",
     "total_budget": 8920730691,
-    "new_this_week": 31,
-    "db_total": 417
+    "new_this_week": 42,
+    "db_total": 428
   },
   "top_score": 7,
-  "updated_at": "2026-12-14 08:14",
+  "updated_at": "2026-12-14 19:51",
   "period": "2026-11-14 ~ 2026-12-14"
 }

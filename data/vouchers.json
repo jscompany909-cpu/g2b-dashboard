@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14 08:17",
-  "news_updated_at": "2026-12-14 08:17",
+  "updated_at": "2026-12-14 19:56",
+  "news_updated_at": "2026-12-14 19:56",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1053,
+    "bizinfo": 1073,
     "nipa": 30
   },
   "kpi": {
     "hot": 8,
     "new": 1,
     "total": 22,
-    "news": 20
+    "news": 17
   },
   "errors": [
-    "기업마당 p72: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=72: HTTP Error 404: Not Found"
+    "기업마당 p73: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=73: HTTP Error 404: Not Found"
   ],
   "items": [
     {
@@ -476,9 +476,9 @@
     },
     {
       "source": "뉴스",
-      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
-      "agency": "커넥트이천",
+      "title": "중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대 - 한국사회복지저널",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03T2lDOXQyTHlxRjBnaGN3SUpqVTlYd2FoMDJ2SGNOaEYxdVNENUJVWDRHS1ZaUmRVb3ZYMFFHRUtGT3B0LUZvTENqQnZuUW1sRmZBOGdyY095NWJJUjlvZUowdXo3R3BFWkR5ZA?oc=5",
+      "agency": "한국사회복지저널",
       "period": "",
       "reg_date": "2026-12-11",
       "end_date": "",
@@ -492,9 +492,9 @@
     },
     {
       "source": "뉴스",
-      "title": "중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대 - 한국사회복지저널",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03T2lDOXQyTHlxRjBnaGN3SUpqVTlYd2FoMDJ2SGNOaEYxdVNENUJVWDRHS1ZaUmRVb3ZYMFFHRUtGT3B0LUZvTENqQnZuUW1sRmZBOGdyY095NWJJUjlvZUowdXo3R3BFWkR5ZA?oc=5",
-      "agency": "한국사회복지저널",
+      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
+      "agency": "커넥트이천",
       "period": "",
       "reg_date": "2026-12-11",
       "end_date": "",
@@ -513,22 +513,6 @@
       "agency": "willawip.com",
       "period": "",
       "reg_date": "2026-12-11",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "내년 中企 수출지원에 8053억 투입…수출바우처 2배로 확대 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySTlWc1BoalFJQi1vREtDMklSU1VzTUZ0TTlsdnJaQlg3RkttSXVPZ09qbmhURHBvU3NmOUd1SnhRd2JkTWhqOHZleEpMdXc4cVBkeWU3UG9DRVFZ?oc=5",
-      "agency": "뉴스1",
-      "period": "",
-      "reg_date": "2026-12-10",
       "end_date": "",
       "category": "",
       "score": 3,
@@ -561,6 +545,22 @@
       "title": "2027년 中企 수출지원 8053억원…수출바우처 예산 두 배로 확대 - 세계일보",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sUl9WSjRfeGNGX3lXZnE0WXhqM01Xc2RRWHAyZTE4d1dLaEJjY1hVWFUwemZxZEh6MzdDOGRCQVVDSGNOakhwMW1MaTNzZFZEejd6UFFZN1PSAVRBVV95cUxNem9FWWV6SGF1RUJSUHlSaS1LcVRJUFkzbDY1RGV0X0s5MWxKbU1yTWxZNm5ySHJsWGJvWHd0M3N2dG5iNi1oT1RwTjRnWUJxbHZSdk8?oc=5",
       "agency": "세계일보",
+      "period": "",
+      "reg_date": "2026-12-10",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "수출바우처"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "내년 中企 수출지원에 8053억 투입…수출바우처 2배로 확대 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySTlWc1BoalFJQi1vREtDMklSU1VzTUZ0TTlsdnJaQlg3RkttSXVPZ09qbmhURHBvU3NmOUd1SnhRd2JkTWhqOHZleEpMdXc4cVBkeWU3UG9DRVFZ?oc=5",
+      "agency": "뉴스1",
       "period": "",
       "reg_date": "2026-12-10",
       "end_date": "",
@@ -691,58 +691,6 @@
       "agency": "브런치",
       "period": "",
       "reg_date": "2026-12-08",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "플래티어 '엑스젠', AI 신뢰성 인증 획득…국내 AI 플랫폼 첫 사례 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TVUlMdFlqTnhRRWxQZVE5MEZrUVRiTTF6ZjB4cEFaVDZHaThSSFhnOUFpa19EcC04VGV3MGNQQk5UNElmZERXdnlpUzRwMmNHX3B3U055WVF0QkNSREQ0TXlUV1d0MVd4N0tjRUwxenVueG8?oc=5",
-      "agency": "마켓인",
-      "period": "",
-      "reg_date": "2026-12-07",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "AI 신뢰성"
-      ],
-      "t2": [
-        "인증"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "플래티어, AI 신뢰성 인증 획득 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvS19YVnMzQkdXWUpsQVBDTE9XbzQ0cWpfN3F3bFZsQ25fSWdJWVl5eGRBeHgtbjNvdFVneHF5RE5MTkZmaFFSeXNIU1gwN1lidlhMV1FqVUgwcmVPSXhoRHVqeTBqSmRKMjVZ0gFvQVVfeXFMTjVpUWM3dDJwdFVnUWRnSC1NSV9fRGJFc0V6a3N1Nl9KUFVVY0pZaUV0aFJSMFFKdl9MZlhHcXEyMDBRUm5KYllYZWJLWjdwNW1GWXJlMGpfWGx0MkFlNE01dVU0dHRCaVJUT0cwWkJj?oc=5",
-      "agency": "한스경제",
-      "period": "",
-      "reg_date": "2026-12-07",
-      "end_date": "",
-      "category": "",
-      "score": 4,
-      "t1": [
-        "AI 신뢰성"
-      ],
-      "t2": [
-        "인증"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "\"내년 2배 확대 대비\"…중진공·코트라, 위기극복 수출바우처 속도 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcFlzb1lZVzR3bkFUbUN3cl91UjV4T1NKXy16MHp6S1cxek01TENybEFTbXBWb2M2elhObk83bWdlbjZxNFlWdWhoWFUwUGVoYU1OZlVJN2RmQ3Qx?oc=5",
-      "agency": "뉴스1",
-      "period": "",
-      "reg_date": "2026-12-07",
       "end_date": "",
       "category": "",
       "score": 3,
