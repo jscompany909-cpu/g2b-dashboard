@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15 08:12",
-  "news_updated_at": "2026-12-15 08:12",
+  "updated_at": "2026-12-16 01:54",
+  "news_updated_at": "2026-12-16 01:54",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1058,
+    "bizinfo": 1069,
     "nipa": 30
   },
   "kpi": {
     "hot": 8,
-    "new": 1,
+    "new": 0,
     "total": 21,
-    "news": 16
+    "news": 12
   },
   "errors": [
-    "기업마당 p72: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=72: HTTP Error 404: Not Found"
+    "기업마당 p73: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=73: HTTP Error 404: Not Found"
   ],
   "items": [
     {
@@ -145,7 +145,7 @@
         "R&D",
         "실증"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "PBLN_000000000128187",
@@ -409,24 +409,63 @@
   "news": [
     {
       "source": "뉴스",
-      "title": "中企 수출바우처 2배 늘었지만…융자는 이차보전 전환, 신용 약한 수출기업 밀려나나 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1VGJRWEJiaThxemQyX0p2eDhKTXNMSWhxOFdpSVFRT3pNRXZYMG9nZ01pVUNnbWZOTW9vb21YQ2FqM2NsR1lLam5xcGg2UnpMS2RnNnpvUV9FcHlmbHpyelpST0M?oc=5",
-      "agency": "매일일보",
+      "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] TAI 프로젝트 지원 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Pa04tRnhnTTN3SnBONXBWbmNkakdxOGhsRTZXVHNRTkNZUjhNcjVfZlMzZHdpbDN2WHNPeFE5NS05Ry1BYndOWlhVTDNoUQ?oc=5",
+      "agency": "전자신문",
       "period": "",
-      "reg_date": "2026-12-13",
+      "reg_date": "2026-12-15",
       "end_date": "",
       "category": "",
-      "score": 3,
+      "score": 4,
       "t1": [
-        "수출바우처"
+        "AI 신뢰성"
       ],
-      "t2": [],
+      "t2": [
+        "실증"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] AI 기술개발 넘어 신뢰성 확보…전주, AI 검증 기반 마련 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TM2dpdWh3RGJYRXZfaUNPcWQ0bGd3UktOcC1UTGNLSDM1UGJ3TE9wR245QzB4WHAtcTlGS3pfZXBQeDRLMHJ1cmFfdFZGZw?oc=5",
+      "agency": "전자신문",
+      "period": "",
+      "reg_date": "2026-12-15",
+      "end_date": "",
+      "category": "",
+      "score": 5,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [
+        "기술개발",
+        "실증"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] TAI 기반조성 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14cFEyRUhNWUtMdEdkR1ZUUEp0R0ZPZ1FPZEhVZkFCcF9rUlp0VUp4dnlwMVFIN3dRUloxbFdyQVk1dVh2MjZVNzFEeU5Fdw?oc=5",
+      "agency": "전자신문",
+      "period": "",
+      "reg_date": "2026-12-15",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [
+        "실증"
+      ],
       "is_new": false
     },
     {
       "source": "뉴스",
       "title": "중기부, 2027년 수출바우처 예산 1,502억→3,137억 원 - 코스인코리아닷컴",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rMHJVLW0zbS1SN2wzTGd3TTNPd2pjYnlqNzRtdVdYc3hMOWQ1X3M0Nno4ZzNOZEJteXJRRFdobXAtdE1EWUFmbWJFRDl6ZXVhR1I3dmREY1ZSbjRLUkVHcg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xMW12SnBWUGRNTnpDZWJ6TTNoTWs2YUF1bC1yTlg5UUc4U1Fsanlub1lpOExYOVM3Mm5zSlRkLURTelVHQmR2TzUwaDAwa0RST1ZPQW5FX2tWU0R6aVhDWm1iZw?oc=5",
       "agency": "코스인코리아닷컴",
       "period": "",
       "reg_date": "2026-12-12",
@@ -505,24 +544,6 @@
     },
     {
       "source": "뉴스",
-      "title": "정부조달수출진흥협회, 'AI역량강화 지원사업' 교육과정 마무리 - 빅데이터뉴스",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaG5CbGNSQ3FjOXFROW5pXzZtTFlmQUdHY2gxV3RBVGZPcWRPMTBiYzZNT3ExamhTUTBod1Zoa3NWN0dxdjZNV0otdVZMWDFQeFZ3Sk5NZGtWVmR5SlgwVEhqNi1oVjlJUEhrY2hYdzIydS0tOGd0aXFsUHc?oc=5",
-      "agency": "빅데이터뉴스",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [],
-      "t2": [
-        "AI",
-        "데이터",
-        "수출"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "2027년 中企 수출지원 8053억원…수출바우처 예산 두 배로 확대 - 세계일보",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sUl9WSjRfeGNGX3lXZnE0WXhqM01Xc2RRWHAyZTE4d1dLaEJjY1hVWFUwemZxZEh6MzdDOGRCQVVDSGNOakhwMW1MaTNzZFZEejd6UFFZN1PSAVRBVV95cUxNem9FWWV6SGF1RUJSUHlSaS1LcVRJUFkzbDY1RGV0X0s5MWxKbU1yTWxZNm5ySHJsWGJvWHd0M3N2dG5iNi1oT1RwTjRnWUJxbHZSdk8?oc=5",
       "agency": "세계일보",
@@ -571,38 +592,6 @@
     },
     {
       "source": "뉴스",
-      "title": "중기부, 내년 수출바우처 이원화…지원 예산 2배 이상 확대 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zU0hFbTFaNXBfNzlIenBCVmxINFBndTFRT2pxRXk0QkVJUVNPcUYxRExsX3lWZE9DUkx6Z1dYc2FqdnA1YXhJZktqemlqaldDVjZoaFFYQWhQeGPSAWBBVV95cUxOemJMXzloaTY4WS1abEVETXdRQ1pjYVNhbWtFUV9fVzQwdWRvbW01dXRVT20tdDR4a3dna0gybzZzclhMOVU3ejZ5Y0RoYTRDUldhYUtTYmZZMTFVQWloUTQ?oc=5",
-      "agency": "연합뉴스",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "필요한 서비스 골라 쓰는 中企 수출바우처…내년 3137억 원 푼다 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q2Q1QlJsWWVZcTU4R3ZUamp4c1dYRkVGbWYwNzVReUhZRVkyeE03N0RoNTRmajAyMjBuRzVOM3VSb2dqU0ZBamp5Z3NGWTBPdFJwWTJBeWlFNllu?oc=5",
-      "agency": "뉴스1",
-      "period": "",
-      "reg_date": "2026-12-10",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "AI바우처 2026, 내년 공고 전에 준비할 것 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tblg1WGFqYnRlZHRoRTZHWEpJeWtSMnR3M1lSYnBjVklQbG82WVlZcjNWTXZ5aUh4RGFOM3E3YktOc3dzdVFMQ2w5SWZTZw?oc=5",
       "agency": "브런치",
@@ -613,54 +602,6 @@
       "score": 3,
       "t1": [
         "AI바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "수출바우처 지원사업, 2027년 첫 신청 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EcDhCdGFmRFdfT1VBenRVSHNRMnFjUGU4aHlXZVg0ZVZKSGVDTklIMEN5VjMyU3MydWpWbWtsdERjNi1tclpF?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-09",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "코트라·중기부 수출바우처, 어느 쪽인가 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZU0tiTHVXTWhMQ1BNX29yOEFSUEVGV2VPNVVhTFVmeUprY2wzM1R6OGItRVpoR09ieGNwZHY1TEZWR29Tb2tR?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-09",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "수출바우처 정산, 11월 30일 먼저 요청 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95bWlPTV9nZGRGVHYtUEVVQUdEMXN3WGxhNThsYU13VnNCRDFfMS1sUmljV05lWWE0VXpQQlVlQXFKQlp4X0dv?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-09",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
       ],
       "t2": [],
       "is_new": false

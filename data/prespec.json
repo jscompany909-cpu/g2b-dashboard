@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 08:08",
-  "period": "2026-11-15 ~ 2026-12-15",
+  "updated_at": "2026-12-16 01:50",
+  "period": "2026-11-16 ~ 2026-12-16",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
-    "total": 41,
+    "total": 42,
     "active": 4,
     "tier1": 2
   },
@@ -686,6 +686,24 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00314979"
     },
     {
+      "biz_no": "R26BD00316494",
+      "title": "한일병원 정보보안 관제 서비스 용역",
+      "org": "의료법인한전의료재단한일병원",
+      "task": "일반용역",
+      "budget_raw": 27720000,
+      "budget": "28백만",
+      "contract": "",
+      "reg_date": "2026-12-15",
+      "deadline": "2026-12-22",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "정보보안"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00316494"
+    },
+    {
       "biz_no": "R26BD00314857",
       "title": "보안관제 가상화 VDI 라이선스 도입",
       "org": "사단법인 금융보안원",
@@ -694,8 +712,8 @@
       "budget": "미기재",
       "contract": "",
       "reg_date": "2026-12-10",
-      "deadline": "2026-12-17",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
