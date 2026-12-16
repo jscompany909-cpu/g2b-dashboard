@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 08:15",
-  "news_updated_at": "2026-12-16 08:15",
+  "updated_at": "2026-12-17 08:14",
+  "news_updated_at": "2026-12-17 08:14",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
@@ -11,13 +11,62 @@
     "hot": 0,
     "new": 0,
     "total": 0,
-    "news": 11
+    "news": 14
   },
   "errors": [
     "기업마당 p1: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=1: <urlopen error timed out>"
   ],
   "items": [],
   "news": [
+    {
+      "source": "뉴스",
+      "title": "‘2026 전주 인공지능 신뢰성 혁신 포럼’ 개최 - 전북엔비전",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Q05WdFZqWHphQmtZanVmWlMxVFdySlQ1ZmU5bnZRVXBGMGdwYjJBWVNQdVN6LXo0NU9UaFlYUno1NFp4SGNBeDYtVmQ1dzJTeTh4Y1ozcmwtSnVFT2ozdjZNNjhzZw?oc=5",
+      "agency": "전북엔비전",
+      "period": "",
+      "reg_date": "2026-12-16",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "인공지능 신뢰성"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "피지컬AI에 신뢰를 더하다…'2026 전주 AI 신뢰성 혁신 포럼' 개최 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sdWxqb1dud3ZlM2FhdHZ6amk1VXkySkU1aWhNT0c2UDhKdXFZaTV1c0pGdEl5RDRhRHEyaENCSkVXSHBqTVJZdlpNT0N3Zw?oc=5",
+      "agency": "전자신문",
+      "period": "",
+      "reg_date": "2026-12-16",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "AI 신뢰성"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "전주, AI 신뢰성 검증 지원 피지컬AI로 확대 - 전민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tZ2pDXzV2OUp5VVN6UmJvTlBIazJtQ0xZVVJQNFA0N0RBRFFqTXhYV1p1YzRHZDNWcjgwcTZSM05EUWlMNDNWOWFybG5HZ3V3dW9DcV92TVh2LVFBNWdLUG43VlZPZw?oc=5",
+      "agency": "전민일보",
+      "period": "",
+      "reg_date": "2026-12-16",
+      "end_date": "",
+      "category": "",
+      "score": 6,
+      "t1": [
+        "AI 신뢰성",
+        "신뢰성 검"
+      ],
+      "t2": [],
+      "is_new": false
+    },
     {
       "source": "뉴스",
       "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] TAI 프로젝트 지원 - 전자신문",
@@ -91,22 +140,6 @@
     },
     {
       "source": "뉴스",
-      "title": "수출바우처 2027 예산 3,137억 통과 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MLU1xQXpoZjBfRlg5aU9UR1NiYno5c0U0WmVEbFE0ZmZMNE9EZ1pnWXIzQ3FiWklOQlhySmYyTFd1WUR0T09V?oc=5",
-      "agency": "브런치",
-      "period": "",
-      "reg_date": "2026-12-12",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
       "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
       "agency": "커넥트이천",
@@ -135,6 +168,25 @@
         "수출바우처"
       ],
       "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "[2027 중기 수출지원②] 해외 규제 대응 279억… 소비재 인증 '수시 접수' - 데일리톱텐",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50VmVfeVluR25PV1NqcXYwMUdFSTl0LWt5YWFZQUdJRHp4YndMeDNsX2JlZmg1TldQYVBnQXFqWldBSnBvOUs5Y1ZSRkxrSFpkdnpFblUtWFdxa3ZQTUx6emF2cWdpUk0?oc=5",
+      "agency": "데일리톱텐",
+      "period": "",
+      "reg_date": "2026-12-11",
+      "end_date": "",
+      "category": "",
+      "score": 5,
+      "t1": [
+        "규제 대응"
+      ],
+      "t2": [
+        "인증",
+        "수출"
+      ],
       "is_new": false
     },
     {
@@ -187,9 +239,9 @@
     },
     {
       "source": "뉴스",
-      "title": "수출바우처 신청, 3주 안팎 접수 전에 준비할 것 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05OGRIS3NhOGpXX2FORkVObmNRQnpiRkV6cFpiMEtkVU9zUE1PMk1LbDNKWnVWRmpJNV9udUZ0SGs0S09DLUNz?oc=5",
-      "agency": "브런치",
+      "title": "필요한 서비스 골라 쓰는 中企 수출바우처…내년 3137억 원 푼다 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Q2Q1QlJsWWVZcTU4R3ZUamp4c1dYRkVGbWYwNzVReUhZRVkyeE03N0RoNTRmajAyMjBuRzVOM3VSb2dqU0ZBamp5Z3NGWTBPdFJwWTJBeWlFNllu?oc=5",
+      "agency": "뉴스1",
       "period": "",
       "reg_date": "2026-12-10",
       "end_date": "",
