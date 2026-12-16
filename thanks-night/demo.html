@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리허설 · 무대 화면과 휴대폰 함께 보기</title>
+<link rel="stylesheet" href="css/common.css">
+<style>
+body{height:100vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding:28px 36px;background:#02050b}
+.screen{position:relative;aspect-ratio:16/9;width:100%;max-height:calc(100vh - 80px);border-radius:14px;overflow:hidden;box-shadow:0 0 0 10px #10151f,0 0 0 12px #2a3242,0 40px 80px #000}
+.screen iframe,.phone iframe{border:0;width:100%;height:100%;display:block}
+.cap{position:absolute;left:0;right:0;bottom:-46px;text-align:center;color:var(--mute);font-size:15px}
+.phone{position:relative;width:340px;height:min(700px,calc(100vh - 100px));border-radius:46px;padding:12px;background:#0f141d;box-shadow:0 0 0 2px #2f3848,0 40px 80px #000}
+.phone .in{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#0c2040}
+.wrap{position:relative}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="screen"><iframe id="wall" src="index.html?demo" title="무대 화면"></iframe></div><div class="cap">무대 화면</div></div>
+<div class="wrap"><div class="phone"><div class="in"><iframe id="phone" src="write.html?demo" title="휴대폰"></iframe></div></div><div class="cap">참석자 휴대폰</div></div>
+</body>
+</html>

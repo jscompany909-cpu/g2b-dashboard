@@ -1,10 +1,11 @@
 name: Deploy to GitHub Pages
 
 # 대시보드 화면(index.html)과 데이터(data/)만 공개한다. 소스·DB는 배포하지 않는다.
+# thanks-night/ 는 연말 감사의 밤 방명록(정적 페이지)이다.
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'data/**']
+    paths: ['index.html', 'data/**', 'thanks-night/**']
   workflow_dispatch:
   workflow_call:
 
@@ -33,6 +34,7 @@ jobs:
           mkdir _site
           cp index.html _site/
           cp -r data _site/
+          if [ -d thanks-night ]; then cp -r thanks-night _site/; fi
       - uses: actions/configure-pages@v4
       - uses: actions/upload-pages-artifact@v3
         with:
