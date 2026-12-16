@@ -107,19 +107,20 @@ async function firebaseStore() {
 function relayStore() {
   const base = RELAY.server.replace(/\/$/, '') + '/' + encodeURIComponent(RELAY.topic);
   const msgs = new Map(), flags = {};
-  let settings = { ...EVENT }, ready = false, t = null;
+  let settings = { ...EVENT }, ready = false, t = null, connected = false;
   const subs = new Set(), sets = new Set();
   let uid = '';
   try { uid = localStorage.getItem('gb-uid') || ''; } catch (e) {}
   if (!uid) { uid = 'u' + Math.random().toString(36).slice(2, 12); try { localStorage.setItem('gb-uid', uid); } catch (e) {} }
   const user = { uid, name: '', email: '', photo: '' };
   const list = () => [...msgs.values()].map(m => clean(m.id, { ...m, ...(flags[m.id] || {}) })).sort((a, b) => a.createdAt - b.createdAt);
-  const emit = () => { if (!ready) return; clearTimeout(t); t = setTimeout(() => { const l = list(); subs.forEach(f => f(l, { fromCache: false })); }, 60); };
+  const emit = () => { if (!ready) return; clearTimeout(t); t = setTimeout(() => { const l = list(); subs.forEach(f => f(l, { fromCache: !connected })); }, 60); };
   const emitS = () => sets.forEach(f => f(settings));
   const goReady = () => { if (ready) return; ready = true; emit(); };
   setTimeout(goReady, 4000);
   const es = new EventSource(base + '/sse?since=all');
-  es.addEventListener('open', () => setTimeout(goReady, 1200));
+  es.addEventListener('open', () => { connected = true; setTimeout(() => { goReady(); emit(); }, 1200); });
+  es.addEventListener('error', () => { if (connected) { connected = false; emit(); } });
   es.onmessage = e => {
     let j, b; try { j = JSON.parse(e.data); } catch (x) { return; }
     if (j.event && j.event !== 'message') return;
@@ -140,7 +141,7 @@ function relayStore() {
     get user() { return user; },
     onAuth(cb) { setTimeout(() => cb(user)); return () => {}; },
     async signIn() {}, async signOut() {},
-    subscribe(cb) { subs.add(cb); if (ready) setTimeout(() => cb(list(), { fromCache: false })); return () => subs.delete(cb); },
+    subscribe(cb) { subs.add(cb); if (ready) setTimeout(() => cb(list(), { fromCache: !connected })); return () => subs.delete(cb); },
     subscribeMine(id, cb) { const f = l => cb(l.filter(m => m.uid === id)); subs.add(f); if (ready) setTimeout(() => f(list())); return () => subs.delete(f); },
     async add(m) { const id = rid(); await post({ t: 'msg', id, uid, m: pick(m) }); return id; },
     softDelete: id => post({ t: 'flag', id, f: { deleted: true } }),

@@ -134,7 +134,7 @@ function rotation() { rot = []; for (const m of list) { rot.push(m); if (m.pinne
 function next() {
   if (!rot.length) return null;
   const on = {}; for (const e of live) on[e.dataset.id] = (on[e.dataset.id] || 0) + 1;
-  for (const cap of [1, 2]) // 화면에 같은 말풍선은 최대 2개까지
+  for (const cap of rot.length > 4 ? [1, 2] : [1]) // 글이 적을 땐 1개씩, 많으면 같은 말풍선 최대 2개까지
     for (let k = 0; k < rot.length; k++) { const m = rot[ptr++ % rot.length]; if (!held.has(m.id) && (on[m.id] || 0) < cap) return m; }
   return null;
 }
@@ -218,7 +218,7 @@ if (store) {
   });
   const tm = setTimeout(() => setLive(false, '연결을 기다리는 중'), 10000);
   store.subscribe((all, meta) => {
-    if (!meta.fromCache) { clearTimeout(tm); setLive(true, '실시간'); }
+    if (!meta.fromCache) { clearTimeout(tm); setLive(true, '실시간'); } else setLive(false, '중계 서버에 연결하는 중…');
     const vis = all.filter(visible);
     $('#cnt').textContent = vis.length.toLocaleString('ko-KR');
     const ids = new Set(vis.map(m => m.id));
