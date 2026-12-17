@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16 01:50",
-  "period": "2026-11-16 ~ 2026-12-16",
+  "updated_at": "2026-12-18 08:08",
+  "period": "2026-11-18 ~ 2026-12-18",
   "deadline_note": "의견마감일은 API 미제공 — 등록일+7일 추정",
   "kpi": {
     "total": 42,
-    "active": 4,
+    "active": 6,
     "tier1": 2
   },
   "errors": [],
@@ -67,6 +67,25 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00314093"
     },
     {
+      "biz_no": "R26BD00316676",
+      "title": "국방기술진흥연구소 사이버보안관제 용역",
+      "org": "국방기술진흥연구소",
+      "task": "일반용역",
+      "budget_raw": 1839062280,
+      "budget": "18.4억",
+      "contract": "일반경쟁",
+      "reg_date": "2026-12-16",
+      "deadline": "2026-12-23",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제",
+        "사이버보안"
+      ],
+      "score": 2,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00316676"
+    },
+    {
       "biz_no": "R26BD00311472",
       "title": "사이버보안 상시 보안관제 체계 운영 용역",
       "org": "한국지역난방공사",
@@ -124,23 +143,23 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00304262"
     },
     {
-      "biz_no": "R26BD00301691",
-      "title": "2027년 국립대구과학관 정보보안시스템 통합유지보수 사업",
-      "org": "국립대구과학관",
+      "biz_no": "R26BD00316552",
+      "title": "2027년 SBA 정보보안시스템 유지보수",
+      "org": "(재)서울경제진흥원",
       "task": "일반용역",
-      "budget_raw": 182978180,
+      "budget_raw": 180860270,
       "budget": "1.8억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-11-17",
-      "deadline": "마감",
-      "status": "마감",
+      "contract": "",
+      "reg_date": "2026-12-16",
+      "deadline": "2026-12-23",
+      "status": "게시중",
       "t1": [],
       "t2": [
         "보안시스템",
         "정보보안"
       ],
       "score": 2,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301691"
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00316552"
     },
     {
       "biz_no": "R26BD00304213",
@@ -181,6 +200,25 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00305774"
     },
     {
+      "biz_no": "R26BD00316757",
+      "title": "(재공고)전산장비 및 정보보안솔루션 유지관리 용역",
+      "org": "어린이집안전공제회",
+      "task": "일반용역",
+      "budget_raw": 67000000,
+      "budget": "67백만",
+      "contract": "",
+      "reg_date": "2026-12-16",
+      "deadline": "2026-12-23",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안솔루션",
+        "정보보안"
+      ],
+      "score": 2,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00316757"
+    },
+    {
       "biz_no": "R26BD00309472",
       "title": "전산장비 및 정보보안솔루션 유지관리 용역",
       "org": "어린이집안전공제회",
@@ -216,24 +254,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00311794"
-    },
-    {
-      "biz_no": "R26BD00301112",
-      "title": "2027~2028 IITP 정보자원 및 정보보안 운영 유지관리",
-      "org": "한국연구재단 정보통신기획평가원",
-      "task": "일반용역",
-      "budget_raw": 3629465960,
-      "budget": "36.3억",
-      "contract": "제한경쟁",
-      "reg_date": "2026-11-16",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301112"
     },
     {
       "biz_no": "R26BD00307812",
@@ -362,6 +382,24 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00302622"
     },
     {
+      "biz_no": "R26BD00316577",
+      "title": "외교사이버안전센터 보안관제 용역 고도화",
+      "org": "외교부",
+      "task": "일반용역",
+      "budget_raw": 453094640,
+      "budget": "4.5억",
+      "contract": "일반경쟁",
+      "reg_date": "2026-12-16",
+      "deadline": "2026-12-23",
+      "status": "게시중",
+      "t1": [],
+      "t2": [
+        "보안관제"
+      ],
+      "score": 1,
+      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00316577"
+    },
+    {
       "biz_no": "R26BD00303376",
       "title": "2027년 정보통신보안시스템 통합유지보수 용역",
       "org": "경상남도",
@@ -396,24 +434,6 @@
       ],
       "score": 1,
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00310432"
-    },
-    {
-      "biz_no": "R26BD00301148",
-      "title": "부산항만공사 사이버 보안관제 컨설팅 및 시범운영 용역",
-      "org": "부산항만공사",
-      "task": "일반용역",
-      "budget_raw": 279477000,
-      "budget": "2.8억",
-      "contract": "",
-      "reg_date": "2026-11-16",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "보안관제"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301148"
     },
     {
       "biz_no": "R26BD00315638",
@@ -488,24 +508,6 @@
       "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00309326"
     },
     {
-      "biz_no": "R26BD00301029",
-      "title": "홈페이지 기능 개선 및 정보보안 강화",
-      "org": "(재)공간정보품질관리원",
-      "task": "일반용역",
-      "budget_raw": 132000000,
-      "budget": "1.3억",
-      "contract": "",
-      "reg_date": "2026-11-17",
-      "deadline": "마감",
-      "status": "마감",
-      "t1": [],
-      "t2": [
-        "정보보안"
-      ],
-      "score": 1,
-      "url": "https://www.g2b.go.kr/link/PRCA001_04/single/?srch=0002&flag=cnrtSl&oderPlanNo=R26BD00301029"
-    },
-    {
       "biz_no": "R26BD00311817",
       "title": "2027년 경산시 보안시스템 통합 유지보수 용역",
       "org": "경상북도 경산시",
@@ -568,8 +570,8 @@
       "budget": "94백만",
       "contract": "",
       "reg_date": "2026-12-14",
-      "deadline": "2026-12-21",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안관제"
@@ -676,8 +678,8 @@
       "budget": "30백만",
       "contract": "",
       "reg_date": "2026-12-11",
-      "deadline": "2026-12-18",
-      "status": "게시중",
+      "deadline": "마감",
+      "status": "마감",
       "t1": [],
       "t2": [
         "보안시스템"
