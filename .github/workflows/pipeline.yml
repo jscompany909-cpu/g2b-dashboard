@@ -150,6 +150,7 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/deploy-pages.yml
+    secrets: inherit   # Cloudflare Pages 배포용 CLOUDFLARE_* 시크릿 전달
 
   mail:
     needs: [collect, deploy]
@@ -192,6 +193,7 @@ jobs:
           REPORT_TO: ${{ secrets.REPORT_TO }}
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
 
   alert:
     needs: [collect, deploy, mail]
@@ -213,3 +215,4 @@ jobs:
           REPORT_TO: ${{ secrets.REPORT_TO }}
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}

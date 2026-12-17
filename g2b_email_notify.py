@@ -32,7 +32,8 @@ from zoneinfo import ZoneInfo
 
 KST       = ZoneInfo("Asia/Seoul")
 ROOT      = Path(__file__).resolve().parent
-DASHBOARD = os.environ.get("DASHBOARD_URL", "https://jscompany909-cpu.github.io/g2b-dashboard/")
+# 레포 Variable DASHBOARD_URL 이 비어 있으면(미설정) 기존 GitHub Pages 주소를 쓴다
+DASHBOARD = os.environ.get("DASHBOARD_URL") or "https://jscompany909-cpu.github.io/g2b-dashboard/"
 
 SMTP_USER = os.environ.get("SMTP_USER", "")
 SMTP_PASS = os.environ.get("SMTP_PASS", "").replace(" ", "")

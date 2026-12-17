@@ -17,7 +17,7 @@ GitHub Pages 대시보드에 올리고, 대시보드 요약 메일을 보낸다.
 | `g2b_export_json.py --ci` | DB → `data/announcements.json` |
 | `g2b_prespec.py` | 나라장터 사전규격 수집 → `data/prespec.json` (Playwright) |
 | `g2b_voucher.py` | 기업마당·NIPA 지원사업 + 구글 뉴스 → `data/vouchers.json` (표준 라이브러리만) |
-| `deploy-pages.yml` | `index.html` + `data/`만 Pages에 배포 (파이프라인이 호출, push 시에도 실행) |
+| `deploy-pages.yml` | `index.html` + `data/`만 GitHub Pages와 Cloudflare Pages(`g2b-dashboard`, 이전 중·실패 허용)에 배포 (파이프라인이 `secrets: inherit`로 호출, push 시에도 실행). 메일 링크는 Variable `DASHBOARD_URL`(미설정 시 GitHub Pages 주소) |
 | `g2b_email_notify.py` | 대시보드 요약 메일, `--preview`, `--alert <URL>`(실패 알림) |
 | `index.html` | 대시보드. 탭: Top 후보·사전규격·바우처·전체 신규·마감임박·통계·Raw·숨김 |
 
