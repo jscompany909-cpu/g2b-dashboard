@@ -1,21 +1,19 @@
 {
-  "updated_at": "2026-12-18 08:12",
-  "news_updated_at": "2026-12-18 08:12",
+  "updated_at": "2026-12-19 08:12",
+  "news_updated_at": "2026-12-19 08:12",
   "news_stale": false,
   "new_days": 7,
   "scanned": {
-    "bizinfo": 1083,
+    "bizinfo": 1050,
     "nipa": 30
   },
   "kpi": {
-    "hot": 8,
-    "new": 0,
-    "total": 21,
+    "hot": 9,
+    "new": 1,
+    "total": 22,
     "news": 11
   },
-  "errors": [
-    "기업마당 p74: 요청 실패 https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?rows=15&cpage=74: HTTP Error 404: Not Found"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "PBLN_000000000123922",
@@ -353,6 +351,23 @@
       "is_new": false
     },
     {
+      "id": "PBLN_000000000128456",
+      "source": "기업마당",
+      "title": "[대구] 2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업 지원대상 기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128456",
+      "agency": "대구광역시 · 한국로봇산업진흥원",
+      "period": "2026-12-16 ~ 2027-02-26",
+      "reg_date": "2026-12-18",
+      "end_date": "2027-02-26",
+      "category": "기술",
+      "score": 3,
+      "t1": [
+        "시험인증"
+      ],
+      "t2": [],
+      "is_new": true
+    },
+    {
       "id": "PBLN_000000000123769",
       "source": "기업마당",
       "title": "[인천] 2026년 중동 상황 위기 대응 긴급 수출바우처 지원사업 참여기업 모집 공고",
@@ -407,6 +422,56 @@
     }
   ],
   "news": [
+    {
+      "source": "뉴스",
+      "title": "정부, AI 기본법 현장 목소리 반영…기업별 책임 다시 나눈다 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQ0hta3VZN09rNjlnY2RqUDdvSHFXTDNXZ09JZVZZUUJHYWh3R04wN0JiQU5qeTd3Zk8wQS14MnVaVmotRlBvUFFnbjZWNWZvaW90b1ZB?oc=5",
+      "agency": "지디넷코리아",
+      "period": "",
+      "reg_date": "2026-12-18",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "AI 기본법"
+      ],
+      "t2": [],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "AI기본법, 고영향·고성능 AI 의무 구체화…규제 유예 연장은 미정 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aQlVhcG9YbmJuZjhDeEtHNkxCTWR0aHVJOWQ0UVlUdDZMM05DWlpERFI4R1YwUFVlT0tCUUpKeUpGVTU1OURHa1ZsSng0dw?oc=5",
+      "agency": "전자신문",
+      "period": "",
+      "reg_date": "2026-12-18",
+      "end_date": "",
+      "category": "",
+      "score": 4,
+      "t1": [
+        "고영향"
+      ],
+      "t2": [
+        "AI"
+      ],
+      "is_new": false
+    },
+    {
+      "source": "뉴스",
+      "title": "인공지능 기본법 제도개선 방안 공청회 개최 - 서프라이즈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbk9MSW1sOHJUM0kxdjJoTVVrWmk2OVFPTlFMNk5lU0JIWEFEd19EczY3dGFsNVQ0a1VKdDgtZzNZSFJDSWNSLU5HaVdIdG4xcXQtRUo5c0E5WlRqVHd4bm1RQ2N5UEZDSnNCOERn?oc=5",
+      "agency": "서프라이즈뉴스",
+      "period": "",
+      "reg_date": "2026-12-18",
+      "end_date": "",
+      "category": "",
+      "score": 3,
+      "t1": [
+        "인공지능 기본법"
+      ],
+      "t2": [],
+      "is_new": false
+    },
     {
       "source": "뉴스",
       "title": "강소‧중견기업이라면 수출바우처 신청하세요~ - 산업통상부",
@@ -534,57 +599,6 @@
       "agency": "코스인코리아닷컴",
       "period": "",
       "reg_date": "2026-12-12",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "[중소벤처기업부] 2027년 중소기업 수출지원사업 총 8,053억 원 통합공고… 수출바우처 이원화·예산 2배 이상 증액, 소상공인 수출 전환 지원 - 커넥트이천",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNFhIenJmckRvQU1MZnUxakpSMmoySVhXaW41c1pxNmo5V056cF85ZEh0N3FRb1kzTm5xdGVHU0owdS02cXJlSHY4dUlFUzdrRkhfcjdROWdTZnRjVWc?oc=5",
-      "agency": "커넥트이천",
-      "period": "",
-      "reg_date": "2026-12-11",
-      "end_date": "",
-      "category": "",
-      "score": 3,
-      "t1": [
-        "수출바우처"
-      ],
-      "t2": [],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "[2027 중기 수출지원②] 해외 규제 대응 279억… 소비재 인증 '수시 접수' - 데일리톱텐",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50VmVfeVluR25PV1NqcXYwMUdFSTl0LWt5YWFZQUdJRHp4YndMeDNsX2JlZmg1TldQYVBnQXFqWldBSnBvOUs5Y1ZSRkxrSFpkdnpFblUtWFdxa3ZQTUx6emF2cWdpUk0?oc=5",
-      "agency": "데일리톱텐",
-      "period": "",
-      "reg_date": "2026-12-11",
-      "end_date": "",
-      "category": "",
-      "score": 5,
-      "t1": [
-        "규제 대응"
-      ],
-      "t2": [
-        "인증",
-        "수출"
-      ],
-      "is_new": false
-    },
-    {
-      "source": "뉴스",
-      "title": "[제도] 수출바우처, 기반형과 패키지형 중 우리 회사는 어느 쪽? - willawip.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjJlRFdVeXVhbFY2empMb3h4OGdQempxRmFobHZ6VjdROFh0ZTBxRmJsSUwyTXN3d2FRUlNmSVRFUVZEb1NNMTEtRU93QmFNdkVLQy0zcUhkY2t2ZldlUTRnbHN3aUhKa0JqbjJfYzQyTldKbndEOHRCdWRRVmZEVVBxMncwUQ?oc=5",
-      "agency": "willawip.com",
-      "period": "",
-      "reg_date": "2026-12-11",
       "end_date": "",
       "category": "",
       "score": 3,
