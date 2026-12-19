@@ -3503,6 +3503,15 @@
     "db_total": 441
   },
   "top_score": 7,
-  "updated_at": "2026-12-19 14:37",
-  "period": "2026-11-19 ~ 2026-12-19"
+  "updated_at": "2026-12-19 19:26",
+  "period": "2026-11-19 ~ 2026-12-19",
+  "collect_status": {
+    "at": "2026-12-19 19:23",
+    "partial": true,
+    "pages_ok": 0,
+    "pages_failed": 8,
+    "rows_expected": 0,
+    "rows_got": 0,
+    "note": "나라장터 일부 수집 실패 — 응답이 끊긴 8페이지를 받지 못했습니다 (받은 0건 / 예상 0건 이상)"
+  }
 }
