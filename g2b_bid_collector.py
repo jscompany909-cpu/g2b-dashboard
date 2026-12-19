@@ -150,6 +150,19 @@ FETCH_RETRIES = 4            # 연결 끊김·타임아웃·HTTP 오류 시 재�
 FETCH_BACKOFF = (3, 8, 20)   # 재시도 전 대기(초) — 공공데이터포털이 요청을 끊을 때 잠시 쉬었다 다시 요청
 FETCH_WORKERS = 2            # 동시 요청 수 (5 → 2: 동시 요청이 많으면 연결이 끊기는 경우가 잦음)
 
+FETCH_BUDGET_SEC = 15 * 60   # 나라장터 API 전체 수집 시간 상한 — 넘으면 남은 페이지는 재시도 없이 '누락'으로 기록
+WINDOW_MAX_FAILS = 4         # 한 구간에서 실패 페이지가 이만큼 쌓이면 그 구간의 남은 페이지는 건너뜀 (API가 막힌 날 무한정 기다리지 않도록)
+_T0 = None
+
+
+def _over_budget():
+    import time
+    global _T0
+    if _T0 is None:
+        _T0 = time.monotonic()
+    return time.monotonic() - _T0 > FETCH_BUDGET_SEC
+
+
 # 수집 상태 — 실행 끝에 output/collect_status.json 으로 남겨 대시보드·메일에 '일부 수집 실패'를 표시
 _STATS_LOCK = threading.Lock()
 G2B_STATS = {"pages_ok": 0, "pages_failed": 0, "rows_expected": 0, "rows_got": 0, "failed": []}
@@ -169,10 +182,12 @@ def _fetch_page(page_num, base_params, url, headers):
     params = {**base_params, "pageNo": str(page_num)}
     last = ""
     for attempt in range(FETCH_RETRIES):
+        if attempt and _over_budget():
+            break
         if attempt:
             time.sleep(FETCH_BACKOFF[min(attempt - 1, len(FETCH_BACKOFF) - 1)])
         try:
-            response = requests.get(url, params=params, headers=headers, timeout=30, verify=True)
+            response = requests.get(url, params=params, headers=headers, timeout=20, verify=True)
         except Exception as e:
             last = f"{type(e).__name__}: {str(e)[:120]}"
             continue
@@ -184,6 +199,10 @@ def _fetch_page(page_num, base_params, url, headers):
                 body = body.replace(k, "***")
             return f"{reason} — HTTP {response.status_code} — {body}"
 
+        if response.status_code == 429:
+            # 일일 호출 한도 초과 — 다시 보내도 같고 한도만 더 쓴다
+            print(f"⚠️ [G2B {page_num}페이지] {_diag('호출 한도 초과')}")
+            return page_num, [], False, 0
         if response.status_code != 200:
             last = _diag("HTTP 오류")
             continue
@@ -292,12 +311,21 @@ def _fetch_g2b_window(op, bgn, end):
         return all_items, 0
 
     missing = 0
+    results = {}
     with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as executor:
-        futures = [executor.submit(_fetch_page, p, base_params, url, headers) for p in range(2, n_pages + 1)]
-        results = {}
+        futures = {executor.submit(_fetch_page, p, base_params, url, headers): p for p in range(2, n_pages + 1)}
+        fails = 0
         for future in as_completed(futures):
+            if future.cancelled():
+                continue
             page_num, items, ok, _ = future.result()
             results[page_num] = (items, ok)
+            fails += not ok
+            if fails >= WINDOW_MAX_FAILS or _over_budget():
+                for f in futures:
+                    f.cancel()
+    for p in range(2, n_pages + 1):
+        results.setdefault(p, ([], False))   # 취소돼 못 받은 페이지 = 누락
     for p in sorted(results):
         items, ok = results[p]
         if ok:
