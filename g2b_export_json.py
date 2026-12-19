@@ -287,12 +287,34 @@ def push_to_redmine():
     print(f"   Redmine 등록 완료: {ok}/{len(rows)}건")
 
 
+def load_collect_status():
+    """g2b_bid_collector.py 가 남긴 output/collect_status.json (오늘 것만) → 대시보드·메일의 '일부 수집 실패' 표시용"""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", "collect_status.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            st = json.load(f)
+    except (OSError, ValueError):
+        return None
+    if not str(st.get("at", "")).startswith(datetime.date.today().isoformat()):
+        return None
+    out = {k: st.get(k) for k in ("at", "partial", "pages_ok", "pages_failed", "rows_expected", "rows_got")}
+    out["note"] = (f"나라장터 일부 수집 실패 — 응답이 끊긴 {st.get('pages_failed', 0)}페이지를 받지 못했습니다 "
+                   f"(받은 {st.get('rows_got', 0):,}건 / 예상 {st.get('rows_expected', 0):,}건 이상)"
+                   if st.get("partial") else "")
+    return out
+
+
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     _migrate_db()
 
     print("📦  DB 읽는 중...")
     data = build_json()
+    status = load_collect_status()
+    if status:
+        data["collect_status"] = status
+        if status.get("partial"):
+            print(f"⚠️  {status['note']}")
 
     print(f"💾  JSON 저장: {OUT_FILE}")
     with open(OUT_FILE, "w", encoding="utf-8") as f:

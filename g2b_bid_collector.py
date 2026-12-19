@@ -2,6 +2,7 @@ import datetime
 import os
 import re
 import sqlite3
+import threading
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
@@ -145,40 +146,72 @@ REASON: 한줄이유"""
 ask_local_qwen_scoring = ask_azure_gpt4o_scoring
 
 
+FETCH_RETRIES = 4            # 연결 끊김·타임아웃·HTTP 오류 시 재시도 횟수 (첫 시도 포함)
+FETCH_BACKOFF = (3, 8, 20)   # 재시도 전 대기(초) — 공공데이터포털이 요청을 끊을 때 잠시 쉬었다 다시 요청
+FETCH_WORKERS = 2            # 동시 요청 수 (5 → 2: 동시 요청이 많으면 연결이 끊기는 경우가 잦음)
+
+# 수집 상태 — 실행 끝에 output/collect_status.json 으로 남겨 대시보드·메일에 '일부 수집 실패'를 표시
+_STATS_LOCK = threading.Lock()
+G2B_STATS = {"pages_ok": 0, "pages_failed": 0, "rows_expected": 0, "rows_got": 0, "failed": []}
+
+
+def _stat(key, n=1):
+    with _STATS_LOCK:
+        G2B_STATS[key] += n
+
+
 def _fetch_page(page_num, base_params, url, headers):
-    """단일 페이지 수집 (병렬 워커용)"""
+    """단일 페이지 수집 (병렬 워커용). 반환: (page_num, items, ok, total_count)
+
+    ok=False 는 재시도 후에도 응답을 못 받은 경우 — '마지막 페이지(100건 미만)'와 구분한다.
+    """
+    import time
     params = {**base_params, "pageNo": str(page_num)}
-    try:
-        response = requests.get(url, params=params, headers=headers, timeout=20, verify=True)
+    last = ""
+    for attempt in range(FETCH_RETRIES):
+        if attempt:
+            time.sleep(FETCH_BACKOFF[min(attempt - 1, len(FETCH_BACKOFF) - 1)])
+        try:
+            response = requests.get(url, params=params, headers=headers, timeout=30, verify=True)
+        except Exception as e:
+            last = f"{type(e).__name__}: {str(e)[:120]}"
+            continue
 
         def _diag(reason):
             # 오류 원인 진단용 — 응답 본문 앞부분만, 인증키는 가림
             body = response.text[:300].replace("\n", " ")
             for k in {G2B_API_KEY or "", requests.utils.unquote(G2B_API_KEY or "")} - {""}:
                 body = body.replace(k, "***")
-            print(f"⚠️ [G2B {page_num}페이지] {reason} — HTTP {response.status_code} — {body}")
+            return f"{reason} — HTTP {response.status_code} — {body}"
 
         if response.status_code != 200:
-            _diag("HTTP 오류")
-            return page_num, []
+            last = _diag("HTTP 오류")
+            continue
         try:
             root = ET.fromstring(response.text)
         except ET.ParseError:
-            _diag("XML 아님")
-            return page_num, []
-        if root.findtext(".//resultCode", "") != "00":
-            _diag(f"resultCode={root.findtext('.//resultCode', '')} {root.findtext('.//resultMsg', '')}")
-            return page_num, []
+            last = _diag("XML 아님")
+            continue
+        code = root.findtext(".//resultCode", "")
+        if code != "00":
+            # 07 입력범위값 초과·08 필수값 등은 다시 보내도 같다 → 재시도하지 않음
+            print(f"⚠️ [G2B {page_num}페이지] {_diag(f'resultCode={code} ' + root.findtext('.//resultMsg', ''))}")
+            return page_num, [], False, 0
         items = [
             {child.tag: (child.text or "") for child in item_el}
             for item_el in root.findall(".//item")
         ]
+        try:
+            total = int(root.findtext(".//totalCount", "0") or 0)
+        except ValueError:
+            total = 0
         if page_num == 1 and items:
             print(f"  [필드목록] {list(items[0].keys())[:15]}")
-        return page_num, items
-    except Exception as e:
-        print(f"⚠️ [{page_num}페이지] 오류: {e}")
-        return page_num, []
+        if attempt:
+            print(f"  ↻ [{page_num}페이지] 재시도 {attempt}회 만에 성공")
+        return page_num, items, True, total
+    print(f"⚠️ [{page_num}페이지] {FETCH_RETRIES}회 시도 실패: {last}")
+    return page_num, [], False, 0
 
 
 API_BASE = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/"
@@ -198,8 +231,12 @@ def fetch_range(op, days, window_days=G2B_WINDOW_DAYS):
     out = []
     while start <= today:
         end = min(start + datetime.timedelta(days=window_days - 1), today)
-        items = _fetch_g2b_window(op, start.strftime("%Y%m%d") + "0000", end.strftime("%Y%m%d") + "2359")
-        print(f"  ├─ [{op.replace('getBidPblancListInfo', '')}] {start} ~ {end}: {len(items)}건")
+        items, missing = _fetch_g2b_window(op, start.strftime("%Y%m%d") + "0000", end.strftime("%Y%m%d") + "2359")
+        name = op.replace('getBidPblancListInfo', '')
+        print(f"  ├─ [{name}] {start} ~ {end}: {len(items)}건" + (f" ⚠️ 누락 {missing}페이지" if missing else ""))
+        if missing:
+            with _STATS_LOCK:
+                G2B_STATS["failed"].append(f"{name} {start}~{end} {missing}페이지")
         out.extend(items)
         start = end + datetime.timedelta(days=1)
     return out
@@ -221,7 +258,12 @@ def fetch_g2b_raw_data():
 
 
 def _fetch_g2b_window(op, bgn, end):
-    """단일 기간 구간 병렬 수집 (5개 페이지 동시 요청)"""
+    """단일 기간 구간 수집. 반환: (items, 실패 페이지 수)
+
+    첫 페이지의 totalCount로 페이지 수를 정하고, 실패한 페이지가 있어도 나머지는 끝까지 받는다.
+    (예전에는 실패 페이지를 '마지막 페이지'로 오인해 그 구간 수집을 통째로 멈췄다.)
+    """
+    import math
     url = API_BASE + op
     base_params = {
         "serviceKey": requests.utils.unquote(G2B_API_KEY),
@@ -232,33 +274,59 @@ def _fetch_g2b_window(op, bgn, end):
     }
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
-    _, first_items = _fetch_page(1, base_params, url, headers)
-    if not first_items:
-        return []
+    _, first_items, ok, total = _fetch_page(1, base_params, url, headers)
+    if not ok:
+        _stat("pages_failed")
+        return [], 1          # 구간 전체를 못 받음 (페이지 수 모름)
+    _stat("pages_ok")
     all_items = list(first_items)
-    if len(first_items) < 100:
-        return all_items
+    if total:
+        n_pages = min(MAX_PAGES, math.ceil(total / 100))
+        _stat("rows_expected", min(total, MAX_PAGES * 100))
+    else:
+        n_pages = MAX_PAGES if len(first_items) >= 100 else 1
+    if n_pages <= 1:
+        _stat("rows_got", len(all_items))
+        if not total:
+            _stat("rows_expected", len(all_items))
+        return all_items, 0
 
-    done = False
-    with ThreadPoolExecutor(max_workers=5) as executor:
-        futures = {
-            executor.submit(_fetch_page, p, base_params, url, headers): p
-            for p in range(2, MAX_PAGES + 1)
-        }
+    missing = 0
+    with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as executor:
+        futures = [executor.submit(_fetch_page, p, base_params, url, headers) for p in range(2, n_pages + 1)]
+        results = {}
         for future in as_completed(futures):
-            try:
-                page_num, items = future.result()
-            except Exception:
-                continue
-            if done:
-                continue
-            if items:
-                all_items.extend(items)
-            if len(items) < 100:
-                done = True
-                for f in futures:
-                    f.cancel()
-    return all_items
+            page_num, items, ok, _ = future.result()
+            results[page_num] = (items, ok)
+    for p in sorted(results):
+        items, ok = results[p]
+        if ok:
+            _stat("pages_ok")
+            all_items.extend(items)
+        else:
+            _stat("pages_failed")
+            missing += 1
+        if ok and not total and len(items) < 100:
+            break            # totalCount가 없을 때만: 100건 미만이면 마지막 페이지
+    _stat("rows_got", len(all_items))
+    if not total:
+        _stat("rows_expected", len(all_items))
+    return all_items, missing
+
+
+def write_collect_status(path=None):
+    """수집 상태를 output/collect_status.json 에 기록 → g2b_export_json.py 가 announcements.json 에 실어 보낸다."""
+    import json
+    path = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", "collect_status.json")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    st = dict(G2B_STATS)
+    st["partial"] = st["pages_failed"] > 0
+    st["at"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=2)
+    if st["partial"]:
+        print(f"⚠️ 나라장터 일부 수집 실패: 실패 {st['pages_failed']}페이지 / 받은 {st['rows_got']}건 (예상 {st['rows_expected']}건)")
+    return st
 
 
 # ── 참가자격 판정 (등록증 기준) ─────────────────────────────────────────────
@@ -391,6 +459,7 @@ def run_innotium_reinforced_pipeline():
     print(f" └─ 물품 세부품명: 공고 {len(prd_map)}건")
     lic_map = build_license_map(fetch_range(OP_LICENSE, THNG_LOOKBACK_DAYS, window_days=2))
     print(f" └─ 면허(업종)제한: 공고 {len(lic_map)}건")
+    write_collect_status()
 
     g2b_items = []
     for div, rows in (("용역", servc), ("물품", thng)):

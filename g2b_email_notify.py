@@ -218,6 +218,10 @@ def build(bids: dict, pre: dict, vou: dict | None = None) -> tuple[str, str]:
         warn = f"⚠️ 이번 실행에서 사전규격 수집이 실패해 {pre.get('updated_at', '이전')} 기준 데이터를 표시합니다."
     elif errors:
         warn = f"⚠️ 사전규격 일부 키워드 조회 실패 {len(errors)}건 — 대시보드 수치가 일부 누락될 수 있습니다."
+    cs = bids.get("collect_status") or {}
+    if cs.get("partial"):
+        bid_warn = "⚠️ " + (cs.get("note") or "나라장터 일부 수집 실패") + " — 입찰 후보가 일부 빠졌을 수 있습니다."
+        warn = f"{bid_warn} {warn}".strip()
     warn_html = (f'<tr><td style="padding:12px 28px 0"><div style="background:#fef3c7;color:#92400e;'
                  f'padding:10px 14px;border-radius:6px;font-size:12px">{esc(warn)}</div></td></tr>') if warn else ""
 

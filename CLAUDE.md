@@ -47,6 +47,8 @@ GitHub Pages 대시보드에 올리고, 대시보드 요약 메일을 보낸다.
 - 오류 응답은 `_fetch_page`의 `_diag`가 로그에 남긴다 (인증키 마스킹). public 레포라 로그에 키·URL 전체를 찍지 않는다.
 - 사용 오퍼레이션 (`g2b_bid_collector.py` `OP_*`): 용역 목록 `ServcPPSSrch`(최근 14일), 물품 목록 `ThngPPSSrch`·물품 세부품명 `ThngPurchsObjPrdct`·면허(업종)제한 `LicenseLimit`(최근 7일). 구간당 최대 100페이지(1만 건)라 면허제한은 2일 구간으로 나눈다 (7일 ≈ 1.3만 행).
 - 확인된 사실: `LicenseLimit`은 공고번호 단건 조회(`inqryDiv=2`)가 `08 필수값 입력 에러` → 날짜 범위 일괄 조회만 쓴다. 용역 목록에는 `indstrytyLmtYn`(업종제한), `prdctClsfcLmtYn`(품명제한), `pubPrcrmntClsfcNo`(공공조달분류 8자리)가 있다.
+- 연결 끊김·타임아웃은 `_fetch_page`가 3·8·20초 쉬고 최대 4회 시도, 동시 요청은 `FETCH_WORKERS=2`. 페이지 수는 첫 페이지 `totalCount`로 정하고, 실패한 페이지가 있어도 구간 수집을 멈추지 않는다 (2026-12: 실패 페이지를 마지막 페이지로 오인해 구간을 통째로 놓치던 문제 수정).
+- 실패 페이지가 있으면 `output/collect_status.json` → `announcements.json`의 `collect_status.partial=true` → 대시보드 상단과 메일에 '나라장터 일부 수집 실패' 표시.
 - 매일 1회 실행 기준 하루 약 300회 호출. 일일 한도(약 1,000회) 때문에 수집 범위를 30일로 되돌리지 않는다 — DB에 누적되므로 대시보드 30일 화면에는 영향 없음.
 
 ## 입찰 참가자격 판정 (경쟁입찰참가자격등록증 기준)
